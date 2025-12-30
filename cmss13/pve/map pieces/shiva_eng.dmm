@@ -1,0 +1,969 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ao" = (
+/obj/item/weapon/gun/shotgun/pump/dual_tube,
+/obj/item/weapon/gun/shotgun/pump/dual_tube,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"aL" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "shell_3_1"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"bf" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/tool{
+	pixel_y = 2
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"bz" = (
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/exterior/cp_lz2)
+"bS" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "shell_6"
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"ck" = (
+/obj/item/prop/helmetgarb/spent_buckshot,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"cm" = (
+/obj/item/book/manual/atmospipes{
+	pixel_y = 10
+	},
+/obj/structure/surface/table,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"cM" = (
+/obj/structure/surface/table,
+/obj/item/clipboard,
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"dA" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"eC" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"fQ" = (
+/obj/structure/surface/table,
+/obj/item/storage/pill_bottle/kelotane/skillless{
+	pixel_x = -4;
+	pixel_y = 7
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"gN" = (
+/obj/structure/prop/invuln/ice_prefab/standalone/trim{
+	icon_state = "pink_trim"
+	},
+/turf/closed/wall/shiva/prefabricated/white,
+/area/shiva/interior/lz2_habs)
+"hA" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "shell_7_1"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"iu" = (
+/obj/structure/reagent_dispensers/fueltank,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"jd" = (
+/obj/item/stack/cable_coil/cut,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"kX" = (
+/obj/effect/landmark/corpsespawner/engineer,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"mn" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno/core,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"mz" = (
+/obj/item/ammo_magazine/shotgun/buckshot,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"nu" = (
+/obj/item/ammo_magazine/handful/shotgun/buckshot,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"nE" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	name = "telecomms relay power controller";
+	start_charge = 10
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"oh" = (
+/turf/open/floor/shiva{
+	icon_state = "radiator_tile"
+	},
+/area/shiva/exterior/cp_lz2)
+"ow" = (
+/obj/structure/largecrate/random/case,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/item/storage/pouch/shotgun/large/buckshot{
+	pixel_y = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"oT" = (
+/obj/item/ammo_magazine/shotgun/buckshot/special,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"pf" = (
+/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"pg" = (
+/obj/structure/barricade/metal{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"ps" = (
+/obj/item/ammo_magazine/handful/shotgun/buckshot/special,
+/turf/open/floor/shiva{
+	dir = 5;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"pu" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "shell_8"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"qb" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret"
+	},
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_7_1"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"qq" = (
+/obj/structure/barricade/metal{
+	health = 90
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"rf" = (
+/obj/structure/machinery/portable_atmospherics/powered/scrubber{
+	icon_state = "psiphon:1"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"ru" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/station_alert{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"sg" = (
+/obj/structure/largecrate/random/case/small,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"tb" = (
+/obj/item/ammo_magazine/shotgun/buckshot,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"tO" = (
+/obj/structure/barricade/plasteel,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"um" = (
+/obj/item/prop/helmetgarb/spent_buckshot,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"un" = (
+/obj/item/ammo_magazine/handful/shotgun/buckshot,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"up" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"uT" = (
+/obj/structure/machinery/autolathe/full,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"vk" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/exterior/cp_lz2)
+"vx" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"vM" = (
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/cp_lz2)
+"wz" = (
+/turf/closed/wall/shiva/prefabricated/white,
+/area/shiva/interior/lz2_habs)
+"xT" = (
+/obj/structure/prop/invuln/ice_prefab/standalone/trim{
+	icon_state = "white_trim"
+	},
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	icon_state = "vent2";
+	pixel_x = 2;
+	pixel_y = -1
+	},
+/turf/closed/wall/shiva/prefabricated/white,
+/area/shiva/interior/lz2_habs)
+"zy" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_9_1"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"zE" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/oob)
+"zH" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"zW" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/ice_axe/green{
+	pixel_y = 4
+	},
+/obj/item/weapon/ice_axe,
+/obj/item/weapon/ice_axe/red{
+	pixel_y = -4
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Ag" = (
+/obj/structure/machinery/space_heater,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"Am" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"An" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_7_1"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"Ao" = (
+/obj/structure/surface/table,
+/obj/item/stack/cable_coil,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Ap" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 4
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"Ay" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = 4;
+	pixel_y = 7
+	},
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = -5;
+	pixel_y = 11
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"AD" = (
+/obj/effect/acid_hole,
+/turf/closed/wall/shiva/prefabricated/white,
+/area/shiva/interior/lz2_habs)
+"AG" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/food/drinks/bottle/rum{
+	pixel_x = 5;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Bp" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "snow_mat"
+	},
+/area/shiva/exterior/cp_lz2)
+"Cb" = (
+/obj/structure/barricade/metal{
+	health = 200
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"CX" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/emails,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"DW" = (
+/obj/structure/surface/table,
+/obj/item/clipboard{
+	pixel_y = 6
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Ew" = (
+/obj/item/weapon/gun/shotgun/double/sawn,
+/obj/item/ammo_casing/bullet{
+	icon_state = "shell_7_1"
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"EK" = (
+/obj/item/stack/cable_coil/cut,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"Fg" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno/body,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"Fr" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"GH" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_6_1"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"Hn" = (
+/obj/structure/bed/chair/office/light,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"HH" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "snow_mat"
+	},
+/area/shiva/exterior/cp_lz2)
+"HY" = (
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "snow_mat"
+	},
+/area/shiva/exterior/cp_lz2)
+"Iv" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"IL" = (
+/obj/effect/decal/cleanable/blood/gibs/xeno,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Jy" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/shiva{
+	dir = 9;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"JF" = (
+/obj/structure/machinery/cm_vending/sorted/tech/electronics_storage,
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"JR" = (
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/cp_lz2)
+"Kp" = (
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"LZ" = (
+/obj/structure/filingcabinet,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"MD" = (
+/obj/structure/flora/bush/snow{
+	icon_state = "snowgrassgb_2"
+	},
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/cp_lz2)
+"Ny" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"NU" = (
+/obj/structure/barricade/metal,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"OR" = (
+/obj/item/ammo_magazine/shotgun/buckshot,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"Rc" = (
+/obj/structure/barricade/plasteel{
+	dir = 8;
+	health = 300
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"Rt" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_lz2)
+"Rx" = (
+/obj/structure/barricade/metal{
+	dir = 4;
+	health = 120
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"RL" = (
+/obj/item/storage/belt/shotgun/upp/heavybuck,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"RU" = (
+/obj/effect/landmark/corpsespawner/engineer,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"Ss" = (
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/exterior/cp_lz2)
+"SD" = (
+/obj/item/stack/cable_coil/cut,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"Tj" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/toolbox,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"TP" = (
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/lz2_habs)
+"TQ" = (
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"TR" = (
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/cp_lz2)
+"TT" = (
+/obj/structure/machinery/power/geothermal,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"Uc" = (
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"UM" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/lz2_habs)
+"Wq" = (
+/obj/structure/surface/table,
+/obj/item/paper_bin{
+	pixel_x = -6;
+	pixel_y = 9
+	},
+/obj/item/tool/pen/blue,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/lz2_habs)
+"WG" = (
+/obj/structure/surface/table,
+/obj/item/tool/pickaxe/plasmacutter,
+/turf/open/floor/shiva{
+	dir = 10;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"WU" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/tool,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/lz2_habs)
+"Xv" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_9_1"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/lz2_habs)
+"XW" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"Yl" = (
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/lz2_habs)
+"ZP" = (
+/turf/open/floor/shiva{
+	icon_state = "radiator_tile2"
+	},
+/area/shiva/interior/lz2_habs)
+
+(1,1,1) = {"
+zE
+zE
+wz
+wz
+wz
+wz
+wz
+oh
+vk
+vk
+oh
+vM
+JR
+"}
+(2,1,1) = {"
+zE
+wz
+wz
+cm
+cM
+fQ
+wz
+HY
+Bp
+HH
+Ss
+vM
+vM
+"}
+(3,1,1) = {"
+zE
+wz
+vx
+Kp
+Kp
+Am
+qq
+Bp
+HY
+HY
+Ss
+vM
+Rt
+"}
+(4,1,1) = {"
+zE
+wz
+ow
+Xv
+Kp
+UM
+Cb
+bz
+Bp
+HY
+oh
+vM
+MD
+"}
+(5,1,1) = {"
+wz
+wz
+sg
+Kp
+SD
+An
+EK
+Rc
+pg
+wz
+wz
+wz
+wz
+"}
+(6,1,1) = {"
+wz
+Ag
+oT
+Am
+Am
+pu
+Am
+mz
+zH
+wz
+Ay
+DW
+gN
+"}
+(7,1,1) = {"
+wz
+TT
+ZP
+jd
+nu
+pf
+um
+TQ
+hA
+eC
+XW
+Wq
+wz
+"}
+(8,1,1) = {"
+wz
+nE
+Jy
+aL
+kX
+RL
+Fr
+Fr
+Tj
+WG
+mn
+LZ
+wz
+"}
+(9,1,1) = {"
+wz
+TT
+ZP
+OR
+Kp
+tb
+RU
+Ew
+CX
+Ny
+TQ
+IL
+AD
+"}
+(10,1,1) = {"
+wz
+up
+ps
+Iv
+ao
+bS
+un
+Iv
+WU
+ru
+Yl
+LZ
+xT
+"}
+(11,1,1) = {"
+wz
+TT
+ZP
+Uc
+Kp
+TQ
+Kp
+TQ
+Kp
+Fg
+Hn
+Ao
+wz
+"}
+(12,1,1) = {"
+wz
+dA
+Am
+ck
+Am
+Am
+Am
+Am
+zH
+wz
+zW
+AG
+wz
+"}
+(13,1,1) = {"
+wz
+wz
+Uc
+Kp
+zy
+Am
+TP
+Ap
+Rx
+wz
+wz
+wz
+wz
+"}
+(14,1,1) = {"
+zE
+wz
+iu
+Kp
+Kp
+qb
+tO
+Bp
+HY
+HH
+oh
+TR
+vM
+"}
+(15,1,1) = {"
+zE
+wz
+rf
+Kp
+GH
+Am
+NU
+HY
+Bp
+HH
+Ss
+TR
+vM
+"}
+(16,1,1) = {"
+zE
+wz
+wz
+uT
+JF
+bf
+wz
+Bp
+HY
+HY
+Ss
+TR
+vM
+"}
+(17,1,1) = {"
+zE
+zE
+wz
+wz
+wz
+wz
+wz
+oh
+vk
+vk
+oh
+TR
+vM
+"}

@@ -1,0 +1,1466 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"am" = (
+/obj/effect/vehicle_spawner/tank/decrepit{
+	dir = 1;
+	color = "#4a9eed"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"as" = (
+/obj/effect/landmark/crap_item,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"ay" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"ba" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"bo" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"bq" = (
+/obj/effect/spawner/random/claymore/midchance{
+	dir = 1
+	},
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"bX" = (
+/obj/item/stack/medical/ointment,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"cX" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 1
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"df" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = -4;
+	pixel_y = 9
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"dq" = (
+/obj/effect/landmark/crap_item,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"dX" = (
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"ef" = (
+/obj/structure/machinery/vending/snack{
+	icon_state = "snack-broken"
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"eq" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_y = 28
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"eK" = (
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"fo" = (
+/obj/effect/landmark/crap_item,
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"fA" = (
+/obj/structure/flora/bush/ausbushes/var3/sparsegrass,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"fF" = (
+/obj/item/clothing/under/marine/veteran/pmc{
+	pixel_x = -7;
+	pixel_y = 9
+	},
+/obj/effect/spawner/gibspawner/human,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"gj" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/medbay)
+"hk" = (
+/turf/open/gm/dirt,
+/area/lv624/ground/colony/south_medbay_road)
+"hm" = (
+/obj/structure/girder/displaced,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"hn" = (
+/obj/structure/flora/bush/ausbushes/genericbush,
+/obj/item/stack/rods,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"hG" = (
+/obj/structure/machinery/medical_pod/sleeper,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"hN" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_1"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"ie" = (
+/turf/closed/wall,
+/area/lv624/lazarus/medbay)
+"iD" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/food/snacks/pie,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"iR" = (
+/obj/structure/machinery/power/apc/no_power/north,
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"jd" = (
+/obj/item/tool/extinguisher,
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3";
+	dir = 1
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"ju" = (
+/obj/structure/machinery/iv_drip,
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/medbay)
+"jH" = (
+/obj/structure/bed,
+/obj/effect/landmark/corpsespawner/engineer,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"jK" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 4
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"km" = (
+/obj/item/reagent_container/spray,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"kt" = (
+/turf/open/gm/dirtgrassborder/grassdirt_corner2/north_west,
+/area/lv624/ground/colony/south_medbay_road)
+"lu" = (
+/obj/structure/window_frame/colony/reinforced,
+/obj/item/stack/rods,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"lx" = (
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"lB" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_1"
+	},
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"lI" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor,
+/area/lv624/lazarus/medbay)
+"lL" = (
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = 2
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"lM" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/whitebluecorner/north,
+/area/lv624/lazarus/medbay)
+"lQ" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	name = "Hydroponics"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"mk" = (
+/obj/item/weapon/gun/rifle/nsg23/no_lock,
+/turf/open/floor/whitebluecorner/east,
+/area/lv624/lazarus/medbay)
+"mt" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"mA" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"mJ" = (
+/obj/item/device/analyzer/plant_analyzer,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"nr" = (
+/obj/structure/window_frame/colony/reinforced,
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"nw" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"nL" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/whitebluecorner/west,
+/area/lv624/lazarus/medbay)
+"nY" = (
+/obj/item/clothing/under/colonist,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"oS" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/obj/structure/barricade/metal/wired,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"pa" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_y = 28
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"pq" = (
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/ground/colony/south_medbay_road)
+"pr" = (
+/obj/structure/barricade/metal/wired{
+	dir = 1
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"pE" = (
+/obj/item/tool/crowbar,
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3";
+	dir = 8
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"pT" = (
+/obj/structure/flora/jungle/plantbot1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"pZ" = (
+/obj/structure/filingcabinet,
+/obj/structure/machinery/light,
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/medbay)
+"qa" = (
+/obj/structure/girder/displaced,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"qd" = (
+/obj/item/hardpoint/holder/tank_turret{
+	color = "#4a9eed"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"qK" = (
+/turf/open/floor,
+/area/lv624/lazarus/hydroponics)
+"qU" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_1"
+	},
+/turf/open/floor/whiteblue/east,
+/area/lv624/lazarus/medbay)
+"sg" = (
+/obj/structure/machinery/body_scanconsole,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"sk" = (
+/obj/item/hardpoint/locomotion/treads,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"sq" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor,
+/area/lv624/lazarus/hydroponics)
+"sr" = (
+/obj/structure/flora/bush/ausbushes/genericbush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"st" = (
+/obj/structure/machinery/optable,
+/obj/item/tank/anesthetic,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"sE" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"td" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"tK" = (
+/obj/structure/machinery/light,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"tO" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"tP" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"tZ" = (
+/turf/open/floor/whiteblue/east,
+/area/lv624/lazarus/medbay)
+"vk" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_10"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"vw" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3";
+	dir = 1
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"vP" = (
+/obj/structure/surface/table,
+/obj/item/stack/medical/bruise_pack{
+	pixel_x = 3;
+	pixel_y = 3
+	},
+/obj/item/clothing/mask/surgical,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/item/storage/belt/medical/full,
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"vR" = (
+/obj/item/reagent_container/glass/bucket,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"vT" = (
+/obj/structure/machinery/cm_vending/sorted/medical/blood{
+	icon_state = "blood_broken"
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"wh" = (
+/obj/structure/girder,
+/turf/open/floor/plating,
+/area/lv624/lazarus/hydroponics)
+"xk" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_x = -30
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"xl" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3";
+	dir = 8
+	},
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/medbay)
+"xI" = (
+/obj/effect/landmark/crap_item,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"xW" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"yn" = (
+/obj/item/storage/firstaid/toxin,
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/medbay)
+"yF" = (
+/obj/vehicle/powerloader/ft,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"zE" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Ap" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/medbay)
+"Ax" = (
+/obj/structure/machinery/medical_pod/bodyscanner,
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_y = 28
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Ay" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"AD" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_3"
+	},
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"AG" = (
+/obj/structure/girder,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"AN" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Bh" = (
+/obj/structure/girder/displaced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/hydroponics)
+"Cg" = (
+/obj/item/hardpoint/primary/cannon,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"CB" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Dd" = (
+/obj/item/stack/rods,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"Dp" = (
+/obj/item/hardpoint/armor/paladin,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"DJ" = (
+/turf/open/floor,
+/area/lv624/lazarus/medbay)
+"Ex" = (
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"ER" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/medbay)
+"Fk" = (
+/obj/structure/bed,
+/obj/item/bedsheet/medical,
+/obj/effect/landmark/corpsespawner/clf/burst,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Fl" = (
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_3";
+	dir = 8
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Fm" = (
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/medbay)
+"Fz" = (
+/obj/structure/flora/bush/ausbushes/var3/fernybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"FA" = (
+/obj/effect/decal/cleanable/blood,
+/obj/item/explosive/grenade/high_explosive/pmc{
+	pixel_x = 6
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"FK" = (
+/obj/item/tool/hatchet{
+	pixel_x = 6;
+	pixel_y = 4
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"GL" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	dir = 2;
+	name = "Hydroponics"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"GN" = (
+/obj/item/ammo_magazine/hardpoint/ltb_cannon,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"GY" = (
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"Hv" = (
+/obj/item/reagent_container/hypospray,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"HG" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/medbay)
+"HU" = (
+/obj/structure/machinery/light,
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/medbay)
+"Ic" = (
+/obj/item/clothing/gloves/marine/veteran/pmc{
+	armor_bio = 10;
+	armor_bomb = 10;
+	armor_bullet = 15;
+	armor_energy = 15;
+	armor_internaldamage = 15;
+	armor_laser = 15;
+	armor_melee = 15;
+	armor_rad = 10;
+	name = "damaged WY PMC gloves"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"IA" = (
+/turf/open/floor/whitebluecorner,
+/area/lv624/lazarus/medbay)
+"IN" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/medbay)
+"IP" = (
+/obj/effect/landmark/crap_item,
+/turf/open/floor/whitebluecorner/west,
+/area/lv624/lazarus/medbay)
+"Ju" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3";
+	dir = 8
+	},
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/medbay)
+"JY" = (
+/obj/structure/machinery/cm_vending/sorted/medical/no_access{
+	icon_state = "med_broken"
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"Ka" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/masks{
+	pixel_x = -4
+	},
+/obj/item/storage/box/syringes{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Kc" = (
+/obj/structure/machinery/colony_floodlight,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"Ko" = (
+/obj/structure/flora/bush/ausbushes/var3/fernybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_west_jungle)
+"Kv" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"KJ" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2";
+	dir = 1
+	},
+/turf/open/floor,
+/area/lv624/lazarus/medbay)
+"KO" = (
+/obj/structure/fence,
+/obj/effect/landmark/nightmare{
+	insert_tag = "lv-hydro"
+	},
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/ground/colony/south_medbay_road)
+"Ll" = (
+/obj/structure/window/framed/colony,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"LI" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor,
+/area/lv624/lazarus/medbay)
+"LK" = (
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/hydroponics)
+"LY" = (
+/obj/effect/landmark/crap_item,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"Mb" = (
+/obj/structure/girder,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Mt" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Mz" = (
+/obj/item/tool/kitchen/utensil/fork,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"MQ" = (
+/obj/effect/spawner/random/claymore/midchance,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"Ny" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"NS" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Od" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/hydroponics)
+"Oq" = (
+/obj/structure/machinery/bioprinter,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Ot" = (
+/obj/item/limb/head/synth{
+	desc = "This appears to be the head of a synthetic, though it it is so destroyed there is no way in hell anyone is going to bring it back to even basic functionality.";
+	name = "shattered synthetic head";
+	pixel_x = 9;
+	pixel_y = 3;
+	icon_state = "scandinavian_head_m"
+	},
+/obj/item/clothing/suit/storage/marine/veteran/pmc/light/synth{
+	desc = "A serious modification of the standard Armat Systems M3 armor. This variant was designed for PMC Support Units in the field, with every armor insert removed. It's designed with the idea of a high speed lifesaver in mind. This set seems damaged...";
+	name = "damaged M4 Synthetic PMC armor";
+	pixel_x = -5;
+	pixel_y = -5
+	},
+/obj/effect/spawner/gibspawner/robot,
+/obj/item/robot_parts/arm/l_arm,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"OF" = (
+/obj/structure/flora/jungle/planttop1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"PA" = (
+/obj/structure/flora/bush/ausbushes/ausbush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"PD" = (
+/obj/effect/decal/cleanable/blood,
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"PO" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_west_jungle)
+"Qn" = (
+/obj/item/storage/firstaid,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"QP" = (
+/obj/structure/machinery/cm_vending/sorted/medical/no_access,
+/obj/structure/medical_supply_link,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Rl" = (
+/obj/structure/machinery/sleep_console,
+/obj/structure/extinguisher_cabinet{
+	pixel_y = 30
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"RI" = (
+/obj/item/bedsheet/medical,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Sf" = (
+/obj/item/hardpoint/secondary/m56cupola,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Sv" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_10"
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Td" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor,
+/area/lv624/lazarus/hydroponics)
+"Ti" = (
+/obj/structure/machinery/vending/coffee{
+	icon_state = "coffee-broken"
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"Tu" = (
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/grassdirt_corner/north_west,
+/area/lv624/ground/colony/south_medbay_road)
+"TV" = (
+/obj/effect/landmark/corpsespawner/clf/burst,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"TY" = (
+/obj/effect/landmark/monkey_spawn,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/south_medbay_road)
+"Ua" = (
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"Uo" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/medidoor/colony{
+	req_one_access = null
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"UP" = (
+/obj/item/hardpoint/support/artillery_module,
+/obj/structure/barricade/metal/wired{
+	dir = 4
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"UU" = (
+/obj/structure/flora/jungle/planttop1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"VB" = (
+/obj/structure/machinery/power/apc/no_power/north,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"VE" = (
+/obj/structure/flora/jungle/plantbot1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/north_jungle)
+"VI" = (
+/obj/effect/landmark/corpsespawner/wy/manager,
+/obj/structure/barricade/plasteel{
+	icon_state = "plasteel_closed_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Wr" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/whiteblue/northeast,
+/area/lv624/lazarus/medbay)
+"WA" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"WP" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/whiteblue/north,
+/area/lv624/lazarus/medbay)
+"WW" = (
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/ground/colony/north_nexus_road)
+"WX" = (
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/ground/colony/south_medbay_road)
+"Xs" = (
+/turf/open/gm/dirt,
+/area/lv624/ground/colony/north_nexus_road)
+"Xw" = (
+/turf/open/gm/dirtgrassborder/grassdirt_corner2/north_east,
+/area/lv624/ground/colony/north_nexus_road)
+"Xy" = (
+/obj/item/ammo_magazine/hardpoint/m56_cupola,
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"XC" = (
+/obj/structure/surface/table,
+/obj/item/clothing/glasses/hud/health,
+/obj/effect/landmark/crap_item,
+/obj/item/reagent_container/spray/cleaner,
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"XW" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Ya" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2";
+	dir = 1
+	},
+/turf/open/floor,
+/area/lv624/lazarus/hydroponics)
+"Yc" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2";
+	dir = 1
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"YM" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/surgical_tray,
+/obj/item/reagent_container/spray/cleaner{
+	desc = "Someone has crossed out the Space from Space Cleaner and written in Surgery. 'Do not remove under punishment of death!!!' is scrawled on the back.";
+	name = "Surgery Cleaner"
+	},
+/turf/open/floor/whitebluefull,
+/area/lv624/lazarus/medbay)
+"Zh" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/green/northwest,
+/area/lv624/lazarus/hydroponics)
+"Zr" = (
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"Zs" = (
+/obj/structure/window_frame/colony,
+/obj/effect/decal/cleanable/blood/drip,
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"ZB" = (
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+"ZO" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/medidoor/colony{
+	dir = 2;
+	name = "\improper Medical Bay";
+	req_one_access = null
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/medbay)
+
+(1,1,1) = {"
+mt
+mt
+Fz
+mt
+Fm
+Ll
+Ll
+Zs
+Ll
+ie
+PO
+PO
+Ko
+PO
+"}
+(2,1,1) = {"
+mt
+Fm
+Fm
+Fm
+Fm
+hm
+CB
+CB
+AG
+ie
+Ll
+Ll
+ie
+Tu
+"}
+(3,1,1) = {"
+mt
+Fm
+XC
+Ka
+ie
+ie
+eq
+AN
+nL
+Ap
+Ju
+xl
+Ll
+pq
+"}
+(4,1,1) = {"
+mt
+Fm
+vP
+IN
+yn
+ie
+bX
+bo
+Zr
+nY
+Zr
+gj
+Ll
+pq
+"}
+(5,1,1) = {"
+Fm
+Fm
+iR
+fF
+fo
+Uo
+Zr
+as
+Fk
+jH
+RI
+HU
+ie
+ie
+"}
+(6,1,1) = {"
+Fm
+hG
+lM
+Hv
+VI
+Zr
+Zr
+Zr
+ZB
+Mz
+Zr
+IP
+HG
+Ll
+"}
+(7,1,1) = {"
+Fm
+Rl
+Ot
+FA
+QP
+ie
+Ti
+Zr
+iD
+JY
+bo
+dX
+td
+Uo
+"}
+(8,1,1) = {"
+Fm
+Ax
+Zr
+Ic
+Oq
+ie
+ef
+vk
+df
+vT
+Zr
+km
+ay
+Zr
+"}
+(9,1,1) = {"
+Fm
+sg
+mk
+as
+td
+Uo
+Zr
+Zr
+Qn
+bo
+lL
+IA
+ER
+Ll
+"}
+(10,1,1) = {"
+Fm
+Fm
+Ua
+TV
+PD
+Zr
+Zr
+ZB
+Zr
+dX
+Zr
+pZ
+ie
+ie
+"}
+(11,1,1) = {"
+mt
+Fm
+Wr
+tZ
+ju
+ie
+WP
+bo
+Zr
+as
+mA
+gj
+Ll
+pq
+"}
+(12,1,1) = {"
+mt
+Fm
+YM
+st
+ie
+ie
+pa
+Zr
+IA
+NS
+qU
+lB
+Ll
+pq
+"}
+(13,1,1) = {"
+mt
+Fm
+Fm
+Fm
+Fm
+Sv
+Zr
+Zr
+Sv
+ie
+Ll
+Ll
+ie
+WX
+"}
+(14,1,1) = {"
+mt
+mt
+mt
+mt
+Fm
+Fm
+Zr
+ZO
+Fm
+Fm
+xW
+xW
+xW
+WX
+"}
+(15,1,1) = {"
+mt
+UU
+VE
+mt
+mt
+Fm
+DJ
+DJ
+Fm
+xW
+OF
+pT
+xW
+WX
+"}
+(16,1,1) = {"
+mt
+LY
+Ex
+bq
+mt
+LI
+KJ
+lI
+LI
+xW
+TY
+Kc
+xW
+WX
+"}
+(17,1,1) = {"
+mt
+mt
+mt
+fA
+mt
+sq
+Ya
+Td
+sq
+xW
+MQ
+xW
+xI
+KO
+"}
+(18,1,1) = {"
+mt
+sr
+mt
+Ex
+Ex
+LK
+qK
+qK
+LK
+xW
+xW
+xW
+xW
+WX
+"}
+(19,1,1) = {"
+mt
+Dd
+Ex
+hn
+LK
+LK
+lx
+GL
+LK
+LK
+xW
+xW
+xW
+WX
+"}
+(20,1,1) = {"
+PA
+LK
+ba
+nr
+LK
+VB
+pE
+Fl
+xk
+LK
+ba
+ba
+LK
+WX
+"}
+(21,1,1) = {"
+Ex
+nr
+qa
+qa
+pr
+lx
+dq
+lx
+lx
+tP
+WA
+AD
+ba
+kt
+"}
+(22,1,1) = {"
+Ex
+ba
+Mb
+Ny
+pr
+vR
+Sf
+nw
+sk
+tO
+lx
+Kv
+ba
+hk
+"}
+(23,1,1) = {"
+LK
+LK
+zE
+Zh
+lx
+eK
+lx
+lx
+eK
+lx
+yF
+tK
+LK
+LK
+"}
+(24,1,1) = {"
+ba
+Yc
+lx
+tO
+lx
+lx
+lx
+lx
+lx
+nw
+Dp
+lx
+XW
+ba
+"}
+(25,1,1) = {"
+lQ
+jd
+lx
+Cg
+lx
+lx
+am
+lx
+lx
+dq
+Xy
+lx
+Ay
+lQ
+"}
+(26,1,1) = {"
+lx
+vw
+lx
+nw
+lx
+lx
+lx
+lx
+lx
+mJ
+lx
+tO
+hN
+lx
+"}
+(27,1,1) = {"
+ba
+vw
+lx
+GN
+lx
+lx
+FK
+lx
+lx
+lx
+eK
+lx
+Ay
+ba
+"}
+(28,1,1) = {"
+LK
+LK
+jK
+UP
+lx
+tO
+GN
+Xy
+eK
+qd
+lx
+tK
+LK
+LK
+"}
+(29,1,1) = {"
+GY
+ba
+Od
+Od
+pr
+lx
+dq
+lx
+lx
+lx
+nw
+XW
+ba
+Xs
+"}
+(30,1,1) = {"
+Ex
+nr
+wh
+Bh
+cX
+lx
+lx
+tO
+lx
+lx
+sE
+oS
+ba
+Xw
+"}
+(31,1,1) = {"
+mt
+LK
+lu
+nr
+LK
+sE
+Mt
+Mt
+sE
+LK
+ba
+ba
+LK
+WW
+"}
+(32,1,1) = {"
+Ex
+GY
+Ex
+Ex
+LK
+ba
+lx
+GL
+ba
+LK
+mt
+mt
+mt
+WW
+"}

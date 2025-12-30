@@ -1,0 +1,1345 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ag" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	name = "\improper Workshop Storage";
+	req_one_access = null
+	},
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"aB" = (
+/obj/effect/decal/cleanable/blood/drip,
+/obj/item/ammo_magazine/sniper/svd,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"bk" = (
+/obj/structure/barricade/wooden{
+	dir = 1;
+	pixel_y = 7
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"bv" = (
+/obj/structure/barricade/metal{
+	dir = 2
+	},
+/turf/open/floor/whiteyellow/southeast,
+/area/lv624/lazarus/corporate_dome)
+"bx" = (
+/obj/structure/flora/jungle/vines/light_2,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"ca" = (
+/obj/structure/machinery/vending/snack,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/corporate_dome)
+"ch" = (
+/obj/structure/largecrate/black_market/clf_supplies,
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/corporate_dome)
+"cq" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/ammo_magazine/rifle/mar40/lmg{
+	pixel_x = -7;
+	pixel_y = -4
+	},
+/obj/item/ammo_magazine/rifle/mar40/lmg{
+	pixel_x = 6;
+	pixel_y = -4
+	},
+/obj/item/ammo_magazine/rifle/mar40/lmg{
+	pixel_y = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"cw" = (
+/obj/structure/flora/jungle/vines/heavy,
+/obj/structure/flora/bush/ausbushes/pointybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"cD" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/rifle/mar40{
+	pixel_y = -1
+	},
+/obj/item/weapon/gun/rifle/mar40{
+	pixel_y = 6
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"ee" = (
+/turf/open/floor/whiteyellow/west,
+/area/lv624/lazarus/corporate_dome)
+"el" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/east,
+/area/lv624/lazarus/corporate_dome)
+"ev" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"ex" = (
+/obj/effect/decal/cleanable/blood/drip,
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"eO" = (
+/obj/structure/window_frame/colony/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"fq" = (
+/obj/structure/window/framed/colony/reinforced,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"fr" = (
+/obj/structure/window_frame/colony/reinforced,
+/obj/item/shard,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"fQ" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"gc" = (
+/obj/item/weapon/pole/fancy_cane,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"gx" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_9_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"gF" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med/limited{
+	pixel_x = 29
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"gH" = (
+/obj/structure/flora/bush/ausbushes/var3/fullgrass,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/west_tcomms_road)
+"hr" = (
+/obj/structure/machinery/door_control{
+	id = "garage_lv";
+	name = "Garage Shutters";
+	pixel_x = -28
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"hK" = (
+/obj/item/weapon/gun/rifle/sniper/svd,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"hY" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/flashlight/lamp{
+	pixel_x = -7;
+	pixel_y = 15
+	},
+/obj/item/ashtray/glass,
+/obj/item/clothing/mask/cigarette,
+/obj/item/clothing/mask/cigarette{
+	pixel_x = 6;
+	pixel_y = 12
+	},
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/corporate_dome)
+"il" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	locked = 1;
+	name = "\improper Corporation Dome"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"iw" = (
+/obj/structure/flora/jungle/vines/light_3,
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"iB" = (
+/obj/structure/barricade/metal{
+	dir = 2
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"jq" = (
+/obj/structure/showcase,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/obj/structure/window/reinforced,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+"jC" = (
+/turf/open/floor/whitebluecorner/east,
+/area/lv624/lazarus/corporate_dome)
+"jU" = (
+/obj/structure/flora/jungle/vines/heavy,
+/obj/structure/flora/jungle/plantbot1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"kt" = (
+/obj/structure/cargo_container/arious/leftmid,
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"kD" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"kE" = (
+/obj/structure/barricade/metal{
+	dir = 8;
+	health = 70
+	},
+/obj/structure/sign/poster/clf{
+	pixel_y = 34
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"kG" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"kN" = (
+/obj/structure/machinery/light,
+/obj/structure/prop/server_equipment/laptop/on{
+	color = "#4a9eed";
+	name = "CLF Data Laptop";
+	anchored = 0
+	},
+/obj/item/device/encryptionkey/clf,
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"kX" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/paper_bin/wy{
+	pixel_y = 8
+	},
+/obj/item/tool/pen/clicky,
+/obj/item/tool/pen/red/clicky{
+	pixel_y = 6
+	},
+/turf/open/floor/whiteyellow/northeast,
+/area/lv624/lazarus/corporate_dome)
+"kZ" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/west_tcomms_road)
+"la" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/west_central_jungle)
+"le" = (
+/obj/structure/machinery/atm{
+	name = "Weyland-Yutani Automatic Teller Machine";
+	pixel_y = 30
+	},
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+"ln" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/whiteyellowcorner/west,
+/area/lv624/lazarus/corporate_dome)
+"lv" = (
+/obj/structure/flora/jungle/vines/light_3,
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/west_central_jungle)
+"lK" = (
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"lM" = (
+/turf/open/floor/whitebluecorner/north,
+/area/lv624/lazarus/corporate_dome)
+"lN" = (
+/obj/item/paper/prison_station/pirate_note/clfship,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"mg" = (
+/turf/open/floor/whiteyellowcorner/east,
+/area/lv624/lazarus/corporate_dome)
+"ms" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	name = "\improper Corporation Dome"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"oi" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"oP" = (
+/obj/structure/bed/chair/office/light,
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/corporate_dome)
+"pf" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_3_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"ps" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/whitebluecorner/north,
+/area/lv624/lazarus/corporate_dome)
+"pH" = (
+/turf/open/floor/whitebluecorner/west,
+/area/lv624/lazarus/corporate_dome)
+"pN" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	dir = 1;
+	name = "\improper Corporation Office"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"qb" = (
+/obj/structure/showcase,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/window/reinforced,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteblue/northeast,
+/area/lv624/lazarus/corporate_dome)
+"qu" = (
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/corporate_dome)
+"qN" = (
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"qO" = (
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/obj/structure/showcase,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/corporate_dome)
+"rp" = (
+/obj/item/stack/rods,
+/obj/item/shard,
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/turf/open/floor/whiteyellow/east,
+/area/lv624/lazarus/corporate_dome)
+"rF" = (
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"sB" = (
+/obj/structure/cargo_container/arious/right,
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"sV" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/westright{
+	dir = 2;
+	layer = 2.9
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"tb" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"tg" = (
+/obj/structure/flora/jungle/vines/light_3,
+/obj/structure/flora/jungle/vines/heavy,
+/obj/structure/window/framed/colony/reinforced,
+/obj/structure/flora/jungle/planttop1,
+/turf/open/floor/plating,
+/area/lv624/lazarus/corporate_dome)
+"tl" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	name = "\improper Garage";
+	req_one_access = null
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"tm" = (
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"tQ" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"tZ" = (
+/obj/structure/machinery/telecomms/allinone{
+	name = "CLF Telecommunications Mainframe";
+	color = "#4a9eed"
+	},
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"uh" = (
+/obj/structure/largecrate/black_market/clf_supplies,
+/obj/structure/sign/poster/clf{
+	pixel_y = 34
+	},
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+"uu" = (
+/obj/item/ammo_magazine/sniper/svd,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"uy" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/lazarus/landing_zones/lz2)
+"uC" = (
+/obj/effect/decal/cleanable/blood/drip,
+/obj/item/storage/firstaid/toxin/empty,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"uT" = (
+/obj/structure/barricade/metal/wired{
+	dir = 1;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"vm" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/lazarus/landing_zones/lz2)
+"vL" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"wC" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/corporate_dome)
+"wJ" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"wZ" = (
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"xa" = (
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"xj" = (
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/west_central_jungle)
+"xI" = (
+/obj/structure/barricade/metal/wired,
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/corporate_dome)
+"xY" = (
+/obj/structure/barricade/metal{
+	dir = 2
+	},
+/turf/open/floor/whiteyellow,
+/area/lv624/lazarus/corporate_dome)
+"yK" = (
+/turf/open/floor/whiteyellowcorner/north,
+/area/lv624/lazarus/corporate_dome)
+"yL" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteyellowcorner/west,
+/area/lv624/lazarus/corporate_dome)
+"yX" = (
+/obj/item/ammo_magazine/smg/mp5,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"zG" = (
+/obj/structure/flora/jungle/vines/light_3,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"zI" = (
+/turf/open/floor/whiteyellowcorner,
+/area/lv624/lazarus/corporate_dome)
+"zJ" = (
+/obj/structure/flora/jungle/vines/light_1,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"zP" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_10_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"AD" = (
+/obj/structure/machinery/vending/cigarette,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/corporate_dome)
+"AN" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_9_1"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"AT" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_6_1"
+	},
+/obj/item/ammo_magazine/smg/mp5,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"AU" = (
+/obj/effect/acid_hole,
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"Bb" = (
+/obj/item/weapon/gun/rifle/mar40/lmg{
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"Bt" = (
+/obj/structure/largecrate/supply/ammo/m56d,
+/obj/structure/largecrate/supply/ammo/m56d{
+	pixel_y = 11;
+	pixel_x = 5
+	},
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"BD" = (
+/obj/structure/flora/jungle/vines/light_3,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"BS" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	dir = 8;
+	id = "garage_lv";
+	name = "\improper Garage"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"Cy" = (
+/obj/structure/barricade/metal{
+	dir = 2
+	},
+/turf/open/floor/whiteyellow/southwest,
+/area/lv624/lazarus/corporate_dome)
+"CE" = (
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"CP" = (
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/turf/open/floor/whiteyellow/southeast,
+/area/lv624/lazarus/corporate_dome)
+"DG" = (
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/showcase,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/corporate_dome)
+"DL" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"DQ" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Ej" = (
+/obj/item/weapon/gun/smg/mp5,
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_3_1"
+	},
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Es" = (
+/obj/effect/acid_hole{
+	dir = 4
+	},
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"Ey" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_1_1"
+	},
+/obj/item/ammo_magazine/smg/mp5,
+/obj/structure/barricade/wooden{
+	dir = 1;
+	pixel_y = 7
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Ez" = (
+/obj/structure/flora/bush/ausbushes/grassybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/lazarus/landing_zones/lz2)
+"EO" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/whiteyellowcorner/east,
+/area/lv624/lazarus/corporate_dome)
+"Fe" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/tool/shovel/etool/folded,
+/obj/item/tool/soap/deluxe{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/structure/sign/poster/clf{
+	pixel_y = 34
+	},
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"Fp" = (
+/obj/item/shard,
+/turf/open/floor/whiteyellow/southwest,
+/area/lv624/lazarus/corporate_dome)
+"FK" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"FO" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/ammo_magazine/smg/mp5,
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/corporate_dome)
+"FS" = (
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"Gl" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteblue/northeast,
+/area/lv624/lazarus/corporate_dome)
+"Gz" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 1;
+	name = "\improper Corporate Liaison"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"GC" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/corporate_dome)
+"Ih" = (
+/obj/structure/flora/jungle/vines/heavy,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"Il" = (
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/turf/open/floor/whiteyellow/east,
+/area/lv624/lazarus/corporate_dome)
+"Iw" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"IC" = (
+/obj/structure/flora/jungle/vines/light_2,
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/west_central_jungle)
+"IE" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 1;
+	locked = 1;
+	name = "\improper Storage Room"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/lv624/lazarus/corporate_dome)
+"IQ" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/whiteblue/northeast,
+/area/lv624/lazarus/corporate_dome)
+"Ji" = (
+/obj/structure/machinery/door_control{
+	id = "garage_lv";
+	name = "Garage Shutters";
+	pixel_y = -28
+	},
+/turf/open/floor/plating/asteroidwarning,
+/area/lv624/lazarus/landing_zones/lz2)
+"KC" = (
+/obj/item/storage/fancy/cigarettes/emeraldgreen,
+/turf/open/floor/whitebluecorner/east,
+/area/lv624/lazarus/corporate_dome)
+"Lx" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/paper_bin/wy{
+	pixel_y = 8
+	},
+/obj/item/tool/pen/clicky,
+/turf/open/floor/whitebluecorner,
+/area/lv624/lazarus/corporate_dome)
+"LC" = (
+/obj/structure/largecrate/supply/supplies/mre{
+	desc = "A supply crate containing fifty reposessed USCM MRE packets.";
+	name = "\improper CLF Supply MRE crate (x50)"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Mp" = (
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"ML" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/largecrate/supply/supplies/flares,
+/turf/open/floor/whiteblue/southwest,
+/area/lv624/lazarus/corporate_dome)
+"MN" = (
+/obj/structure/flora/jungle/vines/light_2,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/corporate_dome)
+"Ot" = (
+/obj/structure/machinery/computer/telecomms/traffic{
+	pixel_y = 20;
+	color = "#4a9eed"
+	},
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"OA" = (
+/obj/structure/machinery/vending/cola,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+"OF" = (
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/colony/west_tcomms_road)
+"PF" = (
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/lazarus/landing_zones/lz2)
+"PO" = (
+/obj/structure/bookcase/manuals/medical,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteyellow/southeast,
+/area/lv624/lazarus/corporate_dome)
+"PV" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/tool/crowbar,
+/obj/item/reagent_container/spray/cleaner,
+/turf/open/floor/whiteyellow/northwest,
+/area/lv624/lazarus/corporate_dome)
+"Qg" = (
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/landing_zones/lz2)
+"Qq" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"QR" = (
+/obj/structure/largecrate/black_market/clf_supplies,
+/turf/open/floor/whiteblue/west,
+/area/lv624/lazarus/corporate_dome)
+"QX" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"Rc" = (
+/obj/structure/bookcase,
+/obj/item/book/manual/research_and_development,
+/obj/item/book/manual/medical_diagnostics_manual,
+/obj/item/book/manual/security_space_law,
+/turf/open/floor/whiteblue/northeast,
+/area/lv624/lazarus/corporate_dome)
+"Ro" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/west_central_jungle)
+"Rw" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"RO" = (
+/obj/effect/decal/cleanable/blood,
+/obj/structure/bed/roller,
+/obj/effect/landmark/corpsespawner/wygoon,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"So" = (
+/obj/item/storage/firstaid/adv/empty,
+/obj/structure/machinery/door_control{
+	id = "secure_outer_blast";
+	name = "Secure Outer Doors";
+	pixel_x = 25;
+	pixel_y = -5
+	},
+/obj/structure/phone_base/colony_net{
+	phone_category = "Lazarus Landing";
+	phone_color = "blue";
+	phone_id = "Corporate Office";
+	pixel_y = 24
+	},
+/turf/open/floor/whiteyellow/northeast,
+/area/lv624/lazarus/corporate_dome)
+"SD" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_9_1"
+	},
+/turf/open/floor/whiteyellow,
+/area/lv624/lazarus/corporate_dome)
+"SX" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	name = "\improper Workshop Storage";
+	req_one_access = null
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/corporate_dome)
+"TC" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 6
+	},
+/obj/item/storage/toolbox/electrical,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/whiteblue/east,
+/area/lv624/lazarus/corporate_dome)
+"Um" = (
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/weapon/gun/smg/mp5,
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"UT" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/bed/chair{
+	dir = 1
+	},
+/turf/open/floor/whiteblue/southeast,
+/area/lv624/lazarus/corporate_dome)
+"VB" = (
+/obj/structure/barricade/metal/wired{
+	dir = 1;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Wm" = (
+/obj/structure/sink{
+	dir = 4;
+	pixel_x = 11
+	},
+/turf/open/floor/plating/asteroidfloor/north,
+/area/lv624/lazarus/corporate_dome)
+"Wt" = (
+/obj/structure/machinery/telecomms/relay/preset/ice_colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/almayer/tcomms,
+/area/lv624/lazarus/corporate_dome)
+"WL" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/whiteyellow/east,
+/area/lv624/lazarus/corporate_dome)
+"WT" = (
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/lazarus/landing_zones/lz2)
+"Xe" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	locked = 1;
+	name = "\improper Corporate Liaison"
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"Xt" = (
+/obj/item/device/flashlight/lamp/green{
+	pixel_x = 3
+	},
+/turf/open/floor/white,
+/area/lv624/lazarus/corporate_dome)
+"XF" = (
+/obj/structure/safe{
+	spawnkey = 0
+	},
+/obj/item/coin/diamond,
+/obj/item/m_gift,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/item/clothing/head/helmet/marine/veteran/pmc,
+/obj/item/clothing/under/marine/veteran/pmc,
+/obj/item/storage/fancy/cigar,
+/turf/open/floor/whiteyellow/northeast,
+/area/lv624/lazarus/corporate_dome)
+"XV" = (
+/obj/structure/surface/rack,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/item/clothing/shoes/dress,
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+"YN" = (
+/turf/open/floor/plating/asteroidwarning/north,
+/area/lv624/lazarus/landing_zones/lz2)
+"Zu" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/folder/black_random,
+/turf/open/floor/whiteblue,
+/area/lv624/lazarus/corporate_dome)
+"ZM" = (
+/obj/structure/flora/jungle/vines/light_2,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/west_central_jungle)
+"ZQ" = (
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/obj/structure/machinery/power/apc/power/north,
+/turf/open/floor/whiteblue/northwest,
+/area/lv624/lazarus/corporate_dome)
+
+(1,1,1) = {"
+uy
+PF
+YN
+Qg
+Ji
+CE
+CE
+CE
+CE
+CE
+CE
+CE
+WT
+vm
+gH
+kZ
+"}
+(2,1,1) = {"
+Ez
+CE
+BS
+BS
+BS
+CE
+fQ
+qN
+qN
+cD
+CE
+CE
+CE
+CE
+CE
+kZ
+"}
+(3,1,1) = {"
+uy
+CE
+QX
+tb
+QX
+hr
+qN
+uT
+vL
+qN
+CE
+Bb
+cq
+Bt
+CE
+kZ
+"}
+(4,1,1) = {"
+uy
+CE
+kt
+vL
+qN
+wZ
+qN
+uT
+qN
+vL
+SX
+Mp
+Mp
+Mp
+CE
+kZ
+"}
+(5,1,1) = {"
+Ez
+CE
+sB
+FS
+qN
+vL
+FS
+gF
+qN
+qN
+CE
+Fe
+Wm
+Mp
+CE
+OF
+"}
+(6,1,1) = {"
+CE
+CE
+CE
+CE
+CE
+CE
+CE
+CE
+tl
+CE
+CE
+CE
+CE
+ag
+CE
+CE
+"}
+(7,1,1) = {"
+CE
+OA
+GC
+FO
+ca
+CE
+jq
+lM
+Qq
+pH
+qO
+CE
+le
+qu
+xI
+CE
+"}
+(8,1,1) = {"
+il
+bk
+AN
+Iw
+xa
+ms
+VB
+lN
+Um
+RO
+zP
+ms
+xa
+ex
+oi
+ms
+"}
+(9,1,1) = {"
+xa
+VB
+Iw
+xa
+xa
+xa
+Ey
+Iw
+LC
+yX
+iB
+xa
+xa
+xa
+ev
+xa
+"}
+(10,1,1) = {"
+AU
+Gl
+el
+el
+AD
+CE
+qb
+jC
+xa
+xa
+DG
+CE
+IQ
+TC
+wC
+CE
+"}
+(11,1,1) = {"
+CE
+CE
+CE
+CE
+CE
+CE
+CE
+CE
+xa
+pN
+CE
+CE
+CE
+CE
+CE
+CE
+"}
+(12,1,1) = {"
+la
+xj
+CE
+CE
+uh
+QR
+ch
+kD
+uu
+Iw
+ML
+CE
+Ot
+tZ
+CE
+lK
+"}
+(13,1,1) = {"
+xj
+CE
+CE
+ZQ
+lM
+AT
+oP
+sV
+hK
+pf
+xa
+IE
+rF
+kN
+CE
+wJ
+"}
+(14,1,1) = {"
+xj
+CE
+XV
+ps
+Ej
+ex
+Zu
+kD
+xa
+aB
+UT
+CE
+Wt
+FK
+CE
+wJ
+"}
+(15,1,1) = {"
+xj
+CE
+Rc
+KC
+xa
+Lx
+hY
+CE
+xa
+pN
+CE
+CE
+CE
+CE
+DL
+ZM
+"}
+(16,1,1) = {"
+xj
+CE
+CE
+Es
+Xe
+CE
+CE
+CE
+kE
+uC
+yL
+ee
+Cy
+fq
+Rw
+Rw
+"}
+(17,1,1) = {"
+lv
+CE
+PV
+yK
+xa
+ln
+Fp
+eO
+gx
+kG
+iB
+xa
+xY
+tg
+jU
+Rw
+"}
+(18,1,1) = {"
+Ro
+CE
+XF
+mg
+kG
+Xt
+SD
+fr
+xa
+DQ
+tm
+zI
+bv
+iw
+Rw
+Rw
+"}
+(19,1,1) = {"
+la
+CE
+CE
+So
+EO
+gc
+xa
+Gz
+Iw
+xa
+zI
+PO
+tQ
+MN
+zJ
+ZM
+"}
+(20,1,1) = {"
+Ro
+xj
+CE
+CE
+kX
+WL
+rp
+kD
+Il
+Il
+CP
+tQ
+tQ
+Ih
+zJ
+Rw
+"}
+(21,1,1) = {"
+ZM
+Ro
+IC
+CE
+kD
+fr
+eO
+CE
+eO
+fr
+kD
+tQ
+cw
+BD
+bx
+zG
+"}

@@ -1,0 +1,1220 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ab" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 8
+	},
+/obj/structure/window/reinforced/tinted{
+	dir = 1
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/paper_bin,
+/obj/item/tool/pen/blue,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"aN" = (
+/obj/structure/machinery/firealarm{
+	dir = 8;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"aY" = (
+/obj/item/weapon/gun/energy/taser,
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"br" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"bu" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_10_1"
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"bO" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "xgibdown1"
+	},
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"cC" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"dL" = (
+/obj/structure/machinery/blackbox_recorder,
+/obj/item/prop/almayer/flight_recorder/colony{
+	pixel_x = -6;
+	pixel_y = 10
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"dR" = (
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"eY" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"fa" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/weapon/twohanded/fireaxe,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"fh" = (
+/obj/item/weapon/gun/pistol/vp78,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"fI" = (
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/obj/structure/barricade/sandbags{
+	dir = 1;
+	health = 25
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"fR" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 4
+	},
+/obj/structure/window/reinforced/tinted,
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/paper_bin,
+/obj/item/tool/pen/blue,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"gE" = (
+/obj/effect/decal/cleanable/blood{
+	layer = 3
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"gI" = (
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"gO" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/computer/cameras{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"id" = (
+/obj/item/stack/rods,
+/obj/item/shard{
+	icon_state = "large"
+	},
+/obj/structure/window_frame/colony/reinforced,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/s_admin)
+"iy" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"jG" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"jH" = (
+/obj/structure/machinery/power/apc{
+	dir = 8;
+	start_charge = 0
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"jN" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_7_1"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"kk" = (
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"kM" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/paper_bin,
+/obj/item/tool/stamp,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/structure/window/reinforced/tinted{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"ly" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 8
+	},
+/obj/structure/machinery/computer/station_alert{
+	dir = 4
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"lD" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 4
+	},
+/obj/structure/window/reinforced/tinted{
+	dir = 1
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/clipboard,
+/obj/item/tool/stamp,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"mI" = (
+/obj/effect/landmark/corpsespawner/pmc,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"mR" = (
+/obj/structure/machinery/firealarm{
+	dir = 8;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"nO" = (
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/obj/effect/decal/cleanable/blood{
+	layer = 3
+	},
+/obj/effect/landmark/corpsespawner/security,
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"oQ" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"pB" = (
+/obj/structure/bed/chair,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"qa" = (
+/obj/item/stack/rods,
+/obj/structure/window_frame/colony/reinforced,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/s_admin)
+"qt" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"qO" = (
+/obj/effect/decal/cleanable/blood{
+	layer = 3
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"rn" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"sx" = (
+/turf/closed/wall/shiva/prefabricated/reinforced,
+/area/shiva/interior/colony/s_admin)
+"sX" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"uw" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"uT" = (
+/obj/item/disk/nuclear,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"wV" = (
+/obj/item/clipboard,
+/obj/item/tool/pen/blue,
+/obj/item/stack/sheet/metal,
+/obj/item/shard{
+	icon_state = "large"
+	},
+/obj/item/shard{
+	icon_state = "large"
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/eastright{
+	name = "Security Desk"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"xp" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"xA" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "gib6"
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"zo" = (
+/obj/item/reagent_container/food/drinks/cans/ale{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/vomit{
+	icon_state = "vomit_2"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"zp" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/structure/girder,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"zr" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"zP" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_7_1"
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"Av" = (
+/obj/effect/landmark/corpsespawner/doctor,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Ax" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 8
+	},
+/obj/structure/window/reinforced/tinted,
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/clipboard,
+/obj/item/tool/stamp,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"AT" = (
+/obj/effect/landmark/corpsespawner/security,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Bv" = (
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"BD" = (
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"BF" = (
+/obj/structure/reagent_dispensers/water_cooler,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"BU" = (
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Cb" = (
+/obj/structure/barricade/sandbags{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"Cn" = (
+/obj/structure/girder,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"CW" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"Dz" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_9"
+	},
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_9";
+	pixel_y = 9;
+	pixel_x = 17
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"DB" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 8
+	},
+/obj/structure/window/reinforced/tinted,
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/clipboard,
+/obj/item/tool/stamp,
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"DY" = (
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Eh" = (
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Ej" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/structure/largecrate,
+/obj/structure/largecrate/random/barrel{
+	pixel_y = 18;
+	layer = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Fp" = (
+/obj/structure/barricade/wooden{
+	dir = 4;
+	pixel_y = 4
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"FN" = (
+/obj/structure/filingcabinet,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Gn" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"GR" = (
+/obj/structure/window/framed/shiva,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/s_admin)
+"Ic" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"Iy" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 4
+	},
+/obj/structure/machinery/computer/atmos_alert{
+	dir = 8
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Ji" = (
+/obj/effect/landmark/survivor_spawner,
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Jk" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Ju" = (
+/obj/structure/girder/displaced,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"JO" = (
+/obj/structure/machinery/door/airlock/almayer/command/colony{
+	dir = 1;
+	name = "\improper Colony Administration Office"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"JP" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	name = "\improper Panic Room Shutters"
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/s_admin)
+"Ko" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/faxmachine,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"KM" = (
+/obj/structure/largecrate/random/secure,
+/obj/structure/largecrate{
+	pixel_y = 20;
+	pixel_x = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"KU" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/comdoor/colony{
+	name = "\improper Colony Administration"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Lo" = (
+/obj/structure/filingcabinet,
+/obj/item/paper/research_notes,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"LA" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"LG" = (
+/obj/structure/machinery/firealarm{
+	dir = 4;
+	pixel_x = 24
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Nn" = (
+/obj/structure/machinery/door/airlock/almayer/security/glass/colony{
+	name = "\improper Colony Security Checkpoint"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Pa" = (
+/obj/structure/prop/ice_colony/tiger_rug{
+	icon_state = "White"
+	},
+/obj/effect/landmark/corpsespawner/wy,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Po" = (
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"Pv" = (
+/turf/closed/wall/shiva/prefabricated,
+/area/shiva/interior/colony/s_admin)
+"PT" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 4
+	},
+/obj/structure/machinery/computer/cameras{
+	dir = 8
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Qb" = (
+/obj/structure/machinery/photocopier,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Qs" = (
+/obj/structure/machinery/vending/cigarette/colony,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"QO" = (
+/obj/structure/bed/chair{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"QV" = (
+/obj/structure/closet/secure_closet/security,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Re" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/reagent_container/food/drinks/cans/ale{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/obj/item/reagent_container/food/drinks/cans/ale{
+	pixel_y = 10
+	},
+/obj/item/reagent_container/food/drinks/cans/ale{
+	pixel_x = 7;
+	pixel_y = 4
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"SR" = (
+/obj/item/stack/rods,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"ST" = (
+/obj/effect/decal/cleanable/vomit{
+	icon_state = "vomit_4"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"Uk" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/obj/structure/reagent_dispensers/water_cooler,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"UO" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/obj/effect/decal/cleanable/vomit,
+/turf/open/floor/wood,
+/area/shiva/interior/colony/s_admin)
+"US" = (
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"UY" = (
+/obj/structure/machinery/vending/snack,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Vr" = (
+/obj/structure/window/reinforced/tinted{
+	dir = 8
+	},
+/obj/structure/machinery/computer/communications{
+	dir = 4
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"WD" = (
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"WT" = (
+/obj/structure/barricade/metal{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Yl" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "gib6"
+	},
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	name = "\improper Panic Room Shutters"
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/s_admin)
+"Yq" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_10"
+	},
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_8"
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"Zc" = (
+/obj/structure/machinery/computer/cameras/wooden_tv{
+	pixel_y = 7
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Zf" = (
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Zt" = (
+/obj/structure/barricade/sandbags{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 1
+	},
+/area/shiva/interior/colony/s_admin)
+"Zv" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/good_item,
+/turf/open/floor/shiva{
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/colony/s_admin)
+"Zy" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "casing_7_1"
+	},
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret";
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+"ZX" = (
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/s_admin)
+
+(1,1,1) = {"
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+sx
+"}
+(2,1,1) = {"
+Pv
+Lo
+FN
+Uk
+br
+Zv
+jH
+dR
+BD
+mR
+dL
+sx
+"}
+(3,1,1) = {"
+Pv
+BU
+DY
+iy
+DY
+dR
+qO
+DY
+iy
+DY
+dR
+sx
+"}
+(4,1,1) = {"
+GR
+Cn
+lD
+Iy
+fR
+gI
+dR
+lD
+PT
+fR
+dR
+sx
+"}
+(5,1,1) = {"
+GR
+Ju
+ab
+Vr
+Ax
+dR
+AT
+ab
+ly
+DB
+eY
+sx
+"}
+(6,1,1) = {"
+Pv
+Ej
+kk
+Jk
+DY
+qO
+dR
+DY
+Jk
+DY
+dR
+JP
+"}
+(7,1,1) = {"
+GR
+jG
+Ji
+DY
+jN
+dR
+Pa
+uT
+gE
+DY
+dR
+JP
+"}
+(8,1,1) = {"
+GR
+Ju
+Zt
+gE
+DY
+fh
+dR
+DY
+mI
+DY
+xA
+Yl
+"}
+(9,1,1) = {"
+Pv
+zp
+Zt
+iy
+DY
+dR
+bu
+DY
+iy
+DY
+dR
+JP
+"}
+(10,1,1) = {"
+GR
+KM
+lD
+PT
+fR
+dR
+dR
+lD
+PT
+fR
+bO
+sx
+"}
+(11,1,1) = {"
+GR
+jG
+ab
+ly
+DB
+dR
+qO
+ab
+ly
+DB
+dR
+sx
+"}
+(12,1,1) = {"
+Pv
+WT
+DY
+Jk
+DY
+Av
+dR
+DY
+Jk
+DY
+dR
+sx
+"}
+(13,1,1) = {"
+Pv
+Qb
+Ko
+zr
+dR
+LG
+dR
+SR
+dR
+dR
+Gn
+sx
+"}
+(14,1,1) = {"
+sx
+Pv
+Pv
+Pv
+Pv
+Pv
+sx
+US
+ZX
+ZX
+DY
+sx
+"}
+(15,1,1) = {"
+Pv
+aN
+nO
+aY
+ST
+Re
+Pv
+rn
+Bv
+Bv
+rn
+sx
+"}
+(16,1,1) = {"
+Pv
+Zc
+zo
+Po
+Po
+fa
+Pv
+BF
+CW
+ZX
+DY
+Pv
+"}
+(17,1,1) = {"
+Pv
+QV
+Fp
+UO
+oQ
+gO
+Pv
+Eh
+ZX
+ZX
+DY
+JO
+"}
+(18,1,1) = {"
+sx
+sx
+Nn
+sx
+wV
+kM
+sx
+LA
+ZX
+ZX
+DY
+Pv
+"}
+(19,1,1) = {"
+qa
+Zf
+DY
+uw
+DY
+DY
+id
+fI
+ZX
+ZX
+DY
+sx
+"}
+(20,1,1) = {"
+KU
+Ic
+Ic
+Ic
+Ic
+Ic
+KU
+Cb
+Yq
+zP
+DY
+Pv
+"}
+(21,1,1) = {"
+DY
+Ic
+Ic
+Ic
+Ic
+Ic
+DY
+WD
+Zy
+Dz
+DY
+Pv
+"}
+(22,1,1) = {"
+GR
+pB
+DY
+DY
+DY
+QO
+GR
+Zt
+DY
+jN
+DY
+JO
+"}
+(23,1,1) = {"
+Pv
+Qs
+cC
+xp
+cC
+rn
+Pv
+qt
+UY
+sX
+Qs
+Pv
+"}
+(24,1,1) = {"
+Pv
+Pv
+Pv
+Pv
+Pv
+Pv
+Pv
+Pv
+Pv
+Pv
+sx
+sx
+"}

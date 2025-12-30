@@ -1,0 +1,1112 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aS" = (
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/plating/warnplate,
+/area/lv624/lazarus/engineering)
+"bw" = (
+/obj/structure/stairs/perspective{
+	dir = 4;
+	icon_state = "p_stair_full"
+	},
+/obj/structure/platform{
+	layer = 3.1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"bB" = (
+/obj/structure/filingcabinet/chestdrawer{
+	density = 0;
+	pixel_x = -8;
+	pixel_y = 16
+	},
+/obj/structure/filingcabinet{
+	density = 0;
+	pixel_x = 7;
+	pixel_y = 16
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"cR" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"dh" = (
+/turf/open/gm/dirt,
+/area/lv624/ground/colony/south_nexus_road)
+"dq" = (
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"dS" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"dZ" = (
+/obj/item/storage/pouch/tools/tactical/full{
+	color = "#4a9eed";
+	name = "CLF tactical tools pouch"
+	},
+/turf/open/floor/plating/warnplate/north,
+/area/lv624/lazarus/engineering)
+"eK" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/power/apc/no_power/north,
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"fH" = (
+/obj/structure/sign/poster/clf{
+	pixel_y = 34
+	},
+/obj/structure/reagent_dispensers/fueltank,
+/obj/effect/spawner/random/tool,
+/turf/open/floor/plating/warnplate,
+/area/lv624/lazarus/engineering)
+"fP" = (
+/obj/structure/barricade/metal/wired{
+	dir = 1;
+	icon_state = "metal_3"
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"gm" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_y = 30
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_x = -1
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"gr" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_x = -1;
+	pixel_y = 1
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"gR" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"hF" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/brown/northwest,
+/area/lv624/lazarus/comms)
+"hZ" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/item/clothing/head/hardhat/orange{
+	pixel_x = -7;
+	pixel_y = 13
+	},
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/west,
+/area/lv624/lazarus/engineering)
+"ib" = (
+/obj/effect/spawner/random/toolbox,
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/radio,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/structure/machinery/light,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"ik" = (
+/obj/item/ammo_casing/shell{
+	icon_state = "shell_3_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"iq" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_y = 30
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/ammo_casing/shell{
+	icon_state = "casing_2_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"ir" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate,
+/area/lv624/lazarus/engineering)
+"iu" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_y = 30
+	},
+/obj/structure/stairs/perspective{
+	dir = 4;
+	icon_state = "p_stair_full"
+	},
+/obj/structure/platform/stair_cut,
+/obj/item/clothing/head/hardhat/orange,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"iK" = (
+/obj/effect/spawner/random/powercell,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"jg" = (
+/obj/structure/flora/jungle/planttop1,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"kh" = (
+/obj/item/prop/alien/hugger,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"kr" = (
+/obj/structure/machinery/power/terminal{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/platebot,
+/area/lv624/lazarus/engineering)
+"kF" = (
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/obj/item/prop/folded_anti_tank_sadar,
+/turf/open/floor/plating/warnplate,
+/area/lv624/lazarus/engineering)
+"lp" = (
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/comms)
+"ls" = (
+/obj/structure/machinery/colony_floodlight,
+/turf/open/gm/dirtgrassborder/grassdirt_corner/south_east,
+/area/lv624/ground/jungle/east_central_jungle)
+"lW" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"mr" = (
+/obj/structure/machinery/power/smes/buildable{
+	capacity = 1e+006;
+	dir = 1
+	},
+/turf/open/floor/plating/platebotc,
+/area/lv624/lazarus/engineering)
+"mT" = (
+/obj/item/ammo_casing/shell{
+	icon_state = "shell_3_1"
+	},
+/turf/open/floor/plating/platebot,
+/area/lv624/lazarus/engineering)
+"nu" = (
+/obj/item/ammo_magazine/smg/fp9000,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"nB" = (
+/obj/item/weapon/gun/smg/fp9000,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"nX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_x = -1;
+	pixel_y = 2
+	},
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"oj" = (
+/obj/item/prop/folded_anti_tank_sadar,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"oo" = (
+/turf/closed/wall/r_wall,
+/area/lv624/lazarus/engineering)
+"oN" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"pQ" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/platform,
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/southeast,
+/area/lv624/lazarus/engineering)
+"qh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"qo" = (
+/obj/structure/surface/rack,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/structure/phone_base/colony_net{
+	phone_category = "Lazarus Landing";
+	phone_color = "yellow";
+	phone_id = "Engineering";
+	pixel_y = 24
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"qN" = (
+/obj/effect/landmark/survivor_spawner,
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_x = -1
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"qO" = (
+/obj/structure/foamed_metal,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass2,
+/area/lv624/lazarus/yggdrasil)
+"qY" = (
+/turf/open/floor/plating/warnplate/north,
+/area/lv624/lazarus/engineering)
+"ro" = (
+/obj/structure/bed,
+/obj/item/clothing/mask/cigarette/pipe,
+/obj/item/clothing/under/colonist,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"rH" = (
+/obj/structure/bookcase,
+/obj/item/book/manual/engineering_construction,
+/obj/item/book/manual/engineering_guide,
+/obj/item/book/manual/engineering_hacking,
+/obj/item/book/manual/atmospipes,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"sX" = (
+/turf/open/gm/dirtgrassborder/grassdirt_corner/south_west,
+/area/lv624/ground/jungle/east_central_jungle)
+"tq" = (
+/obj/structure/machinery/power/monitor{
+	name = "Main Power Grid Monitoring"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 2
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"tA" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"tV" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"uh" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/east,
+/area/lv624/lazarus/engineering)
+"uE" = (
+/obj/structure/machinery/power/terminal{
+	dir = 1
+	},
+/obj/item/clothing/gloves/yellow,
+/turf/open/floor/platebot,
+/area/lv624/lazarus/engineering)
+"uK" = (
+/obj/item/weapon/baseballbat/metal,
+/obj/item/device/lightreplacer,
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"uW" = (
+/obj/effect/spawner/random/toolbox,
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/fuelcell_recycler/full,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"vo" = (
+/obj/item/prop/alien/hugger,
+/turf/open/floor/plating/warnplate/northwest,
+/area/lv624/lazarus/engineering)
+"wg" = (
+/obj/effect/landmark/survivor_spawner,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"wP" = (
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/east_central_jungle)
+"xj" = (
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"yb" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"yC" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"yE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_x = 1;
+	pixel_y = 1
+	},
+/obj/item/ammo_magazine/smg/fp9000,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"yQ" = (
+/obj/structure/window_frame/colony/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/engineering)
+"yU" = (
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/south,
+/area/lv624/ground/colony/south_nexus_road)
+"zG" = (
+/obj/structure/bed/stool,
+/obj/item/prop/alien/hugger,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"zS" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"zV" = (
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Aq" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/platform,
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/southwest,
+/area/lv624/lazarus/engineering)
+"AV" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/largecrate/supply/supplies/water,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Bv" = (
+/obj/structure/stairs/perspective{
+	dir = 4;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"BB" = (
+/obj/structure/surface/rack,
+/obj/item/device/multitool,
+/turf/open/floor/brown/northwest,
+/area/lv624/lazarus/comms)
+"CG" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/folder,
+/obj/item/device/assembly/signaller,
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"CL" = (
+/turf/open/floor/plating/warnplate/east,
+/area/lv624/lazarus/engineering)
+"CW" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/engidoor/glass/colony{
+	name = "\improper Communications Dome";
+	req_one_access = null
+	},
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"CX" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	locked = 1;
+	name = "\improper Engineering Dome Office";
+	req_one_access = null
+	},
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"DZ" = (
+/obj/structure/machinery/power/monitor{
+	name = "Main Power Grid Monitoring"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"EY" = (
+/obj/structure/flora/bush/ausbushes/var3/fernybush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"Fq" = (
+/obj/structure/closet/toolcloset,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"FW" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	name = "\improper Engineering Dome";
+	req_access_txt = "100";
+	req_one_access = null
+	},
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"Gs" = (
+/obj/structure/bed/stool,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"GC" = (
+/obj/structure/flora/bush/ausbushes/reedbush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"GE" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/flashlight,
+/obj/effect/spawner/random/tool,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"GP" = (
+/obj/structure/machinery/colony_floodlight_switch{
+	pixel_y = 30
+	},
+/obj/item/device/assembly/voice,
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_x = -1
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Hu" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/tool/lighter,
+/obj/item/device/analyzer,
+/obj/item/device/multitool,
+/obj/item/device/assembly/prox_sensor,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/fuel_cell,
+/obj/item/fuel_cell,
+/obj/item/fuel_cell,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"HJ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/landmark/corpsespawner/clf/burst,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Ii" = (
+/obj/structure/sign/safety/maint,
+/obj/structure/fence,
+/turf/open/gm/dirtgrassborder/north,
+/area/lv624/ground/colony/south_nexus_road)
+"II" = (
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"JH" = (
+/obj/structure/sign/safety/high_voltage{
+	pixel_x = 7;
+	pixel_y = -32
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/tool/extinguisher,
+/obj/effect/spawner/random/powercell,
+/obj/item/device/assembly/infra,
+/obj/effect/spawner/random/powercell,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"JT" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor/plating,
+/area/lv624/lazarus/engineering)
+"Ku" = (
+/obj/structure/flora/bush/ausbushes/genericbush,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"KF" = (
+/obj/item/ammo_casing/shell{
+	icon_state = "casing_2_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Lu" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_1"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Ly" = (
+/obj/effect/landmark/corpsespawner/clf/burst,
+/turf/open/floor/plating/platebot,
+/area/lv624/lazarus/engineering)
+"Mv" = (
+/obj/structure/machinery/light,
+/obj/structure/bed/stool,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 2
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Mx" = (
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"MM" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/west,
+/area/lv624/lazarus/engineering)
+"Nm" = (
+/obj/structure/platform_decoration,
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/plating/warnplate/southeast,
+/area/lv624/lazarus/engineering)
+"NZ" = (
+/obj/structure/largecrate/black_market/clf_supplies,
+/turf/open/floor/plating/warnplate,
+/area/lv624/lazarus/engineering)
+"Oe" = (
+/obj/structure/lattice{
+	layer = 2.9
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/machinery/power/reactor/colony{
+	color = "#4a9eed"
+	},
+/turf/open/floor/plating/warnplate/east,
+/area/lv624/lazarus/engineering)
+"On" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Pa" = (
+/turf/closed/wall,
+/area/lv624/lazarus/engineering)
+"Pb" = (
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/plating/warnplate/southwest,
+/area/lv624/lazarus/engineering)
+"Pj" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	name = "\improper Engineering Dome";
+	req_one_access = null
+	},
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"Py" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"PU" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Ql" = (
+/obj/structure/closet/radiation,
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	frequency = 1469;
+	name = "General Listening Channel";
+	pixel_x = -30
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"QK" = (
+/obj/item/tool/crowbar,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"QS" = (
+/obj/item/ammo_magazine/smg/fp9000,
+/turf/open/floor/plating/warnplate/northeast,
+/area/lv624/lazarus/engineering)
+"RJ" = (
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Tu" = (
+/turf/open/gm/grass/grass2,
+/area/lv624/ground/jungle/east_central_jungle)
+"UD" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/barricade/metal/wired{
+	icon_state = "metal_2"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"UH" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"UL" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/closed/wall,
+/area/lv624/lazarus/yggdrasil)
+"Vi" = (
+/obj/item/device/assembly/timer,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"VA" = (
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	name = "\improper Engineering Dome SMES";
+	req_one_access = null
+	},
+/turf/open/floor/delivery,
+/area/lv624/lazarus/engineering)
+"VV" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_3"
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Wa" = (
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"Wf" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/closed/wall,
+/area/lv624/lazarus/yggdrasil)
+"Wj" = (
+/turf/open/gm/dirtgrassborder/south,
+/area/lv624/ground/jungle/east_central_jungle)
+"Wk" = (
+/obj/structure/surface/rack,
+/obj/item/clothing/mask/gas,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/brown/northwest,
+/area/lv624/lazarus/comms)
+"XE" = (
+/turf/closed/wall/strata_ice/jungle,
+/area/lv624/ground/jungle/south_central_jungle)
+"Yt" = (
+/obj/structure/flora/bush/ausbushes/ppflowers,
+/turf/open/gm/grass/grass1,
+/area/lv624/ground/jungle/south_central_jungle)
+"Yz" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass2,
+/area/lv624/lazarus/yggdrasil)
+"YD" = (
+/obj/structure/flora/jungle/vines/light_2,
+/obj/structure/foamed_metal,
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass2,
+/area/lv624/lazarus/yggdrasil)
+"YL" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/smg/nailgun,
+/obj/item/weapon/gun/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/obj/item/ammo_magazine/smg/nailgun,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+"YO" = (
+/turf/open/floor/plating/warnplate/west,
+/area/lv624/lazarus/engineering)
+"YU" = (
+/obj/effect/landmark/good_item,
+/turf/open/floor/dark,
+/area/lv624/lazarus/engineering)
+
+(1,1,1) = {"
+UL
+hF
+lp
+BB
+Wk
+oo
+Pj
+JT
+Pj
+oo
+xj
+tV
+tV
+Yt
+tV
+"}
+(2,1,1) = {"
+UL
+hF
+oo
+oo
+oo
+oo
+PU
+Lu
+lW
+oo
+oo
+JT
+JT
+oo
+GC
+"}
+(3,1,1) = {"
+UL
+oo
+oo
+uh
+Oe
+pQ
+UH
+ik
+RJ
+Pa
+bB
+uK
+yC
+yQ
+tV
+"}
+(4,1,1) = {"
+qO
+oo
+ir
+vo
+YO
+Pb
+RJ
+nu
+UH
+CX
+KF
+Mx
+UD
+JT
+tV
+"}
+(5,1,1) = {"
+qO
+oo
+NZ
+qY
+Ly
+kF
+KF
+Lu
+uW
+Pa
+ro
+Py
+rH
+oo
+II
+"}
+(6,1,1) = {"
+YD
+oo
+fH
+dZ
+mT
+aS
+YU
+kh
+DZ
+Pa
+Pa
+Pa
+Pa
+oo
+oo
+"}
+(7,1,1) = {"
+qO
+oo
+ir
+QS
+CL
+Nm
+nu
+nB
+JH
+Pa
+Ql
+Fq
+YL
+qh
+JT
+"}
+(8,1,1) = {"
+Yz
+oo
+oo
+hZ
+MM
+Aq
+tA
+yE
+ib
+Pa
+iq
+RJ
+wg
+UD
+FW
+"}
+(9,1,1) = {"
+Yz
+oo
+Pa
+Pa
+Pa
+Pa
+eK
+HJ
+cR
+CW
+RJ
+dS
+RJ
+zV
+yQ
+"}
+(10,1,1) = {"
+Wf
+oo
+mr
+kr
+tq
+Pa
+gm
+gr
+Vi
+dq
+oj
+ik
+Hu
+oo
+oo
+"}
+(11,1,1) = {"
+Tu
+oo
+mr
+uE
+Mv
+Pa
+iu
+Bv
+bw
+Pa
+qo
+Gs
+qh
+JT
+Ku
+"}
+(12,1,1) = {"
+wP
+oo
+GP
+qN
+nX
+VA
+Wa
+zG
+CG
+Pa
+AV
+iK
+cR
+JT
+tV
+"}
+(13,1,1) = {"
+sX
+yQ
+fP
+VV
+QK
+Pa
+yb
+KF
+GE
+Pa
+zS
+gR
+On
+yQ
+tV
+"}
+(14,1,1) = {"
+Wj
+oo
+yQ
+JT
+oo
+oo
+VV
+oN
+VV
+oo
+JT
+JT
+yQ
+oo
+jg
+"}
+(15,1,1) = {"
+Wj
+wP
+wP
+wP
+wP
+oo
+JT
+Pj
+JT
+oo
+EY
+tV
+tV
+tV
+tV
+"}
+(16,1,1) = {"
+ls
+wP
+wP
+wP
+wP
+Ii
+dh
+dh
+dh
+yU
+tV
+tV
+GC
+XE
+tV
+"}

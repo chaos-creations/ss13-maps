@@ -1,0 +1,1067 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aE" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/launcher/grenade/m81,
+/obj/item/storage/belt/grenade/full,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"cl" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison{
+	icon_state = "cell_stripe"
+	},
+/area/tortuga/corridor_lower)
+"db" = (
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"dN" = (
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"dX" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/smg/bizon/lancer{
+	pixel_y = 3
+	},
+/obj/item/weapon/gun/smg/bizon/lancer{
+	pixel_y = -6
+	},
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/obj/item/ammo_magazine/smg/bizon,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"ef" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	name = "overhead pipe";
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"fi" = (
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"fm" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/prop/helmetgarb/rosary{
+	pixel_x = -10
+	},
+/obj/item/prop/helmetgarb/prescription_bottle{
+	pixel_x = -11;
+	pixel_y = 7
+	},
+/obj/item/prop/helmetgarb/helmet_gasmask{
+	pixel_x = 7;
+	pixel_y = 8
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"gi" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/shotgun/merc,
+/obj/item/weapon/gun/shotgun/merc{
+	pixel_y = -5
+	},
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"gz" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/smg/mp5{
+	pixel_y = 9
+	},
+/obj/item/weapon/gun/smg/mp5{
+	pixel_y = 1
+	},
+/obj/item/weapon/gun/smg/mp5{
+	pixel_y = 1
+	},
+/obj/item/weapon/gun/smg/mp5{
+	pixel_y = 9
+	},
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/obj/item/ammo_magazine/smg/mp5,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"ig" = (
+/obj/structure/machinery/light/spot,
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"iT" = (
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"jd" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"ld" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"lK" = (
+/obj/structure/largecrate/random/case/double{
+	pixel_x = -5;
+	pixel_y = 19
+	},
+/obj/structure/largecrate/random/case/small,
+/obj/structure/pipes/vents/scrubber/on,
+/obj/structure/largecrate/supply/explosives/grenades/less{
+	pixel_y = 13;
+	pixel_x = 5
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"mp" = (
+/obj/structure/dartboard{
+	pixel_x = 17;
+	pixel_y = 32
+	},
+/obj/structure/sign/poster/clf{
+	pixel_x = -7;
+	pixel_y = 31
+	},
+/turf/open/floor/prison{
+	icon_state = "cell_stripe"
+	},
+/area/tortuga/corridor_lower)
+"nX" = (
+/obj/structure/surface/rack,
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"ov" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/rifle/type71/rifleman,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_magazine/rifle/type71,
+/obj/item/ammo_box/rounds/type71,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"oz" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"oJ" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison{
+	dir = 1;
+	icon_state = "cell_stripe"
+	},
+/area/tortuga/corridor_lower)
+"oS" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/smg/mac15{
+	pixel_y = -6
+	},
+/obj/item/weapon/gun/smg/mac15{
+	pixel_y = 2
+	},
+/obj/item/ammo_magazine/smg/mac15,
+/obj/item/ammo_magazine/smg/mac15,
+/obj/item/ammo_magazine/smg/mac15,
+/obj/item/ammo_magazine/smg/mac15,
+/obj/item/ammo_magazine/smg/mac15,
+/obj/item/ammo_magazine/smg/mac15,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"ph" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"qA" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 5;
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 10;
+	pixel_x = 4;
+	pixel_y = 24
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 4;
+	pixel_y = -6
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"qJ" = (
+/obj/structure/surface/rack,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -5;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -1;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -5;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -1;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -5;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = -1;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/obj/item/explosive/grenade/incendiary/impact{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"rr" = (
+/obj/structure/surface/rack,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/weapon/gun/rifle/l42a/l42B,
+/obj/item/weapon/gun/rifle/l42a/l42B{
+	pixel_y = 5
+	},
+/obj/item/weapon/gun/rifle/l42a/l42B{
+	pixel_y = -5
+	},
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/obj/item/ammo_magazine/rifle/l42a/l42B,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"sf" = (
+/obj/structure/largecrate/random{
+	pixel_x = 8;
+	pixel_y = 13
+	},
+/obj/structure/largecrate/random/mini/chest/b,
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"sl" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/light/spot{
+	dir = 4
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"sD" = (
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	name = "overhead pipe";
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"tj" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"vS" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	name = "overhead pipe";
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"wn" = (
+/obj/item/weapon/gun/m60,
+/obj/item/ammo_magazine/m60,
+/obj/item/ammo_magazine/m60,
+/obj/item/ammo_magazine/m60,
+/obj/item/ammo_magazine/m60,
+/obj/item/storage/pouch/magazine/large/m60,
+/obj/item/stack/sheet/cardboard,
+/obj/item/ammo_magazine/m60,
+/obj/item/ammo_magazine/m60,
+/obj/item/clothing/under/colonist/clf,
+/obj/item/clothing/suit/storage/militia,
+/obj/item/clothing/head/militia/bucket,
+/obj/structure/closet/crate/secure/weapon{
+	name = "minigun container";
+	req_access = list(122)
+	},
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"ys" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/flamer/underextinguisher{
+	pixel_y = 10
+	},
+/obj/item/storage/backpack/marine/engineerpack/flamethrower/kit{
+	pixel_x = -22;
+	pixel_y = -9
+	},
+/obj/item/ammo_magazine/flamer_tank{
+	pixel_x = 7
+	},
+/obj/item/ammo_magazine/flamer_tank{
+	pixel_x = -7
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"yY" = (
+/obj/item/clothing/under/marine/veteran/UPP,
+/obj/item/clothing/gloves/brown,
+/obj/item/clothing/shoes/marine/upp_knife,
+/obj/item/clothing/suit/storage/marine/faction/UPP/heavy,
+/obj/item/clothing/head/helmet/marine/veteran/UPP/heavy,
+/obj/item/weapon/gun/pkp/iff{
+	requires_harness = 0
+	},
+/obj/item/ammo_magazine/pkp,
+/obj/item/ammo_magazine/pkp,
+/obj/item/ammo_magazine/pkp,
+/obj/item/ammo_magazine/pkp,
+/obj/item/ammo_box/rounds/pkp,
+/obj/item/storage/belt/gun/smartgunner/upp,
+/obj/structure/closet/crate/secure/weapon{
+	name = "minigun container";
+	req_access = list(122)
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"zH" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/rifle/m16/grenadier/repro{
+	pixel_y = 9
+	},
+/obj/item/weapon/gun/rifle/m16/grenadier/repro{
+	pixel_y = 2
+	},
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Ay" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"Bi" = (
+/obj/structure/surface/rack,
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 8;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = -4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = -4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 8;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = -4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/item/explosive/grenade/high_explosive/impact{
+	pixel_x = 8;
+	pixel_y = 13
+	},
+/obj/item/ammo_magazine/shotgun/incendiary{
+	pixel_x = -3
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Bk" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"Ct" = (
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"CU" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/shotgun/double/with_stock{
+	pixel_y = 5
+	},
+/obj/item/weapon/gun/shotgun/double/with_stock{
+	pixel_y = -6
+	},
+/obj/item/weapon/gun/shotgun/double/with_stock,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Dz" = (
+/obj/item/ammo_box/magazine/shotgun/flechette{
+	pixel_x = -8;
+	pixel_y = 17
+	},
+/obj/item/ammo_box/magazine/shotgun/flechette{
+	pixel_x = -9;
+	pixel_y = 8
+	},
+/obj/item/ammo_magazine/shotgun/incendiary{
+	pixel_x = -7;
+	pixel_y = 23
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"Ev" = (
+/obj/structure/surface/rack,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Ex" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/prop/helmetgarb/compass{
+	pixel_x = -8
+	},
+/obj/item/device/binoculars/civ{
+	pixel_x = 5;
+	pixel_y = 14
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Fc" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 9;
+	pixel_x = 4;
+	pixel_y = -5
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 4;
+	pixel_x = -12;
+	pixel_y = -5
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"Fl" = (
+/obj/structure/largecrate/random/secure,
+/obj/item/ammo_magazine/handful/shotgun/buckshot/special{
+	pixel_x = -3;
+	pixel_y = 8
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"Fw" = (
+/obj/structure/surface/rack,
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_x = 5;
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_x = -5;
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_x = 5;
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_x = -5;
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_x = 5;
+	pixel_y = 16
+	},
+/obj/item/explosive/grenade/incendiary/molotov{
+	pixel_y = 16
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"FC" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/light/spot,
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"It" = (
+/obj/structure/largecrate/random/barrel/medical{
+	pixel_x = -6;
+	pixel_y = 17
+	},
+/obj/structure/largecrate/random/barrel/green{
+	pixel_x = 8;
+	pixel_y = 7
+	},
+/obj/structure/largecrate/random/barrel/black{
+	pixel_x = -6;
+	pixel_y = -14
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	name = "overhead pipe";
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"IR" = (
+/turf/open/floor/prison{
+	dir = 1;
+	icon_state = "cell_stripe"
+	},
+/area/tortuga/corridor_lower)
+"JF" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_magazine/rifle/rmc_f90,
+/obj/item/ammo_box/rounds,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"KW" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/overhead_pipe{
+	name = "overhead pipe";
+	pixel_x = -20;
+	pixel_y = 24
+	},
+/obj/structure/machinery/light/spot{
+	dir = 8
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"Lv" = (
+/obj/structure/surface/rack,
+/obj/item/ammo_magazine/smg/pps43/extended,
+/obj/item/ammo_magazine/smg/pps43/extended,
+/obj/item/ammo_magazine/smg/pps43/extended,
+/obj/item/ammo_magazine/smg/pps43/extended,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/ammo_magazine/smg/pps43,
+/obj/item/reagent_container/food/drinks/bottle/whiskey{
+	pixel_x = 8;
+	pixel_y = 19
+	},
+/obj/item/weapon/gun/smg/pps43/lancer,
+/obj/item/weapon/gun/smg/pps43/lancer{
+	pixel_y = -8
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Lw" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = 4;
+	pixel_y = 10
+	},
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = 4;
+	pixel_y = -3
+	},
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = -9;
+	pixel_y = 10
+	},
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = -9;
+	pixel_y = 4
+	},
+/obj/item/cell/crap{
+	charge = 1000;
+	maxcharge = 1000;
+	name = "\improper NVG mini-battery";
+	pixel_x = -9;
+	pixel_y = -3
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"NI" = (
+/obj/structure/surface/rack,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/weapon/gun/rifle/xm177/repro{
+	pixel_y = 8
+	},
+/obj/item/weapon/gun/rifle/xm177/repro{
+	pixel_y = 1
+	},
+/obj/item/weapon/gun/rifle/xm177/repro{
+	pixel_y = 8
+	},
+/obj/item/weapon/gun/rifle/xm177/repro{
+	pixel_y = 1
+	},
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/obj/item/ammo_magazine/rifle/m16/extended,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"NL" = (
+/obj/structure/machinery/door_display/research_cell{
+	id = "Hangar_entry_1";
+	pixel_x = 1;
+	pixel_y = 17;
+	req_access = null
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"NY" = (
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"PM" = (
+/obj/structure/prop/hybrisa/lattice_prop/lattice_6{
+	alpha = 200;
+	layer = 6;
+	pixel_y = 16
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+"Rk" = (
+/obj/structure/sign/poster/propaganda{
+	pixel_x = 13;
+	pixel_y = 36
+	},
+/turf/open/floor/prison{
+	icon_state = "cell_stripe"
+	},
+/area/tortuga/corridor_lower)
+"SW" = (
+/obj/structure/surface/rack,
+/obj/item/weapon/gun/smg/fp9000{
+	pixel_y = -3
+	},
+/obj/item/weapon/gun/smg/fp9000{
+	pixel_y = 4
+	},
+/obj/item/ammo_magazine/smg/fp9000,
+/obj/item/ammo_magazine/smg/fp9000,
+/obj/item/ammo_magazine/smg/fp9000,
+/obj/item/ammo_magazine/smg/fp9000,
+/obj/item/ammo_magazine/smg/fp9000,
+/obj/item/ammo_magazine/smg/fp9000,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean_marked"
+	},
+/area/tortuga/corridor_lower)
+"Tj" = (
+/obj/structure/pipes/vents/pump/on,
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"UC" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/ammo_box/magazine/shotgun{
+	pixel_y = 17
+	},
+/obj/item/ammo_box/magazine/shotgun{
+	pixel_x = 6;
+	pixel_y = 6
+	},
+/obj/item/ammo_box/magazine/shotgun/buckshot,
+/turf/open/floor/prison,
+/area/tortuga/corridor_lower)
+"Xl" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 4;
+	pixel_y = -6
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellow2"
+	},
+/area/tortuga/corridor_lower)
+"Xt" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/tortuga/corridor_lower)
+
+(1,1,1) = {"
+It
+KW
+ef
+sD
+vS
+qA
+Xl
+Xl
+Fc
+"}
+(2,1,1) = {"
+fi
+rr
+ld
+gi
+wn
+Fw
+Ex
+Ev
+fi
+"}
+(3,1,1) = {"
+fi
+db
+db
+PM
+fi
+Xt
+db
+Dz
+ig
+"}
+(4,1,1) = {"
+NY
+Tj
+NY
+Bk
+ph
+ph
+NY
+NY
+NY
+"}
+(5,1,1) = {"
+Rk
+Lv
+CU
+PM
+NI
+db
+gz
+ov
+oJ
+"}
+(6,1,1) = {"
+mp
+fi
+fi
+dN
+zH
+fi
+fi
+fi
+IR
+"}
+(7,1,1) = {"
+cl
+dX
+SW
+sf
+oS
+yY
+qJ
+Bi
+oJ
+"}
+(8,1,1) = {"
+iT
+jd
+iT
+Ct
+iT
+iT
+iT
+lK
+iT
+"}
+(9,1,1) = {"
+fi
+db
+db
+Ay
+tj
+Xt
+db
+db
+FC
+"}
+(10,1,1) = {"
+oz
+ys
+fm
+nX
+UC
+aE
+Lw
+JF
+fi
+"}
+(11,1,1) = {"
+NL
+sl
+iT
+Ct
+iT
+Fl
+iT
+iT
+iT
+"}

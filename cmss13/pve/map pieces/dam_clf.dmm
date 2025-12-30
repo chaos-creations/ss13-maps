@@ -1,0 +1,895 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aE" = (
+/obj/structure/flora/grass/desert/heavygrass_4,
+/turf/open/desert/dirt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"bq" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal5"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"bR" = (
+/turf/closed/wall/hangar{
+	name = "reinforced metal wall"
+	},
+/area/desert_dam/building/substation/southwest)
+"cP" = (
+/obj/effect/landmark/corpsespawner/ua_riot,
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"df" = (
+/obj/structure/surface/rack,
+/turf/open/floor/prison{
+	icon_state = "redcorner"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"dq" = (
+/obj/structure/disposalpipe/segment,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"dF" = (
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 4
+	},
+/obj/structure/machinery/sentry_holder/colony{
+	pixel_y = 26
+	},
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached20"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ea" = (
+/obj/effect/landmark/corpsespawner/ua_riot,
+/turf/open/floor/prison,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ec" = (
+/obj/effect/vehicle_spawner/box_van/fixed,
+/turf/open/asphalt{
+	icon_state = "tile"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"ew" = (
+/obj/item/prop/colony/used_flare,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"eB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"eM" = (
+/obj/effect/decal/sand_overlay/sand1,
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3"
+	},
+/obj/structure/machinery/light,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"eV" = (
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached13"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"fd" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"fv" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3"
+	},
+/obj/effect/decal/sand_overlay/sand1/corner1,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"fF" = (
+/obj/effect/landmark/corpsespawner/upp,
+/turf/open/desert/dirt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"fN" = (
+/obj/structure/filingcabinet,
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"gr" = (
+/obj/item/hardpoint/locomotion/van_wheels,
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached20"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"gN" = (
+/turf/open/desert/dirt{
+	dir = 5;
+	icon_state = "desert_transition_edge1"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"hy" = (
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "floor_plate"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"hY" = (
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/asphalt{
+	icon_state = "tile"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ic" = (
+/obj/effect/decal/sand_overlay/sand1,
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"jp" = (
+/turf/open/desert/dirt{
+	dir = 9;
+	icon_state = "desert_transition_edge1"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ki" = (
+/turf/open/asphalt/cement{
+	icon_state = "cement2"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"kt" = (
+/obj/structure/machinery/door/airlock/almayer/security/glass/colony{
+	dir = 1;
+	name = "\improper Security Checkpoint"
+	},
+/turf/open/floor/prison,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"kQ" = (
+/turf/open/floor/prison,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"kX" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	pixel_y = 24;
+	start_charge = 0
+	},
+/turf/open/floor/prison{
+	dir = 9;
+	icon_state = "darkyellow2"
+	},
+/area/desert_dam/building/substation/southwest)
+"ln" = (
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 10
+	},
+/turf/open/mars{
+	icon_state = "mars_dirt_5"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"lo" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "floor_plate"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"lv" = (
+/turf/open/desert/dirt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"lT" = (
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "redcorner"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"mg" = (
+/turf/open/desert/dirt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"mx" = (
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 4
+	},
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached13"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"mE" = (
+/obj/structure/reagent_dispensers/watertank,
+/turf/open/floor/prison{
+	dir = 9;
+	icon_state = "darkyellow2"
+	},
+/area/desert_dam/building/substation/southwest)
+"mU" = (
+/obj/item/stack/sheet/metal,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ne" = (
+/obj/structure/disposalpipe/segment,
+/turf/open/asphalt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"nL" = (
+/obj/structure/surface/table/reinforced,
+/obj/structure/machinery/door/window/eastleft{
+	dir = 8;
+	name = "Security Desk"
+	},
+/obj/structure/machinery/door/window/brigdoor/westleft{
+	dir = 4;
+	icon_state = "leftsecure";
+	id = "brg"
+	},
+/obj/item/paper_bin,
+/obj/item/tool/pen/blue{
+	pixel_x = -6
+	},
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"oM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/item/prop/colony/used_flare,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"oY" = (
+/obj/structure/flora/grass/desert/lightgrass_6,
+/turf/open/desert/dirt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"pp" = (
+/obj/structure/machinery/door/airlock/almayer/security/glass/colony{
+	name = "\improper Security Checkpoint"
+	},
+/turf/open/floor/prison,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"qg" = (
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"qs" = (
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "darkyellow2"
+	},
+/area/desert_dam/building/substation/southwest)
+"ra" = (
+/obj/structure/desertdam/decals/road_edge,
+/obj/structure/machinery/door/poddoor/almayer{
+	dir = 2;
+	id = "dam_checkpoint_west";
+	name = "\improper Checkpoint Lock"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"rs" = (
+/turf/open/desert/dirt{
+	icon_state = "desert_transition_corner1"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"sh" = (
+/obj/structure/surface/table/reinforced,
+/obj/structure/machinery/door/window/eastleft{
+	dir = 8;
+	name = "Security Desk"
+	},
+/obj/structure/machinery/door/window/brigdoor/westleft{
+	dir = 4;
+	icon_state = "leftsecure";
+	id = "brg"
+	},
+/obj/item/tool/stamp,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"sV" = (
+/obj/structure/desertdam/decals/road_edge,
+/turf/open/asphalt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"tO" = (
+/turf/closed/wall/rock/orange,
+/area/desert_dam/exterior/rock)
+"vb" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal2"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"wv" = (
+/obj/structure/desertdam/decals/road_edge,
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"xp" = (
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"xG" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/desert/dirt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"yf" = (
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 6
+	},
+/turf/open/mars{
+	icon_state = "mars_dirt_5"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"yG" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/asphalt/cement{
+	icon_state = "cement3"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"yU" = (
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"yZ" = (
+/obj/structure/window/framed/colony/reinforced,
+/turf/open/floor/plating,
+/area/desert_dam/building/substation/southwest)
+"zn" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	dir = 2;
+	id = "dam_checkpoint_west";
+	name = "\improper Checkpoint Lock"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"zy" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/tech_supply,
+/obj/effect/spawner/random/tech_supply,
+/turf/open/floor/prison{
+	dir = 1;
+	icon_state = "darkyellow2"
+	},
+/area/desert_dam/building/substation/southwest)
+"Aq" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal11"
+	},
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 6
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"AD" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal2"
+	},
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Bx" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal2"
+	},
+/obj/effect/landmark/corpsespawner/ua_riot,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"BI" = (
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 8
+	},
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached19"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"BK" = (
+/obj/structure/desertdam/decals/road_edge,
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 4
+	},
+/obj/effect/landmark/corpsespawner/upp,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Dw" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"DX" = (
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "darkyellowcorners2"
+	},
+/area/desert_dam/building/substation/southwest)
+"Ex" = (
+/obj/structure/barricade/sandbags/wired,
+/turf/open/desert/dirt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ER" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Fv" = (
+/turf/closed/wall/r_wall/bunker{
+	name = "reinforced metal wall"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"FU" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"GE" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal2"
+	},
+/obj/structure/machinery/door/poddoor/almayer{
+	dir = 2;
+	id = "dam_checkpoint_west";
+	name = "\improper Checkpoint Lock"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Hb" = (
+/turf/open/desert/dirt{
+	dir = 5;
+	icon_state = "desert_transition_edge1"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"If" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"IC" = (
+/obj/structure/desertdam/decals/road_edge,
+/obj/effect/decal/sand_overlay/sand1/corner1{
+	dir = 1
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Jk" = (
+/turf/open/asphalt{
+	icon_state = "tile"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"Jz" = (
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "bright_clean2"
+	},
+/area/desert_dam/building/substation/southwest)
+"JD" = (
+/obj/effect/decal/sand_overlay/sand1,
+/turf/open/mars{
+	icon_state = "mars_dirt_5"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Km" = (
+/obj/structure/desertdam/decals/road_edge,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Ll" = (
+/turf/open/desert/dirt{
+	dir = 1;
+	icon_state = "desert_transition_corner1"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"MT" = (
+/obj/structure/surface/rack,
+/turf/open/floor/prison{
+	dir = 6;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"MY" = (
+/obj/structure/desertdam/decals/road_edge,
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"No" = (
+/obj/structure/machinery/sentry_holder/colony{
+	pixel_y = 26
+	},
+/turf/open/asphalt{
+	icon_state = "tile"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Oo" = (
+/turf/open/asphalt/cement{
+	icon_state = "cement3"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Pg" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"PN" = (
+/turf/open/asphalt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"PV" = (
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/asphalt/cement{
+	icon_state = "cement14"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"QQ" = (
+/obj/structure/machinery/power/apc{
+	dir = 8;
+	pixel_x = -30;
+	start_charge = 0
+	},
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "floor_plate"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"RI" = (
+/turf/open/desert/dirt{
+	dir = 6;
+	icon_state = "desert_transition_edge1"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"Sj" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	dir = 2;
+	id = "dam_checkpoint_west";
+	name = "\improper Checkpoint Lock"
+	},
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"SX" = (
+/obj/structure/surface/table/reinforced,
+/obj/structure/machinery/computer/cameras{
+	name = "Security Cameras - Operations";
+	network = list("chigusa_1")
+	},
+/turf/open/floor/prison{
+	dir = 8;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Tv" = (
+/obj/structure/machinery/door_control{
+	id = "dam_checkpoint_west";
+	name = "Checkpoint Lockdown"
+	},
+/obj/structure/surface/table/reinforced,
+/turf/open/floor/prison,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"TC" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal2"
+	},
+/turf/open/asphalt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"UD" = (
+/obj/structure/girder,
+/turf/open/floor/plating,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Wv" = (
+/turf/closed/wall/r_wall/bunker{
+	name = "reinforced metal wall"
+	},
+/area/desert_dam/building/substation/southwest)
+"Ww" = (
+/turf/open/desert/dirt{
+	dir = 4;
+	icon_state = "desert_transition_edge1"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"Xe" = (
+/obj/structure/closet/secure_closet/security,
+/obj/item/clothing/suit/armor/vest/security,
+/turf/open/floor/prison{
+	dir = 4;
+	icon_state = "red"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"XJ" = (
+/turf/open/desert/dirt{
+	icon_state = "rock1"
+	},
+/area/desert_dam/exterior/valley/valley_hydro)
+"Yv" = (
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "floor_plate"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"YZ" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/landmark/corpsespawner/clf,
+/turf/open/asphalt,
+/area/desert_dam/exterior/valley/valley_hydro)
+"Zi" = (
+/turf/open/asphalt,
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+"ZG" = (
+/obj/effect/decal/sand_overlay/sand1/corner1{
+	dir = 8
+	},
+/obj/effect/decal/sand_overlay/sand1{
+	dir = 9
+	},
+/turf/open/asphalt/cement_sunbleached{
+	icon_state = "cement_sunbleached16"
+	},
+/area/desert_dam/interior/dam_interior/south_tunnel_entrance)
+
+(1,1,1) = {"
+ln
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+XJ
+"}
+(2,1,1) = {"
+JD
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+XJ
+"}
+(3,1,1) = {"
+yf
+gN
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+Ll
+rs
+"}
+(4,1,1) = {"
+aE
+fF
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+Ww
+RI
+Hb
+"}
+(5,1,1) = {"
+Ex
+lv
+Fv
+tO
+tO
+tO
+tO
+tO
+Fv
+lv
+mg
+mg
+"}
+(6,1,1) = {"
+Ex
+lv
+mU
+xp
+UD
+Fv
+Fv
+Fv
+Fv
+xG
+mg
+oY
+"}
+(7,1,1) = {"
+Ex
+ZG
+xp
+ew
+lo
+QQ
+Yv
+hy
+UD
+dF
+mx
+mx
+"}
+(8,1,1) = {"
+BK
+IC
+ra
+MY
+wv
+MY
+MY
+MY
+Km
+MY
+sV
+sV
+"}
+(9,1,1) = {"
+eB
+oM
+Sj
+Zi
+eB
+yU
+Zi
+fd
+Pg
+eB
+PN
+PN
+"}
+(10,1,1) = {"
+If
+If
+zn
+dq
+If
+dq
+dq
+If
+ER
+If
+YZ
+ne
+"}
+(11,1,1) = {"
+bq
+vb
+GE
+Bx
+vb
+AD
+vb
+vb
+GE
+vb
+TC
+TC
+"}
+(12,1,1) = {"
+fv
+BI
+Fv
+ki
+yG
+Oo
+Oo
+PV
+Fv
+No
+Jk
+ec
+"}
+(13,1,1) = {"
+ic
+Fv
+Fv
+pp
+Fv
+nL
+sh
+Fv
+Fv
+hY
+Jk
+Jk
+"}
+(14,1,1) = {"
+eM
+Fv
+cP
+kQ
+SX
+FU
+lT
+kQ
+kt
+gr
+eV
+eV
+"}
+(15,1,1) = {"
+ic
+kt
+kQ
+kQ
+Tv
+kQ
+ea
+df
+Fv
+bR
+bR
+yZ
+"}
+(16,1,1) = {"
+Aq
+Fv
+Xe
+qg
+qg
+Dw
+fN
+MT
+Wv
+bR
+mE
+qs
+"}
+(17,1,1) = {"
+jp
+Fv
+Fv
+Fv
+Fv
+Fv
+Fv
+Fv
+Wv
+kX
+DX
+Jz
+"}
+(18,1,1) = {"
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+tO
+Wv
+zy
+Jz
+Jz
+"}

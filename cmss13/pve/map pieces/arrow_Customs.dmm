@@ -1,0 +1,1996 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"am" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/platform,
+/turf/open/floor/plating{
+	icon_state = "platingdmg1";
+	color = "#808080"
+	},
+/area/almayer/living/offices)
+"av" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/edge,
+/area/almayer/living/offices)
+"ax" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/largecrate/random/case/small{
+	pixel_x = -7;
+	pixel_y = -8
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"aG" = (
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"aV" = (
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "bluecorner"
+	},
+/area/golden_arrow/prep_hallway)
+"aW" = (
+/obj/structure/platform,
+/obj/item/stack/rods{
+	color = "#808080";
+	pixel_y = 4;
+	pixel_x = -5
+	},
+/obj/item/stack/cable_coil{
+	amount = 1;
+	pixel_y = 4;
+	pixel_x = 14;
+	color = "#808080"
+	},
+/turf/open/floor/plating{
+	icon_state = "platingdmg1";
+	color = "#808080"
+	},
+/area/almayer/living/offices)
+"bg" = (
+/obj/structure/machinery/light/double/blue{
+	dir = 8;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"bm" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	dir = 5;
+	icon_state = "silver"
+	},
+/area/golden_arrow/prep_hallway)
+"bt" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper_bin/uscm,
+/obj/item/tool/pen,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/officer_study)
+"bH" = (
+/obj/structure/machinery/alarm/almayer{
+	dir = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/cafeteria_officer)
+"ck" = (
+/obj/structure/prop/holidays/string_lights{
+	pixel_y = 27
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/item/trash/crushed_cup{
+	pixel_y = -13;
+	pixel_x = -8
+	},
+/obj/item/prop/magazine/dirty/torn{
+	pixel_y = 6;
+	pixel_x = 6
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/offices)
+"cy" = (
+/obj/structure/sink{
+	pixel_y = 24;
+	layer = 3.1
+	},
+/obj/structure/mirror{
+	pixel_y = 35;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"do" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 5;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"dq" = (
+/obj/structure/prop/holidays/string_lights{
+	pixel_y = 27
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/offices)
+"es" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/chapel)
+"eL" = (
+/obj/structure/filingcabinet{
+	pixel_x = -8;
+	pixel_y = 2;
+	density = 0
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"eM" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 1
+	},
+/turf/open/floor/almayer{
+	dir = 5;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"fg" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/surface/table/almayer,
+/obj/item/storage/fancy/candle_box{
+	pixel_y = -2;
+	pixel_x = -8
+	},
+/obj/item/storage/fancy/candle_box{
+	pixel_y = 5;
+	pixel_x = 7
+	},
+/obj/item/tool/lighter{
+	pixel_y = 7;
+	pixel_x = -6
+	},
+/turf/open/floor/almayer/edge,
+/area/almayer/living/chapel)
+"fh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/stack/tile/plasteel{
+	pixel_x = 3;
+	pixel_y = 10
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"fy" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_x = 27
+	},
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/almayer/living/chapel)
+"fY" = (
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"ga" = (
+/obj/structure/largecrate/supply/supplies/tables_racks,
+/obj/item/clothing/head/hardhat{
+	pixel_x = 1;
+	pixel_y = 6
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"gg" = (
+/obj/item/stool{
+	pixel_x = -15;
+	pixel_y = 6
+	},
+/obj/item/tool/screwdriver{
+	layer = 3.6;
+	pixel_x = -1;
+	pixel_y = -5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"hr" = (
+/obj/structure/window/framed/almayer,
+/turf/open/floor/plating,
+/area/almayer/living/officer_study)
+"hG" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/magazine/boots/n150{
+	pixel_x = -5;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"hT" = (
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+"io" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/officer_study)
+"ir" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.7
+	},
+/turf/open/floor/almayer/edge{
+	dir = 8
+	},
+/area/almayer/living/chapel)
+"iC" = (
+/obj/structure/prop/invuln{
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "wooden_tv_broken";
+	name = "broken TV";
+	desc = "Apparently broken, looks like someone was really angry about some sports match"
+	},
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"iD" = (
+/turf/closed/wall/almayer,
+/area/almayer/living/offices)
+"iZ" = (
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/structure/machinery/light/double/blue{
+	dir = 8;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"jf" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"kz" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/surface/table/almayer,
+/obj/item/device/flashlight/lamp,
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"kI" = (
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/almayer/living/chapel)
+"kS" = (
+/obj/structure/surface/table/almayer,
+/obj/item/book/manual/marine_law{
+	pixel_y = 5;
+	pixel_x = 3
+	},
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"lp" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"lu" = (
+/obj/effect/decal/strata_decals/grime/grime3,
+/obj/item/stack/tile/plasteel{
+	pixel_x = 15;
+	pixel_y = -12
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"lx" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/almayer{
+	dir = 10;
+	icon_state = "silver"
+	},
+/area/golden_arrow/prep_hallway)
+"lT" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/cafeteria_officer)
+"lV" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/officer_study)
+"mF" = (
+/turf/open/floor/almayer/edge,
+/area/almayer/living/chapel)
+"mI" = (
+/obj/effect/decal/strata_decals/grime/grime4,
+/obj/effect/decal/strata_decals/grime/grime2{
+	dir = 1
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"mK" = (
+/obj/structure/machinery/light/small/blue{
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"mT" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+"nx" = (
+/obj/structure/surface/table/almayer,
+/obj/item/ashtray/glass,
+/obj/item/trash/cigbutt,
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"nH" = (
+/obj/structure/machinery/light/small,
+/turf/open/floor/almayer/edge,
+/area/almayer/living/chapel)
+"ob" = (
+/obj/structure/surface/table/almayer,
+/obj/item/folder/black,
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"oR" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/chapel)
+"pr" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 4
+	},
+/obj/structure/machinery/light/small{
+	dir = 8;
+	color = "#808080";
+	light_color = "#808080"
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+"pO" = (
+/obj/structure/stairs/perspective,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"pQ" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 6;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"qd" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"qn" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	id = "n_umbilical";
+	name = "\improper Umbillical Airlock";
+	unacidable = 1
+	},
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"qB" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"rf" = (
+/obj/structure/airlock_assembly,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"rr" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/helmetgarb/chaplain_patch,
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"rA" = (
+/obj/structure/stairs/perspective,
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 13;
+	vector_y = -43
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"sc" = (
+/turf/open/floor/almayer{
+	dir = 1;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"ss" = (
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"sv" = (
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 1
+	},
+/area/almayer/living/chapel)
+"sC" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"sG" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 1
+	},
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 1;
+	name = "\improper Conference and Office Area"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/offices)
+"sI" = (
+/turf/closed/wall/almayer,
+/area/almayer/living/chapel)
+"sN" = (
+/turf/closed/wall/almayer/outer,
+/area/almayer/living/officer_study)
+"tq" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/chapel)
+"ty" = (
+/turf/closed/wall/almayer/outer,
+/area/almayer/living/offices)
+"tK" = (
+/obj/structure/machinery/light/double/blue{
+	dir = 4;
+	light_color = "#dae2ff"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"tM" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/almayer,
+/area/almayer/living/cafeteria_officer)
+"tY" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "bluecorner"
+	},
+/area/golden_arrow/prep_hallway)
+"uh" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"us" = (
+/obj/item/tool/wet_sign,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"uB" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	dir = 10;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"uS" = (
+/obj/structure/machinery/status_display{
+	pixel_x = -32
+	},
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"uT" = (
+/turf/closed/wall/almayer/outer,
+/area/almayer/living/chapel)
+"uV" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 1;
+	pixel_y = 3
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/officer_study)
+"vc" = (
+/obj/structure/stairs{
+	icon_state = "ramptop"
+	},
+/turf/open/space/basic,
+/area/almayer/living/chapel)
+"vn" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"vA" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
+	pixel_y = 0;
+	pixel_x = 30
+	},
+/obj/structure/machinery/power/apc/almayer{
+	dir = 2
+	},
+/turf/open/floor/almayer/edge,
+/area/almayer/living/chapel)
+"wd" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	name = "Living Deck"
+	},
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "greencorner"
+	},
+/area/golden_arrow/prep_hallway)
+"ws" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/item/storage/box/matches,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"wD" = (
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 1;
+	name = "ship-grade camera"
+	},
+/turf/open/floor/almayer/edge{
+	dir = 2
+	},
+/area/almayer/living/cafeteria_officer)
+"wM" = (
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"wO" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	name = "Living Deck"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	icon_state = "greencorner"
+	},
+/area/golden_arrow/prep_hallway)
+"wW" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 4
+	},
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	name = "\improper Chapel";
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/chapel)
+"wY" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/drinks/cup{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/trash/crushed_cup,
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"xa" = (
+/obj/structure/machinery/firealarm{
+	pixel_y = 28
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"xc" = (
+/obj/item/clothing/suit/storage/hazardvest{
+	pixel_x = -8;
+	pixel_y = 6
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"xC" = (
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 2
+	},
+/area/almayer/living/chapel)
+"yj" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 9
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/almayer/living/offices)
+"yn" = (
+/obj/item/tool/match,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"yv" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_y = 6;
+	pixel_x = 6
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "silver"
+	},
+/area/almayer/living/officer_study)
+"yJ" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper_bin/uscm{
+	pixel_y = 5;
+	pixel_x = 4
+	},
+/obj/item/tool/pen{
+	pixel_x = -10;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/edge{
+	dir = 10
+	},
+/area/almayer/living/chapel)
+"yL" = (
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 7;
+	pixel_x = 6
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/officer_study)
+"yU" = (
+/obj/structure/pipes/vents/scrubber,
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "silvercorner"
+	},
+/area/almayer/living/officer_study)
+"zH" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	id = "n_umbilical";
+	name = "\improper Umbillical Airlock";
+	unacidable = 1
+	},
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"zT" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	name = "\improper Conference and Office Area";
+	dir = 2
+	},
+/obj/structure/machinery/door/poddoor/almayer/open{
+	name = "Living Deck";
+	dir = 4
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "greencorner"
+	},
+/area/almayer/living/offices)
+"Aj" = (
+/obj/structure/bed/chair{
+	pixel_y = 3
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/cafeteria_officer)
+"Ap" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 8
+	},
+/obj/item/prop/helmetgarb/family_photo,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/chapel)
+"Ar" = (
+/obj/item/tool/warning_cone{
+	pixel_y = 13
+	},
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"As" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/obj/item/trash/crushed_cup{
+	pixel_y = -17;
+	pixel_x = 9
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/almayer/living/offices)
+"AG" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper{
+	icon_state = "paper_words";
+	pixel_y = -3;
+	pixel_x = 5;
+	layer = 3.01;
+	info = "OUT OF ORDER - When I find the dumbass that thought it was a good idea to drive over the elevator with the APC they're gonna get their ass beat.";
+	name = "OUT OF ORDER"
+	},
+/obj/structure/sign/safety/rewire{
+	pixel_x = -21;
+	pixel_y = 7
+	},
+/obj/structure/sign/safety/terminal{
+	pixel_y = -7;
+	pixel_x = -21
+	},
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 1;
+	name = "ship-grade camera"
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/officer_study)
+"Cr" = (
+/obj/structure/barricade/metal{
+	dir = 8
+	},
+/obj/structure/barricade/metal{
+	dir = 4
+	},
+/obj/structure/barricade/metal{
+	dir = 8;
+	pixel_y = 8
+	},
+/obj/structure/barricade/metal{
+	dir = 4;
+	pixel_y = 8
+	},
+/obj/structure/machinery/shower{
+	pixel_y = 16
+	},
+/obj/structure/curtain{
+	pixel_y = -10
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/cryo_cells)
+"Cv" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer{
+	name = "\improper Officer's Cafeteria"
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/cafeteria_officer)
+"CL" = (
+/obj/item/pipe{
+	dir = 4;
+	layer = 3.5
+	},
+/obj/effect/decal/cleanable/blood/oil{
+	pixel_y = -16
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"CS" = (
+/obj/structure/machinery/vending/dinnerware{
+	pixel_y = 17;
+	pixel_x = -4
+	},
+/turf/open/floor/prison{
+	icon_state = "kitchen"
+	},
+/area/almayer/living/cafeteria_officer)
+"DW" = (
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"Em" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/bible{
+	desc = "As the legendary US Army chaplain once said, 'There are no Athiests in fancy offices'.";
+	name = "Holy Bible";
+	pixel_y = 5;
+	pixel_x = 3
+	},
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"EW" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"Fd" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/platform,
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/platform_decoration{
+	dir = 6;
+	layer = 3.51
+	},
+/turf/open/floor/plating{
+	icon_state = "platingdmg1";
+	color = "#808080"
+	},
+/area/almayer/living/offices)
+"Fk" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_y = 3
+	},
+/obj/item/bedsheet/yellow,
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"Fv" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 4;
+	name = "\improper Conference and Office Area"
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/offices)
+"FV" = (
+/turf/closed/wall/almayer,
+/area/golden_arrow/cryo_cells)
+"Gb" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"Gh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/suit/storage/hazardvest/blue{
+	pixel_x = -7;
+	pixel_y = -4
+	},
+/obj/item/clothing/head/hardhat/orange{
+	pixel_x = 3;
+	pixel_y = 6
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"Gj" = (
+/obj/effect/decal/strata_decals/grime/grime4,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"Gq" = (
+/obj/effect/decal/cleanable/ash,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"Gr" = (
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 8
+	},
+/area/almayer/living/chapel)
+"GD" = (
+/turf/closed/wall/almayer,
+/area/almayer/living/cafeteria_officer)
+"GQ" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 1;
+	pixel_y = 3
+	},
+/obj/item/tool/pen{
+	pixel_y = 7;
+	pixel_x = -17
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/officer_study)
+"GR" = (
+/obj/structure/surface/rack{
+	pixel_y = 19
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/item/stack/medical/ointment{
+	pixel_y = 34;
+	pixel_x = 2
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"He" = (
+/obj/structure/machinery/vending/snack{
+	pixel_y = 18;
+	pixel_x = 4
+	},
+/obj/structure/machinery/vending/cola{
+	pixel_y = 18;
+	pixel_x = -17
+	},
+/turf/open/floor/prison{
+	icon_state = "kitchen"
+	},
+/area/almayer/living/cafeteria_officer)
+"HP" = (
+/obj/structure/stairs/perspective,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 13;
+	vector_y = -43
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"Ig" = (
+/obj/item/stool{
+	pixel_x = 15;
+	pixel_y = 6
+	},
+/obj/item/tool/weldingtool{
+	pixel_y = -15
+	},
+/obj/item/storage/toolbox{
+	pixel_y = 5;
+	pixel_x = -7
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"It" = (
+/obj/structure/machinery/photocopier,
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"IE" = (
+/obj/structure/bed/chair{
+	pixel_y = 2;
+	pixel_x = 6
+	},
+/turf/open/floor/almayer/edge{
+	dir = 4
+	},
+/area/almayer/living/cafeteria_officer)
+"IH" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	dir = 6;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"IM" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"Jb" = (
+/obj/structure/bed/chair{
+	dir = 2;
+	pixel_y = 4
+	},
+/turf/open/floor/almayer{
+	dir = 10;
+	icon_state = "silver"
+	},
+/area/almayer/living/officer_study)
+"Jr" = (
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"JB" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"JN" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 1
+	},
+/turf/open/floor/almayer{
+	dir = 9;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"JU" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper_bin/uscm{
+	pixel_y = 6
+	},
+/obj/item/tool/pen,
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"Kp" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/comdoor{
+	name = "\improper Officer's Study";
+	dir = 2
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/officer_study)
+"KC" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/cap/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"KT" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "blue"
+	},
+/area/golden_arrow/prep_hallway)
+"Ld" = (
+/obj/structure/machinery/light/double/blue{
+	dir = 1;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer{
+	dir = 1;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"Lf" = (
+/obj/structure/toilet{
+	dir = 1
+	},
+/obj/structure/barricade/metal{
+	dir = 8;
+	pixel_x = -1
+	},
+/obj/structure/barricade/metal{
+	dir = 4;
+	pixel_x = 1
+	},
+/obj/structure/barricade/metal{
+	dir = 8;
+	pixel_y = 8;
+	pixel_x = -1
+	},
+/obj/structure/barricade/metal{
+	dir = 4;
+	pixel_y = 8;
+	pixel_x = 1
+	},
+/obj/structure/curtain/red,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/cryo_cells)
+"Lx" = (
+/obj/structure/machinery/firealarm{
+	pixel_y = 28
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/officer_study)
+"Lz" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"LO" = (
+/obj/structure/machinery/power/apc/almayer{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/cafeteria_officer)
+"LP" = (
+/obj/structure/surface/table/almayer,
+/obj/item/circuitboard/airlock,
+/obj/item/circuitboard/airlock{
+	pixel_x = 7;
+	pixel_y = 7
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = -7;
+	pixel_y = 11
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"LV" = (
+/turf/open/floor/almayer{
+	dir = 9;
+	icon_state = "silver"
+	},
+/area/golden_arrow/prep_hallway)
+"My" = (
+/obj/structure/pipes/vents/scrubber,
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"MD" = (
+/obj/structure/sign/poster{
+	desc = "YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE.";
+	icon_state = "poster11";
+	name = "YOU ALWAYS KNOW A WORKING JOE.";
+	pixel_x = -27;
+	serial_number = 11
+	},
+/obj/structure/sign/poster/hunk{
+	pixel_x = -25;
+	pixel_y = 10
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/edge{
+	dir = 10
+	},
+/area/almayer/living/offices)
+"MN" = (
+/obj/item/tool/warning_cone,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"MO" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/chapel)
+"MS" = (
+/obj/structure/machinery/alarm/almayer{
+	dir = 1
+	},
+/turf/open/floor/wood/ship,
+/area/almayer/living/chapel)
+"MV" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/barcardine,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"MX" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/item/trash/cigbutt/cigarbutt{
+	pixel_x = 9;
+	pixel_y = 15
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/edge,
+/area/almayer/living/offices)
+"Nk" = (
+/obj/structure/pipes/vents/scrubber,
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"NW" = (
+/turf/closed/wall/almayer,
+/area/almayer/living/officer_study)
+"Oc" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	name = "Living Deck";
+	dir = 4
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	dir = 1;
+	icon_state = "greencorner"
+	},
+/area/almayer/living/offices)
+"OD" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/chapel)
+"Pk" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.7
+	},
+/obj/structure/machinery/firealarm{
+	pixel_y = 28
+	},
+/turf/open/floor/almayer/edge{
+	dir = 8
+	},
+/area/almayer/living/chapel)
+"Qh" = (
+/obj/structure/pipes/standard/manifold/fourway/hidden/supply,
+/turf/open/floor/almayer{
+	dir = 6;
+	icon_state = "silver"
+	},
+/area/golden_arrow/prep_hallway)
+"Qt" = (
+/obj/structure/stairs/perspective,
+/obj/structure/machinery/light/double/blue{
+	dir = 4;
+	light_color = "#dae2ff"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"QC" = (
+/obj/structure/surface/table/almayer,
+/obj/item/spacecash/c10{
+	pixel_x = 5;
+	pixel_y = 10
+	},
+/obj/item/toy/deck{
+	pixel_x = -9
+	},
+/turf/open/floor/almayer{
+	icon_state = "greenfull"
+	},
+/area/almayer/living/offices)
+"QJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"QL" = (
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"QR" = (
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"Ri" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/faxmachine/uscm,
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"Sl" = (
+/obj/structure/machinery/door/airlock/almayer/secure{
+	dir = 1
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor4"
+	},
+/area/almayer/living/chapel)
+"Su" = (
+/obj/structure/machinery/power/apc/almayer{
+	dir = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/officer_study)
+"Tp" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/almayer,
+/area/almayer/living/offices)
+"TD" = (
+/obj/structure/machinery/firealarm{
+	dir = 8;
+	pixel_x = -24
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/almayer/living/cafeteria_officer)
+"TI" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/bedsheetbin{
+	pixel_y = 14
+	},
+/obj/item/storage/pill_bottle/paracetamol{
+	pixel_x = -5
+	},
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"Uv" = (
+/obj/structure/window/framed/almayer{
+	opacity = 1
+	},
+/obj/structure/curtain/red,
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+"UA" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/almayer/edge{
+	dir = 4
+	},
+/area/almayer/living/chapel)
+"Vr" = (
+/obj/structure/bed/stool,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer{
+	dir = 8;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"VA" = (
+/turf/open/floor/almayer/edge{
+	dir = 4
+	},
+/area/almayer/living/chapel)
+"VB" = (
+/obj/structure/stairs/perspective,
+/obj/structure/machinery/light/double/blue{
+	dir = 8;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"WA" = (
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/cryo_cells)
+"WU" = (
+/obj/structure/bed/stool,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer{
+	dir = 4;
+	icon_state = "green"
+	},
+/area/almayer/living/offices)
+"Xj" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/box/wy_mre{
+	pixel_y = 3;
+	pixel_x = -4
+	},
+/obj/item/reagent_container/food/drinks/sillycup{
+	pixel_y = 2;
+	pixel_x = 9
+	},
+/obj/structure/machinery/light{
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "silver"
+	},
+/area/almayer/living/cafeteria_officer)
+"Xn" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 2
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "silver"
+	},
+/area/almayer/living/officer_study)
+"XK" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/box/lights/tubes{
+	pixel_x = -8
+	},
+/obj/item/storage/box/lights/tubes{
+	pixel_x = 5
+	},
+/obj/item/storage/box/lights/tubes{
+	pixel_y = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/almayer/living/offices)
+"XN" = (
+/obj/structure/machinery/light/small,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/edge,
+/area/almayer/living/offices)
+"XT" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/almayer/edge{
+	dir = 1
+	},
+/area/almayer/living/chapel)
+"YF" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer{
+	icon_state = "dark_sterile"
+	},
+/area/golden_arrow/cryo_cells)
+"YW" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/kitchen/tray,
+/obj/item/storage/box/donkpockets{
+	pixel_y = 4;
+	pixel_x = 5
+	},
+/obj/item/toy/plush/rock{
+	pixel_y = -2;
+	pixel_x = -9
+	},
+/turf/open/floor/almayer{
+	dir = 2;
+	icon_state = "silver"
+	},
+/area/almayer/living/cafeteria_officer)
+"Zk" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 2;
+	pixel_y = 4;
+	pixel_x = -27
+	},
+/obj/structure/reagent_dispensers/beerkeg/alt_dark{
+	anchored = 1;
+	chemical = null;
+	density = 0;
+	pixel_x = -7;
+	pixel_y = 10
+	},
+/obj/structure/prop/holidays/string_lights{
+	pixel_y = 27
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/obj/effect/decal/strata_decals/grime/grime4,
+/turf/open/floor/almayer/edge{
+	dir = 9
+	},
+/area/almayer/living/offices)
+"Zr" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 8
+	},
+/obj/item/prop/helmetgarb/rosary,
+/obj/structure/machinery/light/small{
+	dir = 4;
+	color = "#808080";
+	light_color = "#808080"
+	},
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+"Zv" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/almayer{
+	dir = 1;
+	icon_state = "green"
+	},
+/area/golden_arrow/prep_hallway)
+"ZB" = (
+/obj/structure/pipes/vents/scrubber,
+/turf/open/floor/almayer,
+/area/almayer/living/chapel)
+
+(1,1,1) = {"
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+QL
+WA
+"}
+(2,1,1) = {"
+QL
+rA
+VB
+JB
+wd
+ss
+ss
+bg
+My
+LV
+lx
+qd
+qd
+mK
+Jr
+zH
+WA
+"}
+(3,1,1) = {"
+QL
+HP
+Qt
+pO
+wO
+lp
+lp
+tK
+Gb
+bm
+Qh
+KT
+aV
+tY
+DW
+qn
+WA
+"}
+(4,1,1) = {"
+uT
+uT
+uT
+uT
+uT
+sI
+sI
+sI
+sI
+sc
+vn
+NW
+lV
+Kp
+NW
+sN
+WA
+"}
+(5,1,1) = {"
+uT
+wM
+uS
+wM
+vc
+mF
+Sl
+pr
+sI
+sc
+vn
+NW
+Lx
+Xn
+bt
+AG
+WA
+"}
+(6,1,1) = {"
+uT
+MS
+wM
+wM
+oR
+nH
+sI
+Uv
+sI
+Ld
+vn
+hr
+yL
+yU
+Jb
+uV
+WA
+"}
+(7,1,1) = {"
+uT
+kS
+Em
+rr
+oR
+mF
+Sl
+Zr
+sI
+Zv
+jf
+NW
+Su
+io
+yv
+GQ
+WA
+"}
+(8,1,1) = {"
+uT
+Pk
+ir
+ir
+Gr
+mF
+sI
+sI
+sI
+Oc
+zT
+NW
+NW
+Cv
+NW
+NW
+WA
+"}
+(9,1,1) = {"
+uT
+UA
+VA
+VA
+sv
+xC
+yJ
+sI
+Zk
+yj
+As
+MD
+GD
+lT
+TD
+LO
+WA
+"}
+(10,1,1) = {"
+uT
+MO
+kI
+MO
+XT
+ZB
+fg
+sI
+ck
+WU
+WU
+XN
+GD
+bH
+tM
+wD
+WA
+"}
+(11,1,1) = {"
+uT
+Ap
+kI
+MO
+OD
+hT
+nH
+sI
+dq
+wY
+QC
+MX
+GD
+CS
+Aj
+Xj
+WA
+"}
+(12,1,1) = {"
+uT
+MO
+fy
+MO
+es
+mT
+vA
+sI
+dq
+Fk
+Vr
+av
+GD
+He
+IE
+YW
+WA
+"}
+(13,1,1) = {"
+uT
+sI
+sI
+sI
+tq
+wW
+sI
+sI
+Fv
+iD
+iD
+Fv
+iD
+WA
+WA
+WA
+WA
+"}
+(14,1,1) = {"
+ty
+am
+QJ
+lu
+sC
+yn
+qB
+iD
+xa
+It
+eL
+EW
+Ri
+WA
+GR
+iZ
+FV
+"}
+(15,1,1) = {"
+ty
+aW
+ax
+IM
+us
+ws
+MN
+sG
+Ar
+Tp
+fY
+Nk
+fY
+WA
+cy
+Lz
+YF
+"}
+(16,1,1) = {"
+ty
+Fd
+fh
+Ig
+uh
+Gq
+Gj
+iD
+fY
+do
+aG
+pQ
+fY
+WA
+TI
+mI
+Lf
+"}
+(17,1,1) = {"
+ty
+Gh
+MV
+CL
+rf
+KC
+LP
+iD
+uB
+ob
+kz
+JU
+JN
+WA
+Cr
+QR
+Lf
+"}
+(18,1,1) = {"
+ty
+ga
+xc
+gg
+IM
+IM
+XK
+iD
+IH
+hG
+iC
+nx
+eM
+WA
+Cr
+QR
+Lf
+"}
+(19,1,1) = {"
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+WA
+WA
+WA
+WA
+"}

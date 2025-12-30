@@ -1,0 +1,743 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"be" = (
+/obj/structure/window/framed/kutjevo/reinforced/hull,
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"ce" = (
+/obj/structure/platform/kutjevo/smooth{
+	dir = 1
+	},
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"cv" = (
+/obj/structure/bed/roller,
+/obj/structure/machinery/iv_drip,
+/obj/effect/decal/cleanable/blood,
+/obj/item/prop/colony/usedbandage{
+	dir = 5
+	},
+/obj/effect/spawner/gibspawner/human,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"cx" = (
+/obj/structure/platform/kutjevo/smooth{
+	dir = 1
+	},
+/obj/structure/platform/kutjevo/smooth{
+	dir = 4
+	},
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"cV" = (
+/obj/structure/barricade/plasteel{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"hv" = (
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"hS" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"hV" = (
+/obj/structure/platform/kutjevo/smooth{
+	dir = 4
+	},
+/obj/structure/platform/kutjevo/smooth,
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"jX" = (
+/obj/item/ammo_box/rounds/type71/empty,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"ki" = (
+/obj/structure/stairs/perspective/kutjevo{
+	dir = 8;
+	icon_state = "p_stair_sn_full_cap";
+	pixel_y = 16
+	},
+/obj/structure/platform/kutjevo/smooth{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"kO" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"lK" = (
+/obj/structure/platform/kutjevo/smooth{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"mi" = (
+/obj/structure/stairs/perspective/kutjevo{
+	dir = 1;
+	icon_state = "p_stair_sn_full_cap";
+	pixel_y = 16
+	},
+/obj/structure/platform/kutjevo/smooth{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"nb" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "csplatter2"
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"ny" = (
+/obj/effect/decal/ammo_casing/bullet,
+/obj/effect/decal/ammo_casing/greenshell,
+/obj/effect/decal/cleanable/blood{
+	icon_state = "csplatter5"
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"nB" = (
+/obj/structure/bed/bedroll,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"nN" = (
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/filtrationside/north,
+/area/kutjevo/interior/power)
+"oX" = (
+/obj/structure/platform/kutjevo{
+	dir = 4
+	},
+/obj/structure/blocker/invisible_wall,
+/obj/structure/platform/kutjevo,
+/turf/open/gm/river/desert/deep/toxic,
+/area/kutjevo/interior/power)
+"po" = (
+/obj/structure/surface/rack,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/item/stack/cable_coil/random,
+/obj/item/stack/cable_coil/random,
+/obj/item/stack/cable_coil/random,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"rx" = (
+/obj/structure/machinery/light,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"rT" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop{
+	desc = "A gas-operated rotary machine gun used by UPP heavies. Its enormous volume of fire and ammunition capacity allows the suppression of large concentrations of enemy forces. Heavy weapons training is required control its recoil, is non-functional.";
+	icon_state = "painless";
+	item_state = "m41amk1";
+	name = "\improper GSh-7.62 rotary machine gun";
+	pixel_y = 7;
+	icon = 'icons/obj/items/weapons/guns/guns_by_faction/upp.dmi'
+	},
+/obj/item/reagent_container/food/drinks/bottle/vodka{
+	pixel_x = -7;
+	pixel_y = -3
+	},
+/obj/item/reagent_container/food/drinks/bottle/vodka{
+	pixel_y = 1;
+	pixel_x = 10
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"sm" = (
+/obj/structure/machinery/light,
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"ss" = (
+/obj/structure/platform/kutjevo/smooth,
+/obj/structure/platform/kutjevo/smooth{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"tr" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 1;
+	req_one_access = null
+	},
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"tY" = (
+/turf/closed/wall/kutjevo/colony,
+/area/kutjevo/interior/power)
+"uf" = (
+/obj/structure/surface/rack,
+/obj/item/stack/cable_coil/green,
+/obj/item/stack/cable_coil/green,
+/obj/item/stack/cable_coil/green,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"uw" = (
+/obj/effect/decal/ammo_casing/greenshell,
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"uT" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 5;
+	pixel_y = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"uX" = (
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"vt" = (
+/turf/open/asphalt/cement_sunbleached,
+/area/kutjevo/exterior/stonyfields)
+"vJ" = (
+/obj/structure/machinery/telecomms/relay/preset/ice_colony,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"wz" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"wY" = (
+/obj/structure/reagent_dispensers/watertank,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"xL" = (
+/turf/open/floor/almayer/research/containment/floor2,
+/area/kutjevo/interior/power)
+"ys" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor2"
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"yK" = (
+/obj/structure/platform/kutjevo/smooth,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"yU" = (
+/obj/structure/machinery/light,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"zm" = (
+/turf/closed/wall/kutjevo/colony/reinforced/hull,
+/area/kutjevo/interior/power)
+"zC" = (
+/obj/structure/surface/rack,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/spawner/random/toolbox,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"BS" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"Cl" = (
+/obj/item/trash/candy,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"CM" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/platform/kutjevo{
+	dir = 1
+	},
+/obj/structure/platform/kutjevo{
+	dir = 4
+	},
+/turf/open/gm/river/desert/deep/toxic,
+/area/kutjevo/interior/power)
+"CY" = (
+/obj/item/trash/crushed_cup,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"Dq" = (
+/obj/structure/platform/kutjevo/smooth,
+/obj/structure/stairs/perspective/kutjevo{
+	dir = 4;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"Fk" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer/open{
+	dir = 4;
+	name = "\improper Kutjevo Dam Storm Shutters"
+	},
+/obj/structure/platform_decoration/kutjevo{
+	dir = 1
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/kutjevo/interior/power)
+"Fn" = (
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"FG" = (
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"GL" = (
+/obj/structure/barricade/plasteel{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"GR" = (
+/obj/item/prop/colony/folded_bedroll,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"HV" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clothing/accessory/storage/black_vest,
+/obj/structure/machinery/light,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"IW" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Ky" = (
+/obj/structure/machinery/computer/shuttle/dropship/flight/laptop{
+	pixel_x = 7;
+	pixel_y = 14;
+	shuttleId = "ert_upp_shuttle2"
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Lt" = (
+/obj/structure/machinery/defenses/sentry/upp{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Lw" = (
+/obj/structure/window/framed/kutjevo,
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"LS" = (
+/obj/item/storage/belt/medical/lifesaver/upp,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"LU" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med/limited{
+	pixel_y = -28
+	},
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"MS" = (
+/obj/structure/filtration/machine_96x96/indestructible{
+	icon_state = "disinfection";
+	layer = 3.5
+	},
+/obj/structure/platform/kutjevo/smooth{
+	dir = 8
+	},
+/obj/structure/platform/kutjevo/smooth,
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"Na" = (
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"Ob" = (
+/obj/item/ammo_box/rounds/type71/heap/empty{
+	bullet_amount = 0
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Op" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 10
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Ox" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"OS" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 1
+	},
+/obj/structure/barricade/metal/plasteel{
+	dir = 4
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"OY" = (
+/obj/structure/platform/kutjevo/smooth,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"Pn" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_29";
+	pixel_y = 6
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"PM" = (
+/turf/closed/wall/kutjevo/rock,
+/area/kutjevo/interior/oob)
+"QA" = (
+/obj/structure/machinery/computer/telecomms/monitor{
+	pixel_y = 22;
+	layer = 3.1;
+	pixel_x = 2
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"QK" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "gibmid3"
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Rx" = (
+/obj/structure/stairs/perspective/kutjevo{
+	dir = 1;
+	icon_state = "p_stair_full";
+	pixel_y = 16
+	},
+/turf/open/floor/kutjevo/multi_tiles/southeast,
+/area/kutjevo/interior/power)
+"RT" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"Sf" = (
+/obj/effect/decal/ammo_casing/greenshell,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Sl" = (
+/turf/open/auto_turf/sand/layer0,
+/area/kutjevo/exterior/stonyfields)
+"SK" = (
+/obj/structure/platform/kutjevo/smooth{
+	dir = 1
+	},
+/obj/structure/platform/kutjevo/smooth{
+	dir = 8
+	},
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"TL" = (
+/obj/structure/platform/kutjevo/smooth,
+/turf/open/asphalt/cement_sunbleached,
+/area/kutjevo/interior/power)
+"Uj" = (
+/obj/structure/barricade/metal/plasteel{
+	dir = 1
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Un" = (
+/obj/structure/platform/kutjevo/smooth,
+/turf/open/floor/plating/kutjevo,
+/area/kutjevo/interior/power)
+"UF" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "gibdown1"
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Vb" = (
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"VB" = (
+/obj/effect/decal/ammo_casing/bullet,
+/obj/effect/decal/ammo_casing/greenshell,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"WE" = (
+/obj/effect/decal/ammo_casing/greenshell,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"WN" = (
+/turf/closed/wall/kutjevo/colony/reinforced,
+/area/kutjevo/interior/power)
+"WT" = (
+/obj/structure/platform/kutjevo/smooth,
+/obj/structure/prop/dam/crane/cargo{
+	layer = 3.3
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/kutjevo/interior/power)
+"Xj" = (
+/turf/open/auto_turf/sand/layer1,
+/area/kutjevo/exterior/stonyfields)
+"XG" = (
+/obj/effect/decal/ammo_casing/bullet,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+"Yd" = (
+/obj/structure/machinery/defenses/sentry/upp/light{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"Yt" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 8
+	},
+/obj/effect/decal/ammo_casing/bullet,
+/turf/open/floor/kutjevo/multi_tiles,
+/area/kutjevo/interior/power)
+"YS" = (
+/obj/structure/barricade/metal/plasteel/wired{
+	dir = 1
+	},
+/obj/structure/barricade/metal/plasteel{
+	dir = 8
+	},
+/turf/open/floor/kutjevo/colors/orange,
+/area/kutjevo/interior/power)
+
+(1,1,1) = {"
+zm
+zm
+zm
+nN
+CM
+oX
+zm
+xL
+Vb
+xL
+zm
+"}
+(2,1,1) = {"
+RT
+Na
+zm
+zm
+be
+be
+zm
+BS
+uX
+rx
+zm
+"}
+(3,1,1) = {"
+OS
+nb
+Op
+rT
+HV
+tY
+Pn
+Yt
+GL
+kO
+WN
+"}
+(4,1,1) = {"
+mi
+Uj
+hv
+VB
+hv
+tY
+Vb
+UF
+Yd
+Vb
+WN
+"}
+(5,1,1) = {"
+Rx
+cV
+Cl
+VB
+Sf
+uw
+hv
+hv
+Vb
+sm
+WN
+"}
+(6,1,1) = {"
+ki
+Uj
+hv
+Sf
+ny
+FG
+Vb
+vJ
+QA
+Ox
+tr
+"}
+(7,1,1) = {"
+YS
+FG
+Ob
+hv
+Sf
+FG
+Vb
+Vb
+Ky
+sm
+WN
+"}
+(8,1,1) = {"
+OS
+ys
+Vb
+hv
+Vb
+SK
+MS
+uf
+GR
+Vb
+Lw
+"}
+(9,1,1) = {"
+lK
+ss
+wz
+Sf
+Vb
+ce
+Un
+zC
+nB
+QK
+Lw
+"}
+(10,1,1) = {"
+uX
+OY
+RT
+Fn
+uX
+cx
+hV
+po
+hv
+GR
+WN
+"}
+(11,1,1) = {"
+Dq
+yK
+RT
+Vb
+Fn
+WE
+wY
+WN
+uX
+uX
+WN
+"}
+(12,1,1) = {"
+TL
+WN
+uX
+uT
+Fn
+hv
+CY
+Fn
+LS
+yU
+WN
+"}
+(13,1,1) = {"
+WT
+Lw
+RT
+hv
+jX
+Lt
+WE
+WE
+IW
+cv
+WN
+"}
+(14,1,1) = {"
+TL
+Lw
+RT
+Sf
+XG
+Sf
+uX
+WN
+WN
+WN
+WN
+"}
+(15,1,1) = {"
+Fk
+WN
+hS
+hS
+uX
+Vb
+LU
+WN
+PM
+PM
+PM
+"}
+(16,1,1) = {"
+vt
+WN
+Lw
+Lw
+WN
+hS
+hS
+WN
+PM
+PM
+PM
+"}
+(17,1,1) = {"
+vt
+Xj
+Sl
+Sl
+WN
+Lw
+Lw
+WN
+PM
+PM
+PM
+"}

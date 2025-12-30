@@ -1,0 +1,355 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/closed/wall/strata_outpost/reinforced/hull,
+/area/golden_arrow/hangar)
+"b" = (
+/obj/structure/machinery/recharge_station,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"c" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"d" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"e" = (
+/obj/vehicle/powerloader/jd{
+	name = "\improper CosmosStal 12 Bogatyr Power Loader"
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"f" = (
+/obj/structure/machinery/robotic_fabricator,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"g" = (
+/obj/structure/flora/bush/ausbushes/var3/ywflowers,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"h" = (
+/obj/structure/extinguisher_cabinet{
+	pixel_y = 3;
+	pixel_x = -26
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"j" = (
+/obj/item/device/encryptionkey/pmc{
+	pixel_y = -7;
+	pixel_x = -8;
+	anchored = 1
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"k" = (
+/obj/structure/machinery/light,
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"l" = (
+/obj/structure/window/framed/strata/reinforced,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"m" = (
+/obj/structure/closet/secure_closet/freezer/meat,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"n" = (
+/obj/structure/window/framed/strata/hull,
+/obj/structure/machinery/door/poddoor/almayer/blended/open{
+	id = "steklo"
+	},
+/turf/open/floor/strata/floor3,
+/area/golden_arrow/hangar)
+"p" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony{
+	req_one_access = null;
+	dir = 1
+	},
+/obj/structure/machinery/door/poddoor/almayer/blended{
+	id = "vhod"
+	},
+/turf/open/floor/strata/floor3,
+/area/golden_arrow/hangar)
+"q" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/surface/table/woodentable/poor,
+/obj/item/reagent_container/food/snacks/monkeycube/farwacube{
+	pixel_y = 6;
+	pixel_x = 5
+	},
+/obj/item/reagent_container/food/snacks/monkeycube/stokcube{
+	pixel_y = 2;
+	pixel_x = -5
+	},
+/obj/item/reagent_container/food/snacks/monkeycube/neaeracube{
+	pixel_y = 13;
+	pixel_x = -4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"s" = (
+/obj/structure/flora/bush/ausbushes/var3/sparsegrass,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"t" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"v" = (
+/obj/structure/reagent_dispensers/fueltank/gas/methane,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"w" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	name = "\improper Hangar Lockdown Blast Door";
+	dir = 4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"y" = (
+/obj/structure/prop/broken_arcade,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"C" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 8
+	},
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"E" = (
+/obj/structure/machinery/door_control/brbutton/alt{
+	pixel_x = -6;
+	pixel_y = 8;
+	id = "vhod"
+	},
+/obj/structure/machinery/door_control/brbutton/alt{
+	pixel_x = -6;
+	pixel_y = -5;
+	id = "steklo"
+	},
+/turf/closed/wall/strata_outpost/reinforced,
+/area/golden_arrow/hangar)
+"F" = (
+/obj/structure/machinery/light{
+	dir = 2
+	},
+/obj/structure/flora/bush/ausbushes/var3/sparsegrass,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"H" = (
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"J" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony{
+	req_one_access = null;
+	dir = 4
+	},
+/obj/structure/machinery/door/poddoor/almayer/blended{
+	dir = 4;
+	id = "vhod"
+	},
+/turf/open/floor/strata/floor3,
+/area/golden_arrow/hangar)
+"M" = (
+/obj/item/clothing/gloves/marine/veteran/pmc{
+	armor_bio = 10;
+	armor_bomb = 10;
+	armor_bullet = 15;
+	armor_energy = 15;
+	armor_internaldamage = 15;
+	armor_laser = 15;
+	armor_melee = 15;
+	armor_rad = 10;
+	name = "damaged WY PMC gloves";
+	pixel_y = -11;
+	pixel_x = 12
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"N" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"P" = (
+/obj/structure/machinery/optable,
+/obj/item/limb/head/synth{
+	desc = "This appears to be the head of a synthetic, though it it is so destroyed there is no way in hell anyone is going to bring it back to even basic functionality.";
+	name = "shattered synthetic head";
+	pixel_x = 8;
+	pixel_y = -7;
+	icon_state = "head_f";
+	dir = 2
+	},
+/obj/effect/spawner/gibspawner/robot,
+/obj/item/clothing/suit/storage/marine/veteran/pmc/light/synth{
+	desc = "A serious modification of the standard Armat Systems M3 armor. This variant was designed for PMC Support Units in the field, with every armor insert removed. It's designed with the idea of a high speed lifesaver in mind. This set seems damaged...";
+	name = "damaged M4 Synthetic PMC armor";
+	pixel_x = -5;
+	pixel_y = -5
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"Q" = (
+/turf/closed/wall/strata_outpost/reinforced,
+/area/golden_arrow/hangar)
+"R" = (
+/obj/structure/flora/jungle/vines/light_2,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"S" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"V" = (
+/obj/structure/machinery/light{
+	dir = 8;
+	invisibility = 101
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+"W" = (
+/turf/open/space/basic,
+/area/space)
+"X" = (
+/mob/living/simple_animal/hostile/retaliate/giant_lizard,
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1,
+/area/golden_arrow/hangar)
+"Z" = (
+/obj/structure/powerloader_wreckage/jd,
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/hangar)
+
+(1,1,1) = {"
+W
+W
+W
+W
+W
+W
+W
+W
+W
+a
+a
+a
+a
+a
+W
+"}
+(2,1,1) = {"
+W
+a
+a
+a
+a
+a
+a
+a
+a
+a
+b
+V
+y
+a
+a
+"}
+(3,1,1) = {"
+a
+a
+H
+c
+H
+p
+s
+R
+Q
+Z
+H
+H
+H
+f
+Q
+"}
+(4,1,1) = {"
+a
+a
+J
+E
+l
+Q
+X
+R
+Q
+C
+N
+H
+M
+k
+Q
+"}
+(5,1,1) = {"
+a
+m
+H
+h
+H
+n
+g
+F
+Q
+S
+H
+H
+N
+P
+Q
+"}
+(6,1,1) = {"
+a
+q
+H
+H
+H
+n
+t
+R
+Q
+e
+H
+H
+j
+v
+Q
+"}
+(7,1,1) = {"
+a
+Q
+w
+w
+w
+Q
+Q
+Q
+Q
+Q
+d
+d
+d
+Q
+Q
+"}

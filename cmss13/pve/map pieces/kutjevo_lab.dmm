@@ -1,0 +1,1485 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ab" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/eyes,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"al" = (
+/obj/effect/alien/weeds/node,
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"ar" = (
+/obj/structure/surface/rack,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 2;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"aH" = (
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"bu" = (
+/obj/item/alien_embryo,
+/obj/item/alien_embryo,
+/obj/item/alien_embryo,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"bF" = (
+/obj/vehicle/rx47_mech,
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"bJ" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 4
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/bluegrey/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"bS" = (
+/turf/open/floor/corsat/red,
+/area/kutjevo/exterior/complex_border/med_park)
+"cC" = (
+/turf/open/floor/corsat/red/northwest,
+/area/kutjevo/exterior/complex_border/med_park)
+"dA" = (
+/obj/structure/surface/rack,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 2;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/obj/item/oldresearch/Blood,
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"dN" = (
+/turf/open/floor/corsat/spiralplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"dT" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/flashlight/lamp,
+/turf/open/floor/corsat/bluegrey/northeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"eh" = (
+/obj/structure/prop/dam/crane,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"eK" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"fl" = (
+/obj/structure/surface/rack,
+/obj/item/alienjar,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 2;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/purplewhite/northeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"fD" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/item/paper_bin,
+/turf/open/floor/corsat/bluegrey/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"fF" = (
+/obj/structure/machinery/mech_bay_recharge_port,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"fH" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"gc" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clipboard,
+/obj/item/tool/pen/blue,
+/turf/open/floor/corsat/bluegrey/northwest,
+/area/kutjevo/exterior/complex_border/med_park)
+"gk" = (
+/obj/structure/surface/rack,
+/obj/item/ammo_magazine/rx47_cupola,
+/obj/item/ammo_magazine/rx47_cupola,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"gp" = (
+/obj/structure/machinery/optable,
+/obj/item/tool/surgery/hemostat{
+	name = "Acid Resistant Hemostat";
+	unacidable = 1
+	},
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"ha" = (
+/turf/open/floor/corsat/purplewhite/northwest,
+/area/kutjevo/exterior/complex_border/med_park)
+"hb" = (
+/obj/structure/surface/rack,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"hx" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/donut_box,
+/turf/open/floor/corsat/bluegrey/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"hy" = (
+/obj/vehicle/powerloader,
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"ic" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony{
+	name = "Autopsy Storage";
+	req_access_txt = "103";
+	req_one_access = null
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"jk" = (
+/turf/open/floor/corsat/officesquares,
+/area/kutjevo/exterior/complex_border/med_park)
+"jt" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/lightplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"jQ" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/door_control{
+	id = "OmegaCargo";
+	name = "Cargo Door";
+	pixel_x = 1;
+	use_power = 0;
+	pixel_y = 1
+	},
+/turf/open/floor/corsat/bluegrey/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"jX" = (
+/obj/structure/surface/rack,
+/obj/item/oldresearch/Resin,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 1;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/purplewhite/southeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"kk" = (
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"lb" = (
+/turf/open/floor/corsat/red/northeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"mB" = (
+/turf/open/floor/corsat/red/southeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"nE" = (
+/obj/structure/machinery/door/airlock/almayer/research{
+	dir = 4;
+	locked = 1;
+	name = "\improper Decontamination Chamber";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"nL" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"oB" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/gm/grass/grass1/weedable,
+/area/kutjevo/exterior/complex_border/med_park)
+"pa" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/fancy/vials/random,
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"pv" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"pH" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clothing/glasses/science,
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"ql" = (
+/obj/structure/surface/rack,
+/obj/item/ammo_magazine/rx47_chaingun,
+/obj/item/ammo_magazine/rx47_chaingun,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"qo" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper,
+/obj/item/tool/pen/blue,
+/turf/open/floor/corsat/spiralplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"qI" = (
+/turf/open/floor/corsat/purplewhite/southwest,
+/area/kutjevo/exterior/complex_border/med_park)
+"ra" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 8
+	},
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/corsat/bluegrey/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"rS" = (
+/obj/structure/xenoautopsy/tank/broken,
+/turf/open/floor/corsat,
+/area/kutjevo/exterior/complex_border/med_park)
+"tg" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/engidoor/glass/colony{
+	dir = 2
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"tX" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/heart,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"uq" = (
+/obj/structure/surface/table/almayer,
+/obj/item/ashtray/bronze,
+/obj/item/tool/lighter/random,
+/turf/open/floor/corsat/spiralplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"uE" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/turf/open/floor/corsat/officesquares,
+/area/kutjevo/exterior/complex_border/med_park)
+"uQ" = (
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"wO" = (
+/obj/structure/largecrate/random/case/small,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"wZ" = (
+/obj/structure/surface/rack,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 1;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"xu" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 8
+	},
+/turf/open/floor/corsat/bluegrey/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"xO" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/filingcabinet/filingcabinet,
+/turf/open/floor/corsat/purplewhitecorner,
+/area/kutjevo/exterior/complex_border/med_park)
+"xY" = (
+/turf/open/floor/corsat/red/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"yc" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/secdoor/glass/colony{
+	dir = 2
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"yj" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/device/camera,
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"yq" = (
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"yy" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/comdoor{
+	name = "Administration Office"
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"yz" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"yG" = (
+/obj/structure/xenoautopsy/tank,
+/turf/open/floor/corsat,
+/area/kutjevo/exterior/complex_border/med_park)
+"yI" = (
+/obj/structure/closet/crate/science,
+/obj/item/storage/fancy/vials/random,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"yV" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/corsat/purplewhite/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"zp" = (
+/obj/effect/alien/weeds/node,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"zA" = (
+/obj/structure/bed/chair,
+/turf/open/gm/grass/grass1/weedable,
+/area/kutjevo/exterior/complex_border/med_park)
+"zW" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/form_printer,
+/turf/open/floor/corsat/purplewhite/southeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"At" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/liver,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"AS" = (
+/obj/structure/filingcabinet/filingcabinet,
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"Bk" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/spiralplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"BB" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/corsat/bluegrey/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ch" = (
+/obj/structure/machinery/light{
+	dir = 2
+	},
+/turf/open/floor/corsat/red,
+/area/kutjevo/exterior/complex_border/med_park)
+"Cv" = (
+/turf/open/gm/dirt2,
+/area/kutjevo/exterior/complex_border/med_park)
+"CD" = (
+/turf/open/floor/corsat/purplewhite/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"CH" = (
+/turf/open/floor/corsat/red/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"CO" = (
+/obj/structure/surface/rack{
+	name = "Acid Resistant Rack";
+	unacidable = 1
+	},
+/obj/item/xenos_claw,
+/turf/open/floor/corsat/purplewhitecorner/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"DF" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/corsat/officesquares,
+/area/kutjevo/exterior/complex_border/med_park)
+"DW" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 4
+	},
+/turf/open/floor/corsat/bluegrey/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ef" = (
+/obj/structure/tunnel,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"Er" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	id = "OmegaCargo";
+	name = "Omega Cargo Bay";
+	use_power = 0
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ex" = (
+/obj/item/xeno_egg,
+/obj/item/xeno_egg,
+/obj/item/xeno_egg,
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ez" = (
+/obj/structure/flora/bush/ausbushes/ppflowers{
+	icon_state = "lavendergrass_1"
+	},
+/mob/living/simple_animal/cat/Runtime{
+	name = "Garry"
+	},
+/turf/open/gm/dirtgrassborder2/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"FJ" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/corsat/squares,
+/area/kutjevo/exterior/complex_border/med_park)
+"FK" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ga" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/camera,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/lightplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Gh" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	name = "Laboratory";
+	req_access_txt = "103";
+	dir = 2
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"Hj" = (
+/turf/closed/wall/kutjevo/rock,
+/area/kutjevo/interior/oob)
+"HX" = (
+/obj/structure/surface/table/almayer,
+/obj/item/folder/black_random,
+/turf/open/floor/corsat/bluegrey/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"IT" = (
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"Jc" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/brain,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Jv" = (
+/obj/structure/filingcabinet/filingcabinet,
+/turf/open/floor/corsat/purplewhitecorner,
+/area/kutjevo/exterior/complex_border/med_park)
+"JO" = (
+/obj/structure/bed/chair,
+/turf/open/gm/dirtgrassborder2/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"JU" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"KE" = (
+/obj/structure/xenoautopsy/tank/hugger,
+/turf/open/floor/corsat,
+/area/kutjevo/exterior/complex_border/med_park)
+"KG" = (
+/turf/closed/wall/kutjevo/rock/border,
+/area/kutjevo/interior/oob)
+"Mf" = (
+/obj/structure/largecrate/random/barrel,
+/turf/open/floor/corsat/cargo,
+/area/kutjevo/exterior/complex_border/med_park)
+"MI" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails,
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"MY" = (
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"NW" = (
+/obj/structure/machinery/door/airlock/almayer/research{
+	name = "\improper Xeno Autopsy";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"Pk" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/lungs,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Po" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4
+	},
+/turf/open/floor/corsat/spiralplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Qx" = (
+/obj/structure/surface/table/almayer,
+/obj/item/form_printer,
+/obj/item/tool/pen,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/purplewhitecorner/east,
+/area/kutjevo/exterior/complex_border/med_park)
+"QW" = (
+/obj/structure/bed/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ra" = (
+/obj/structure/machinery/door/airlock/almayer/research{
+	dir = 2;
+	locked = 1;
+	name = "\improper Decontamination Chamber";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/marked,
+/area/kutjevo/exterior/complex_border/med_park)
+"Rh" = (
+/obj/structure/surface/rack,
+/obj/item/oldresearch/Chitin,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 1;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"RC" = (
+/obj/structure/closet/crate/science{
+	density = 0;
+	icon_state = "open_science";
+	opened = 1
+	},
+/obj/item/organ/kidneys,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Sm" = (
+/obj/structure/surface/rack{
+	name = "Acid Resistant Rack";
+	unacidable = 1
+	},
+/obj/item/weed_extract,
+/turf/open/floor/corsat/purplewhite/northeast,
+/area/kutjevo/exterior/complex_border/med_park)
+"Sr" = (
+/obj/structure/window/reinforced,
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"Tm" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/fancy/cigarettes/lucky_strikes,
+/turf/open/floor/corsat/bluegrey/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ts" = (
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"TZ" = (
+/turf/open/floor/corsat/arrow_north,
+/area/kutjevo/exterior/complex_border/med_park)
+"Um" = (
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/turf/open/floor/corsat/lightplate,
+/area/kutjevo/exterior/complex_border/med_park)
+"UG" = (
+/obj/structure/surface/rack,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/door/window/eastright{
+	dir = 2;
+	name = "Secure Racks";
+	req_access_txt = "103"
+	},
+/obj/item/tool/weedkiller/triclopyr,
+/obj/item/tool/weedkiller/lindane,
+/obj/item/tool/weedkiller/D24,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/purplewhite/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"UH" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/paper,
+/obj/item/tool/pen,
+/obj/structure/machinery/light{
+	dir = 2
+	},
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"Ve" = (
+/obj/effect/alien/weeds/node,
+/turf/open/floor/corsat/plate,
+/area/kutjevo/exterior/complex_border/med_park)
+"Vj" = (
+/turf/open/floor/corsat/red/southwest,
+/area/kutjevo/exterior/complex_border/med_park)
+"Vq" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clipboard,
+/obj/item/paper,
+/obj/item/tool/pen/blue,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/turf/open/floor/corsat/bluegrey/north,
+/area/kutjevo/exterior/complex_border/med_park)
+"Vr" = (
+/obj/structure/surface/table,
+/turf/open/floor/corsat/red/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"Wi" = (
+/obj/structure/surface/table,
+/obj/item/toy/deck/uno,
+/turf/open/floor/corsat/red/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"WD" = (
+/obj/structure/xenoautopsy/tank/larva,
+/turf/open/floor/corsat,
+/area/kutjevo/exterior/complex_border/med_park)
+"Xm" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/corsat/bluegrey/west,
+/area/kutjevo/exterior/complex_border/med_park)
+"Xz" = (
+/turf/open/floor/corsat/purplewhite,
+/area/kutjevo/exterior/complex_border/med_park)
+"Za" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/retrosquareslight,
+/area/kutjevo/exterior/complex_border/med_park)
+"Zu" = (
+/turf/closed/wall/r_wall/biodome,
+/area/kutjevo/exterior/complex_border/med_park)
+"Zz" = (
+/turf/open/floor/corsat/lightplate,
+/area/kutjevo/exterior/complex_border/med_park)
+
+(1,1,1) = {"
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(2,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Hj
+Hj
+Hj
+Hj
+"}
+(3,1,1) = {"
+Hj
+Zu
+FJ
+FJ
+fF
+fF
+fF
+wO
+FJ
+Zu
+gc
+bJ
+Xm
+DW
+Tm
+Zu
+cC
+Wi
+Vr
+Vj
+Zu
+rS
+Sr
+Ga
+jt
+MY
+KE
+Zu
+Hj
+Hj
+Hj
+Hj
+"}
+(4,1,1) = {"
+Hj
+Zu
+FJ
+eK
+kk
+kk
+kk
+kk
+FJ
+Zu
+jQ
+Bk
+dN
+Bk
+uq
+Zu
+xY
+JU
+JU
+bS
+Zu
+WD
+Xz
+Zz
+Zz
+Ts
+rS
+Zu
+Hj
+Hj
+Hj
+Hj
+"}
+(5,1,1) = {"
+Hj
+Zu
+kk
+kk
+IT
+IT
+IT
+kk
+gk
+Zu
+fD
+jk
+jk
+jk
+jk
+yy
+xY
+kk
+kk
+Ch
+Zu
+WD
+Sr
+Zz
+Zz
+Um
+yG
+Zu
+Hj
+Hj
+Hj
+KG
+"}
+(6,1,1) = {"
+Hj
+Zu
+kk
+kk
+IT
+bF
+IT
+kk
+hb
+Zu
+Vq
+jk
+DF
+uE
+uE
+yq
+xY
+aH
+aH
+bS
+Zu
+Zu
+Zu
+CD
+CD
+Zu
+Zu
+Zu
+Hj
+Hj
+KG
+KG
+"}
+(7,1,1) = {"
+Hj
+Zu
+kk
+kk
+IT
+IT
+IT
+kk
+ql
+Zu
+hx
+Po
+dN
+Po
+qo
+Zu
+lb
+CH
+CH
+mB
+Zu
+Zu
+uQ
+uQ
+uQ
+uQ
+Zu
+Hj
+Hj
+KG
+KG
+KG
+"}
+(8,1,1) = {"
+Hj
+Zu
+kk
+eh
+kk
+kk
+kk
+kk
+kk
+Zu
+dT
+ra
+BB
+xu
+HX
+Zu
+Zu
+yq
+yc
+Zu
+Zu
+Zu
+Zu
+yq
+Gh
+Zu
+Zu
+Zu
+Zu
+Zu
+KG
+zA
+"}
+(9,1,1) = {"
+Hj
+Zu
+kk
+kk
+kk
+kk
+kk
+kk
+kk
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zz
+Zz
+Zu
+uQ
+Za
+uQ
+uQ
+uQ
+uQ
+uQ
+Za
+uQ
+Zu
+Zu
+JO
+"}
+(10,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+Zu
+yq
+tg
+Zu
+Zu
+Zu
+Zu
+Zu
+aH
+yz
+aH
+aH
+Er
+Zz
+Zz
+yq
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+Zz
+Ra
+Cv
+"}
+(11,1,1) = {"
+Hj
+Zu
+Zu
+kk
+kk
+kk
+kk
+kk
+kk
+Zu
+Zu
+Zu
+aH
+aH
+aH
+aH
+Er
+Zz
+Zz
+yq
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+uQ
+Zu
+Zu
+Ez
+"}
+(12,1,1) = {"
+Hj
+Zu
+Zu
+kk
+zp
+kk
+kk
+kk
+kk
+kk
+nL
+zp
+aH
+kk
+kk
+kk
+Zu
+Zu
+Zu
+Zu
+Zu
+NW
+Zu
+Zu
+nE
+Zu
+Zu
+Zu
+Zu
+Zu
+KG
+oB
+"}
+(13,1,1) = {"
+Hj
+Zu
+Zu
+Mf
+Mf
+kk
+zp
+kk
+kk
+kk
+kk
+kk
+aH
+kk
+TZ
+IT
+Zu
+ha
+CD
+CD
+CD
+qI
+Zu
+Qx
+uQ
+uQ
+Zu
+Hj
+Hj
+KG
+KG
+KG
+"}
+(14,1,1) = {"
+Hj
+Zu
+Zu
+yI
+Mf
+kk
+kk
+kk
+kk
+kk
+Ef
+kk
+aH
+kk
+TZ
+hy
+Zu
+pv
+gp
+uQ
+uQ
+yj
+Zu
+MI
+QW
+uQ
+Zu
+Hj
+Hj
+Hj
+KG
+KG
+"}
+(15,1,1) = {"
+Hj
+Zu
+Zu
+IT
+Mf
+kk
+kk
+kk
+zp
+kk
+kk
+kk
+aH
+kk
+TZ
+IT
+Zu
+Ts
+uQ
+uQ
+uQ
+UH
+Zu
+pa
+uQ
+Jv
+Zu
+Hj
+Hj
+Hj
+Hj
+KG
+"}
+(16,1,1) = {"
+Hj
+Zu
+Zu
+kk
+kk
+kk
+Ef
+kk
+kk
+kk
+zp
+kk
+aH
+zp
+kk
+kk
+Zu
+Sm
+CO
+uQ
+xO
+zW
+Zu
+pH
+uQ
+AS
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(17,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+aH
+Zu
+Zu
+Zu
+ic
+Zu
+Zu
+Zu
+UG
+uQ
+wZ
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(18,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+Ve
+IT
+aH
+FK
+aH
+FK
+aH
+IT
+aH
+FK
+aH
+FK
+Zu
+At
+aH
+aH
+aH
+At
+Zu
+dA
+uQ
+wZ
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(19,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+aH
+FK
+aH
+FK
+aH
+al
+aH
+FK
+aH
+FK
+Ve
+IT
+Zu
+Pk
+aH
+aH
+aH
+ab
+Zu
+ar
+uQ
+Rh
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(20,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+aH
+FK
+fH
+IT
+aH
+FK
+fH
+FK
+aH
+IT
+fH
+FK
+Zu
+Jc
+tX
+bu
+Ex
+RC
+Zu
+fl
+yV
+jX
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(21,1,1) = {"
+Hj
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Zu
+Hj
+Hj
+Hj
+Hj
+Hj
+"}
+(22,1,1) = {"
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+Hj
+"}

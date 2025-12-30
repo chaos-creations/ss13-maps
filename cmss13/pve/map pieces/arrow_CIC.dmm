@@ -1,0 +1,2179 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ay" = (
+/obj/structure/bed/chair/comfy/blue{
+	dir = 8
+	},
+/turf/open/floor/almayer/silver/east{
+	dir = 8
+	},
+/area/golden_arrow/shared_office)
+"aJ" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/microwave{
+	pixel_x = -2;
+	pixel_y = 7
+	},
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"aR" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 10
+	},
+/area/golden_arrow/shared_office)
+"aT" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_x = -6;
+	pixel_y = 28
+	},
+/obj/structure/machinery/computer/cameras/almayer/vehicle{
+	dir = 4;
+	pixel_x = -17
+	},
+/obj/item/device/flashlight/lamp,
+/obj/item/clothing/glasses/hud/health,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"bg" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"bD" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/pouch/general/large,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"bE" = (
+/obj/structure/window/reinforced/toughened,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/shared_office)
+"ci" = (
+/obj/structure/closet/secure_closet/commander,
+/obj/item/clothing/suit/storage/marine/light/vest,
+/obj/item/device/whistle,
+/obj/item/device/megaphone,
+/obj/item/device/radio,
+/obj/item/clothing/shoes/laceup,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"cq" = (
+/obj/structure/machinery/door/poddoor/almayer/closed{
+	dir = 4;
+	name = "\improper Combat Information Center Blast Door";
+	needs_power = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"cF" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/window/reinforced/toughened,
+/obj/structure/machinery/computer/cameras/almayer_network/vehicle{
+	dir = 4;
+	layer = 2.99;
+	pixel_y = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"cR" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.7
+	},
+/obj/structure/barricade/handrail{
+	dir = 4;
+	pixel_x = 5
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/plating/plating_catwalk{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"cW" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/machinery/door/poddoor/almayer/closed{
+	dir = 4;
+	name = "\improper Combat Information Center Blast Door";
+	needs_power = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"db" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 8
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"de" = (
+/obj/structure/machinery/floodlight/landing,
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/shared_office)
+"df" = (
+/turf/open/floor/almayer/silvercorner/east,
+/area/golden_arrow/shared_office)
+"dU" = (
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"el" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/machinery/computer/emails{
+	dir = 2;
+	pixel_y = 5
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"ev" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/overwatch/almayer{
+	dir = 8;
+	layer = 3.2;
+	pixel_x = -17;
+	pixel_y = 16
+	},
+/obj/structure/phone_base/rotary/no_dnd{
+	name = "Alpha Overwatch Telephone";
+	phone_category = "Command";
+	phone_id = "Alpha Overwatch"
+	},
+/obj/structure/sign/safety/terminal{
+	pixel_x = -17;
+	pixel_y = -8
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"eH" = (
+/obj/structure/prop/almayer/computers/sensor_computer2,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"gf" = (
+/obj/structure/machinery/cm_vending/clothing/dress{
+	req_access = list(1)
+	},
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"gQ" = (
+/turf/open/floor/almayer/uscm/directional/northwest,
+/area/golden_arrow/shared_office)
+"he" = (
+/obj/structure/bed/chair/office/dark,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"hg" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8;
+	layer = 3.25
+	},
+/turf/open/floor/almayer/blue/northwest,
+/area/golden_arrow/shared_office)
+"hp" = (
+/obj/structure/machinery/cm_vending/sorted/marine_food,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"hs" = (
+/turf/open/floor/almayer_hull{
+	dir = 4;
+	icon_state = "outerhull_dir"
+	},
+/area/space)
+"hv" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/fancy/cigarettes/wypacket,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"hB" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/structure/machinery/keycard_auth{
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"hC" = (
+/obj/structure/filingcabinet,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"hI" = (
+/turf/open/floor/almayer/uscm/directional/southwest{
+	dir = 10
+	},
+/area/golden_arrow/shared_office)
+"hM" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/card{
+	dir = 8;
+	pixel_y = 8;
+	pixel_x = 17
+	},
+/obj/structure/machinery/computer/squad_changer{
+	dir = 8;
+	layer = 2.99;
+	pixel_y = -5;
+	pixel_x = 17
+	},
+/obj/item/device/megaphone,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"hS" = (
+/obj/structure/closet/toolcloset,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"hX" = (
+/obj/structure/bed/sofa/south/grey/left{
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"iq" = (
+/obj/structure/filingcabinet,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"iv" = (
+/obj/structure/machinery/sentry_holder/almayer,
+/obj/structure/machinery/light,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"iC" = (
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/shared_office)
+"iI" = (
+/turf/open/floor/almayer/blue/east{
+	dir = 2
+	},
+/area/golden_arrow/shared_office)
+"jc" = (
+/obj/structure/machinery/vending/coffee{
+	pixel_y = 24;
+	density = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"jo" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/device/camera,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"jR" = (
+/obj/structure/machinery/door/window/westright{
+	dir = 2
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"jX" = (
+/obj/structure/prop/almayer/computers/sensor_computer1,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"ke" = (
+/obj/structure/machinery/computer/ordercomp,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"kg" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/working_joe{
+	dir = 8;
+	pixel_x = 17;
+	pixel_y = 8
+	},
+/obj/structure/machinery/computer/crew/alt{
+	dir = 8;
+	pixel_y = -5;
+	pixel_x = 17
+	},
+/obj/item/storage/belt/medical/full,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"kk" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/almayer/blue/north,
+/area/golden_arrow/shared_office)
+"ku" = (
+/obj/structure/machinery/computer/cameras/wooden_tv{
+	dir = 8;
+	icon_state = "wooden_tv";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	pixel_y = 23
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"kF" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"kG" = (
+/obj/item/trash/plate{
+	pixel_x = 9;
+	pixel_y = 11
+	},
+/obj/item/reagent_container/food/snacks/carpmeat{
+	layer = 3.3;
+	pixel_x = 8;
+	pixel_y = 11
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"kI" = (
+/turf/open/floor/almayer/uscm/directional,
+/area/golden_arrow/shared_office)
+"kQ" = (
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 17
+	},
+/obj/structure/barricade/handrail{
+	dir = 4;
+	pixel_x = 5
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/plate{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"lp" = (
+/obj/structure/machinery/door/airlock/almayer/command/reinforced{
+	closeOtherId = "ciclobby_s";
+	name = "\improper Combat Information Center";
+	req_access = null
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"lt" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"lv" = (
+/obj/structure/machinery/door/window/westright{
+	dir = 2
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/shared_office)
+"lW" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_y = 21
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"ma" = (
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/shared_office)
+"mx" = (
+/turf/open/floor/almayer_hull{
+	dir = 5;
+	icon_state = "outerhull_dir"
+	},
+/area/space)
+"mL" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"mT" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_y = 28
+	},
+/obj/structure/machinery/cm_vending/gear/staff_officer_armory,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"na" = (
+/obj/structure/bed/chair/comfy{
+	dir = 8
+	},
+/turf/open/floor/almayer/bluefull,
+/area/golden_arrow/shared_office)
+"nc" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/machinery/light/small{
+	light_color = "#C02526";
+	color = "#C02526"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"nj" = (
+/obj/structure/machinery/light/small{
+	pixel_x = 16
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"nk" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"no" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/prop/magazine/book/theartofwar,
+/obj/item/tool/pen{
+	pixel_x = 9;
+	pixel_y = -5
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"nz" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -5
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/plating/plating_catwalk{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"nF" = (
+/turf/open/floor/almayer/bluefull,
+/area/golden_arrow/shared_office)
+"nI" = (
+/obj/structure/closet/secure_closet/staff_officer/armory/m4a1,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"oa" = (
+/turf/open/floor/almayer_hull{
+	dir = 6;
+	icon_state = "outerhull_dir"
+	},
+/area/space)
+"oj" = (
+/turf/open/floor/almayer/blue/southeast{
+	dir = 5
+	},
+/area/golden_arrow/shared_office)
+"oF" = (
+/obj/structure/bed/chair/comfy/blue{
+	dir = 4
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"pb" = (
+/obj/structure/machinery/sentry_holder/almayer{
+	icon_state = "rappel_hatch_closing"
+	},
+/obj/structure/prop/invuln{
+	icon = 'icons/obj/structures/machinery/defenses/sentry.dmi';
+	icon_state = "DMR uac_sentry";
+	dir = 4;
+	pixel_y = 2;
+	pixel_x = 7
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office{
+	name = "\improper Combat Information Center"
+	})
+"pd" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = -4
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"pq" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/structure/sign/prop1{
+	layer = 3.1
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"pG" = (
+/obj/structure/window/framed/almayer,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"pP" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 2;
+	id = "CIC Lockdown";
+	name = "\improper Combat Information Center Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"pY" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/phone_base/rotary{
+	name = "Commanding Officer's Office";
+	phone_category = "Overwatch";
+	phone_id = "Commanding Officer's Office";
+	pixel_x = 5;
+	pixel_y = 18
+	},
+/obj/item/folder/black{
+	pixel_y = 2;
+	pixel_x = 7
+	},
+/obj/item/folder/yellow{
+	pixel_y = -2;
+	pixel_x = 4
+	},
+/obj/item/paper_bin/uscm{
+	pixel_x = -7;
+	pixel_y = 12
+	},
+/obj/item/tool/pen/clicky{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"qO" = (
+/obj/structure/machinery/light/small,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"rf" = (
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"rl" = (
+/obj/structure/closet/secure_closet/guncabinet/red/cic_armory_mk1_rifle_ap,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"rE" = (
+/obj/item/tool/wet_sign,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"rG" = (
+/obj/structure/machinery/cm_vending/gear/commanding_officer,
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"sb" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 4;
+	name = "\improper Officer's Bunk"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"sl" = (
+/obj/structure/machinery/cm_vending/clothing/commanding_officer,
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"sH" = (
+/turf/open/floor/almayer/blue/southeast,
+/area/golden_arrow/shared_office)
+"sK" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/chem_dispenser/soda{
+	pixel_y = 20
+	},
+/obj/item/storage/box/cups{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/obj/item/reagent_container/spray/cleaner{
+	pixel_x = 10;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"sQ" = (
+/obj/structure/machinery/computer/crew,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"tA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"tV" = (
+/obj/structure/foamed_metal,
+/turf/open/floor/corsat,
+/area/golden_arrow/shared_office)
+"tX" = (
+/obj/structure/bed/chair/comfy{
+	dir = 4
+	},
+/turf/open/floor/almayer/bluefull,
+/area/golden_arrow/shared_office)
+"uu" = (
+/obj/item/reagent_container/glass/bucket,
+/obj/item/tool/mop{
+	pixel_x = -6;
+	pixel_y = 24
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/shared_office)
+"vh" = (
+/obj/structure/bed/chair/comfy/blue,
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"wc" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"wp" = (
+/obj/structure/machinery/cm_vending/clothing/staff_officer{
+	density = 0;
+	pixel_x = -30
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"wC" = (
+/turf/open/floor/almayer_hull{
+	dir = 1;
+	icon_state = "outerhull_dir"
+	},
+/area/space)
+"wP" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/machinery/computer/card{
+	dir = 8;
+	pixel_y = 4;
+	pixel_x = -2
+	},
+/obj/item/prop/tableflag/uscm{
+	pixel_x = 5;
+	pixel_y = 17
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"wY" = (
+/turf/open/floor/almayer/blue/southeast{
+	dir = 10
+	},
+/area/golden_arrow/shared_office)
+"xc" = (
+/turf/open/floor/almayer/uscm/directional/southeast,
+/area/golden_arrow/shared_office)
+"xA" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/window/reinforced/toughened{
+	dir = 4
+	},
+/obj/structure/window/reinforced/toughened,
+/obj/structure/machinery/computer/crew/alt{
+	dir = 8;
+	pixel_y = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"xB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/shared_office)
+"ye" = (
+/obj/structure/machinery/light,
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"yj" = (
+/obj/structure/surface/table/reinforced/black,
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"yy" = (
+/turf/open/floor/almayer_hull,
+/area/space)
+"yF" = (
+/turf/closed/wall/almayer/reinforced,
+/area/golden_arrow/shared_office)
+"yP" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/door_control{
+	id = "CIC Lockdown";
+	name = "CIC Lockdown";
+	pixel_x = -7;
+	pixel_y = 9;
+	req_access_txt = "1"
+	},
+/obj/structure/machinery/door_control{
+	id = "bot_armory";
+	name = "Armory Lockdown";
+	pixel_x = -7;
+	pixel_y = -5;
+	req_one_access_txt = "1;4"
+	},
+/obj/structure/phone_base/rotary/no_dnd{
+	name = "Combat Information Center Telephone";
+	phone_category = "Overwatch";
+	phone_id = "Combat Information Center";
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/structure/machinery/door/window/westright{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Ap" = (
+/obj/structure/machinery/cm_vending/clothing/staff_officer{
+	density = 0;
+	pixel_x = -30
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"AA" = (
+/turf/open/floor/almayer/silvercorner/east{
+	dir = 2
+	},
+/area/golden_arrow/shared_office)
+"Bc" = (
+/obj/structure/bed,
+/obj/item/bedsheet/hop,
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"Bl" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/clipboard,
+/obj/item/paper,
+/obj/item/tool/lighter,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Cm" = (
+/obj/structure/bookcase{
+	icon_state = "book-5";
+	name = "law and engineering manuals bookcase";
+	opacity = 0
+	},
+/obj/item/book/manual/marine_law,
+/obj/item/book/manual/detective,
+/obj/item/book/manual/security_space_law,
+/obj/item/book/manual/engineering_guide,
+/obj/item/book/manual/engineering_construction,
+/obj/item/book/manual/orbital_cannon_manual,
+/obj/item/book/manual/ripley_build_and_repair,
+/obj/item/book/manual/engineering_hacking,
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"CC" = (
+/turf/open/floor/almayer/uscm/directional/north,
+/area/golden_arrow/shared_office)
+"Du" = (
+/obj/structure/machinery/door/airlock/almayer/command/reinforced{
+	dir = 4;
+	id_tag = "CO-Office";
+	name = "\improper Commanding Officer's Office";
+	req_access = null;
+	req_access_txt = "31"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"DH" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/device/binoculars{
+	pixel_y = 6;
+	pixel_x = 3
+	},
+/obj/item/storage/bible,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"DM" = (
+/turf/open/floor/almayer/blue/southwest,
+/area/golden_arrow/shared_office)
+"Ea" = (
+/obj/structure/prop/almayer/computers/sensor_computer3{
+	name = "weapon targetting computer"
+	},
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Eo" = (
+/turf/closed/wall/almayer,
+/area/golden_arrow/shared_office)
+"EF" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/toy/deck{
+	pixel_x = -6;
+	pixel_y = 5
+	},
+/obj/item/reagent_container/spray/cleaner{
+	pixel_x = 7;
+	pixel_y = 14
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"EO" = (
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 1;
+	name = "ship-grade camera"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Fn" = (
+/obj/structure/closet/secure_closet/personal/cabinet{
+	req_access = null
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"FY" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/almayer/cargo,
+/area/golden_arrow/shared_office)
+"GO" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_21";
+	pixel_y = 3
+	},
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"Ha" = (
+/obj/structure/machinery/light,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Hi" = (
+/obj/structure/window/framed/almayer/hull,
+/turf/open/floor/corsat,
+/area/golden_arrow/shared_office)
+"Hp" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8;
+	layer = 3.25
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Iy" = (
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"II" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/door/window/westright,
+/obj/structure/machinery/prop/almayer/CICmap,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"IN" = (
+/turf/open/floor/almayer/blue/southeast{
+	dir = 9
+	},
+/area/golden_arrow/shared_office)
+"IR" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/cameras/almayer_network/vehicle{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Jc" = (
+/obj/structure/closet/secure_closet/guncabinet/red/cic_armory_shotgun,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"Jh" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 5
+	},
+/area/golden_arrow/shared_office)
+"Ji" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"Jp" = (
+/obj/item/trash/barcardine{
+	pixel_y = 12;
+	pixel_x = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"JB" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 1
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"JO" = (
+/turf/open/floor/almayer/blue/east,
+/area/golden_arrow/shared_office)
+"Ka" = (
+/obj/structure/machinery/computer/med_data,
+/obj/structure/machinery/light,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Ki" = (
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Km" = (
+/turf/open/floor/almayer/uscm/directional/west,
+/area/golden_arrow/shared_office)
+"Lj" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/window/reinforced/toughened{
+	dir = 4
+	},
+/obj/structure/machinery/computer/overwatch/almayer{
+	dir = 4;
+	layer = 3.2;
+	pixel_y = 0;
+	pixel_x = 2
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"LH" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 2;
+	name = "\improper Officer's Bunk"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"LM" = (
+/obj/structure/bookcase{
+	icon_state = "book-5";
+	name = "medical manuals bookcase";
+	opacity = 0
+	},
+/obj/item/book/manual/surgery,
+/obj/item/book/manual/medical_diagnostics_manual,
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"LO" = (
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"LQ" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/shared_office)
+"LW" = (
+/obj/structure/closet/emcloset,
+/turf/open/floor/almayer/cargo,
+/area/golden_arrow/shared_office)
+"LZ" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 2;
+	id = "bot_armory";
+	name = "\improper Armory Shutters"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"Mr" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/almayer/blue/east{
+	dir = 8
+	},
+/area/golden_arrow/shared_office)
+"Ms" = (
+/obj/structure/surface/rack,
+/obj/item/device/radio/marine,
+/obj/item/device/radio/marine,
+/obj/item/device/radio/marine,
+/obj/item/folded_tent/cmd,
+/obj/item/flag/plantable/ua,
+/obj/structure/machinery/light/small{
+	light_color = "#C02526";
+	color = "#C02526";
+	dir = 4
+	},
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"MH" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 4
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"MJ" = (
+/turf/open/floor/almayer/blue/east{
+	dir = 8
+	},
+/area/golden_arrow/shared_office)
+"NM" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 17
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -5
+	},
+/obj/structure/platform_decoration,
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/plate{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"NN" = (
+/obj/structure/bed,
+/obj/item/bedsheet/brown,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"OA" = (
+/obj/structure/bed/bedroll{
+	desc = "A bed of cotton fabric, purposely made for a cat to comfortably sleep on.";
+	name = "cat bed"
+	},
+/mob/living/simple_animal/cat/Jones{
+	dir = 8
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"OB" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -64;
+	vector_y = -45
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/shared_office)
+"OC" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 2
+	},
+/area/golden_arrow/shared_office)
+"OO" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 9
+	},
+/area/golden_arrow/shared_office)
+"OU" = (
+/obj/item/trash/chips{
+	pixel_x = -15;
+	pixel_y = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Pp" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/faxmachine/uscm/command,
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"PY" = (
+/obj/structure/machinery/light/small{
+	dir = 1;
+	pixel_y = 0;
+	pixel_x = -16
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"QA" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/window/reinforced/toughened{
+	dir = 8
+	},
+/obj/structure/machinery/computer/shuttle/dropship/flight/remote_control{
+	name = "Midway Remote Control Console";
+	shuttleId = "dropship_midway";
+	icon_state = "cameras_old";
+	dir = 4;
+	pixel_y = 2;
+	pixel_x = 2
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"QJ" = (
+/obj/structure/machinery/door/airlock/almayer/command{
+	name = "\improper Conference Room"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"Sj" = (
+/turf/open/floor/almayer/blue/east{
+	dir = 1
+	},
+/area/golden_arrow/shared_office)
+"SE" = (
+/turf/open/floor/almayer/blue,
+/area/golden_arrow/shared_office)
+"SI" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel"
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"To" = (
+/obj/structure/closet/secure_closet/staff_officer/armory/shotgun,
+/turf/open/floor/almayer/redfull,
+/area/golden_arrow/shared_office)
+"Tq" = (
+/obj/structure/closet/secure_closet/personal/cabinet{
+	req_access = null
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"TC" = (
+/obj/structure/machinery/vending/cola{
+	pixel_y = 24;
+	density = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"TL" = (
+/obj/structure/bed,
+/obj/item/bedsheet/brown,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"TP" = (
+/obj/structure/closet/fireaxecabinet{
+	pixel_y = -32
+	},
+/turf/open/floor/wood/ship,
+/area/golden_arrow/shared_office)
+"TQ" = (
+/turf/open/floor/almayer_hull{
+	dir = 2;
+	icon_state = "outerhull_dir"
+	},
+/area/space)
+"TY" = (
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Uk" = (
+/obj/structure/largecrate/supply,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Uu" = (
+/obj/structure/platform,
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 17
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/plating/plating_catwalk{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"UR" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/comdoor/reinforced{
+	name = "\improper Combat Information Center"
+	},
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 2;
+	id = "CIC Lockdown";
+	name = "\improper Combat Information Center Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/shared_office)
+"US" = (
+/turf/open/space/basic,
+/area/space)
+"Va" = (
+/turf/open/floor/almayer/silvercorner/east{
+	dir = 8
+	},
+/area/golden_arrow/shared_office)
+"Vd" = (
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"Ve" = (
+/turf/open/floor/almayer/uscm/directional/northeast,
+/area/golden_arrow/shared_office)
+"Vr" = (
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/shared_office)
+"VA" = (
+/obj/structure/bed/sofa/south/grey/right{
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"VE" = (
+/turf/open/floor/almayer/silver/east,
+/area/golden_arrow/shared_office)
+"VQ" = (
+/turf/open/floor/almayer/uscm/directional/logo_c/west,
+/area/golden_arrow/shared_office)
+"WC" = (
+/obj/structure/reagent_dispensers/water_cooler/stacks{
+	density = 0;
+	pixel_y = 17
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"WK" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1;
+	pixel_y = -1
+	},
+/turf/open/floor/carpet,
+/area/golden_arrow/shared_office)
+"WL" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/fancy/cigar/tarbacktube,
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Xc" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"Xi" = (
+/turf/open/floor/almayer/uscm/directional/east,
+/area/golden_arrow/shared_office)
+"XR" = (
+/turf/open/floor/almayer/silvercorner/east{
+	dir = 1
+	},
+/area/golden_arrow/shared_office)
+"XS" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/structure/machinery/prop/almayer/CICmap,
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_x = -28
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"XV" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/paper_bin/uscm,
+/obj/item/tool/pen,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/shared_office)
+"XX" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/communications{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Yi" = (
+/obj/structure/bed/sofa/south/grey{
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/shared_office)
+"Yo" = (
+/obj/structure/barricade/handrail{
+	dir = 4;
+	pixel_x = 5
+	},
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/obj/structure/barricade/handrail{
+	dir = 1;
+	pixel_y = 17
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/plate{
+	color = "#999999"
+	},
+/area/golden_arrow/shared_office)
+"YI" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 8
+	},
+/area/golden_arrow/shared_office)
+"Zo" = (
+/turf/open/floor/almayer/silver/east{
+	dir = 1
+	},
+/area/golden_arrow/shared_office)
+"ZL" = (
+/obj/structure/machinery/light,
+/turf/open/floor/almayer/blue/east{
+	dir = 1
+	},
+/area/golden_arrow/shared_office)
+
+(1,1,1) = {"
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+ma
+ma
+ma
+ma
+US
+US
+US
+ma
+ma
+ma
+ma
+US
+US
+US
+US
+US
+"}
+(2,1,1) = {"
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+ma
+ma
+yF
+yF
+ma
+ma
+US
+US
+ma
+cq
+cq
+ma
+US
+US
+US
+US
+US
+"}
+(3,1,1) = {"
+US
+US
+US
+US
+US
+ma
+ma
+ma
+ma
+ma
+US
+ma
+yF
+el
+WK
+yF
+ma
+ma
+US
+ma
+TY
+TY
+ma
+US
+US
+US
+US
+US
+"}
+(4,1,1) = {"
+US
+US
+US
+US
+ma
+ma
+IR
+Pp
+XX
+ma
+ma
+ma
+OA
+kG
+lt
+sl
+yF
+ma
+ma
+ma
+cW
+cW
+ma
+ma
+ma
+ma
+US
+US
+"}
+(5,1,1) = {"
+US
+US
+US
+ma
+ma
+TY
+JO
+JO
+JO
+TY
+Vr
+yF
+ci
+Vd
+lt
+rG
+yF
+tV
+yF
+FY
+TY
+TY
+LQ
+LQ
+OB
+ma
+US
+US
+"}
+(6,1,1) = {"
+US
+US
+ma
+ma
+TY
+sH
+MH
+MH
+MH
+oj
+TY
+yF
+Bc
+Vd
+lt
+gf
+yF
+tV
+yF
+LW
+iC
+rE
+LQ
+LQ
+OB
+ma
+US
+US
+"}
+(7,1,1) = {"
+US
+US
+ma
+sK
+iI
+Ji
+yj
+SI
+yj
+JB
+Sj
+yF
+yF
+Du
+yF
+yF
+yF
+tV
+yF
+hX
+iC
+Iy
+yF
+yF
+yF
+ma
+US
+US
+"}
+(8,1,1) = {"
+US
+US
+ma
+aJ
+iI
+vh
+yj
+pq
+yj
+JB
+ZL
+yF
+Cm
+rf
+rf
+LM
+yF
+tV
+yF
+Yi
+uu
+ye
+yF
+tV
+tV
+ma
+US
+US
+"}
+(9,1,1) = {"
+US
+US
+ma
+hp
+iI
+Ji
+yj
+SI
+yj
+JB
+Sj
+yF
+Vd
+Vd
+oF
+nj
+yF
+tV
+yF
+Yi
+iC
+EO
+yF
+tV
+tV
+ma
+US
+US
+"}
+(10,1,1) = {"
+US
+US
+ma
+ma
+TY
+wY
+db
+db
+db
+IN
+TY
+yF
+PY
+wP
+pY
+Vd
+yF
+tV
+yF
+VA
+iC
+Uk
+yF
+tV
+tV
+ma
+US
+US
+"}
+(11,1,1) = {"
+US
+US
+US
+ma
+ma
+TY
+Mr
+MJ
+MJ
+TY
+Vr
+yF
+GO
+Vd
+Vd
+TP
+yF
+tV
+yF
+WC
+TY
+kF
+yF
+tV
+tV
+ma
+US
+US
+"}
+(12,1,1) = {"
+US
+US
+US
+US
+ma
+yF
+yF
+yF
+QJ
+QJ
+yF
+yF
+yF
+Du
+Du
+yF
+yF
+yF
+yF
+Eo
+lp
+Eo
+yF
+ma
+ma
+ma
+ma
+ma
+"}
+(13,1,1) = {"
+US
+ma
+ma
+ma
+ma
+aT
+ev
+Eo
+Zo
+OC
+hB
+XS
+hB
+Zo
+OC
+Uu
+pb
+Eo
+TC
+LO
+LO
+LO
+LO
+ma
+Ap
+XV
+jo
+ma
+"}
+(14,1,1) = {"
+ma
+ma
+nI
+nI
+yF
+hg
+DM
+pG
+Zo
+Va
+ay
+ay
+ay
+XR
+OC
+kQ
+cR
+Eo
+Ki
+tX
+tX
+tX
+LO
+LH
+nF
+LO
+qO
+ma
+"}
+(15,1,1) = {"
+ma
+To
+nk
+mL
+yF
+kk
+SE
+pG
+Zo
+iC
+gQ
+Km
+hI
+iC
+Va
+YI
+YI
+UR
+LO
+no
+Bl
+hv
+LO
+ma
+Fn
+iq
+NN
+ma
+"}
+(16,1,1) = {"
+ma
+mT
+tA
+nc
+yF
+OO
+aR
+Eo
+Zo
+Vr
+CC
+VQ
+kI
+Vr
+AA
+VE
+VE
+pP
+LO
+EF
+WL
+bD
+Ha
+ma
+ma
+ma
+ma
+ma
+"}
+(17,1,1) = {"
+ma
+rl
+tA
+xB
+yF
+Zo
+Va
+YI
+XR
+iC
+Ve
+Xi
+xc
+iC
+OC
+NM
+nz
+Eo
+LO
+na
+na
+na
+LO
+ma
+Ap
+LO
+DH
+ma
+"}
+(18,1,1) = {"
+ma
+rl
+tA
+xB
+LZ
+Zo
+Vr
+Vr
+Vr
+Vr
+Vr
+Vr
+Vr
+Vr
+OC
+Uu
+iv
+Eo
+jc
+dU
+LO
+LO
+LO
+LH
+nF
+LO
+qO
+ma
+"}
+(19,1,1) = {"
+ma
+Jc
+pd
+bg
+LZ
+Zo
+Vr
+Vr
+Vr
+Vr
+iC
+de
+iC
+Vr
+OC
+Yo
+cR
+ma
+ma
+ma
+ma
+sb
+ma
+ma
+Fn
+iq
+NN
+ma
+"}
+(20,1,1) = {"
+ma
+ma
+Ms
+hS
+yF
+Jh
+VE
+VE
+df
+bE
+QA
+II
+cF
+iC
+OC
+VE
+VE
+ma
+tV
+ma
+wp
+nF
+Tq
+ma
+ma
+ma
+ma
+ma
+"}
+(21,1,1) = {"
+US
+ma
+ma
+ma
+ma
+ma
+eH
+TY
+Zo
+lv
+LO
+Hp
+jR
+Vr
+OC
+TY
+sQ
+ma
+ma
+ma
+OU
+Jp
+hC
+ma
+US
+US
+US
+US
+"}
+(22,1,1) = {"
+US
+US
+US
+wC
+yy
+ma
+Ea
+LO
+Zo
+bE
+Lj
+yP
+xA
+iC
+OC
+he
+Ka
+ma
+TQ
+ma
+ku
+lW
+TL
+ma
+US
+US
+US
+US
+"}
+(23,1,1) = {"
+US
+US
+US
+wC
+yy
+ma
+jX
+Xc
+Zo
+Vr
+iC
+Vr
+iC
+Vr
+OC
+LO
+ke
+ma
+TQ
+ma
+ma
+ma
+ma
+ma
+US
+US
+US
+US
+"}
+(24,1,1) = {"
+US
+US
+US
+wC
+yy
+ma
+ma
+kg
+Zo
+TY
+TY
+wc
+TY
+TY
+OC
+hM
+ma
+ma
+TQ
+US
+US
+US
+US
+US
+US
+US
+US
+US
+"}
+(25,1,1) = {"
+US
+US
+US
+wC
+yy
+yy
+ma
+ma
+Hi
+Hi
+Hi
+ma
+Hi
+Hi
+Hi
+ma
+ma
+yy
+TQ
+US
+US
+US
+US
+US
+US
+US
+US
+US
+"}
+(26,1,1) = {"
+US
+US
+US
+mx
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+oa
+US
+US
+US
+US
+US
+US
+US
+US
+US
+"}
+(27,1,1) = {"
+US
+US
+US
+US
+mx
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+oa
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+"}
+(28,1,1) = {"
+US
+US
+US
+US
+US
+mx
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+oa
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+US
+"}

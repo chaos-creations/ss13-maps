@@ -1,0 +1,513 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ao" = (
+/obj/structure/largecrate/supply/ammo/m41amk1{
+	name = "\improper M41A magazine case (x10)";
+	supplies = list(/obj/item/ammo_magazine/rifle/m41aMK1 = 10)
+	},
+/obj/item/weapon/gun/rifle/m41aMK1{
+	pixel_y = -1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"aK" = (
+/obj/effect/acid_hole{
+	dir = 4
+	},
+/turf/closed/wall/shiva/prefabricated/reinforced,
+/area/shiva/interior/aerodrome)
+"bb" = (
+/turf/closed/wall/shiva/prefabricated,
+/area/shiva/interior/aerodrome)
+"bX" = (
+/obj/structure/machinery/telecomms/relay/preset/tower/mapcomms,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"cD" = (
+/obj/structure/machinery/vending/snack,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"dD" = (
+/obj/structure/machinery/vending/cigarette/colony,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"fj" = (
+/obj/structure/machinery/door/airlock/almayer/security/glass/colony{
+	name = "\improper Colony Security Checkpoint"
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/aerodrome)
+"fm" = (
+/obj/structure/machinery/power/apc{
+	dir = 8;
+	name = "telecomms relay power controller";
+	start_charge = 0
+	},
+/obj/structure/barricade/metal/wired,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"fr" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/aerodrome)
+"gs" = (
+/obj/structure/girder,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"hG" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"ir" = (
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"iJ" = (
+/obj/structure/largecrate/random/case/double{
+	pixel_y = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"kP" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_3"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"lb" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"mc" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"nf" = (
+/obj/structure/barricade/plasteel{
+	dir = 2
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"nD" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_3_1"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"oA" = (
+/obj/item/folder/black{
+	name = "Secret Documents";
+	desc = "Super puper secret document about your mom"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"pl" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/brigdoor/westright{
+	name = "Security Desk"
+	},
+/obj/structure/machinery/door/window/eastleft{
+	name = "Security Desk"
+	},
+/obj/item/clipboard,
+/obj/item/tool/pen/blue,
+/turf/open/floor/plating,
+/area/shiva/interior/aerodrome)
+"qY" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/brigdoor/westleft{
+	name = "Security Desk"
+	},
+/obj/structure/machinery/door/window/eastright{
+	name = "Security Desk"
+	},
+/obj/item/paper_bin,
+/obj/item/tool/stamp,
+/turf/open/floor/plating,
+/area/shiva/interior/aerodrome)
+"us" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"vG" = (
+/obj/structure/prop/dam/crane/cargo{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"yb" = (
+/obj/structure/barricade/metal{
+	dir = 8
+	},
+/obj/structure/barricade/metal,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"yk" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"zN" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret"
+	},
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_1_1"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Ac" = (
+/obj/structure/machinery/disposal,
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"BJ" = (
+/obj/structure/barricade/metal/wired,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"BK" = (
+/obj/structure/largecrate/random/barrel/blue{
+	pixel_y = 11;
+	pixel_x = -3;
+	anchored = 1
+	},
+/obj/structure/largecrate/random/barrel/green{
+	pixel_y = -1;
+	pixel_x = 8;
+	anchored = 1
+	},
+/obj/structure/machinery/deployable/barrier{
+	pixel_y = -14;
+	pixel_x = -11;
+	anchored = 1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Ci" = (
+/obj/item/storage/belt/utility/full,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"DB" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "bluefull"
+	},
+/area/shiva/interior/aerodrome)
+"EX" = (
+/obj/structure/barricade/metal{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Fu" = (
+/obj/structure/largecrate/random/mini/chest,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"GH" = (
+/turf/closed/wall/shiva/prefabricated/reinforced,
+/area/shiva/interior/aerodrome)
+"GV" = (
+/obj/item/clothing/head/helmet/marine/rto{
+	pixel_x = -5;
+	pixel_y = 11
+	},
+/obj/structure/surface/table/woodentable/poor,
+/obj/item/storage/backpack/marine/satchel/rto{
+	pixel_x = 2;
+	pixel_y = -11
+	},
+/obj/item/storage/box/explosive_mines{
+	pixel_y = 7;
+	pixel_x = 8
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Jk" = (
+/obj/structure/barricade/metal{
+	dir = 2
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Kp" = (
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Ln" = (
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/obj/structure/largecrate/random/case/small,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Mx" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Nc" = (
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Ni" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret";
+	dir = 1
+	},
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_3"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Nk" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Of" = (
+/obj/structure/girder,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Og" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/obj/structure/barricade/metal{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"RN" = (
+/obj/structure/barricade/plasteel{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Sd" = (
+/obj/structure/largecrate/random/mini{
+	pixel_y = 5;
+	pixel_x = 6
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Tk" = (
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"TF" = (
+/obj/item/clothing/accessory/storage/droppouch{
+	pixel_x = 3;
+	pixel_y = 21
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"VA" = (
+/obj/structure/barricade/metal/wired,
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"VD" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/aerodrome)
+"Xo" = (
+/obj/structure/barricade/wooden{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Zk" = (
+/obj/item/ammo_casing/bullet{
+	icon_state = "cartridge_1_1"
+	},
+/turf/open/floor/wood,
+/area/shiva/interior/aerodrome)
+"Zz" = (
+/obj/structure/window/framed/shiva,
+/turf/open/floor/plating,
+/area/shiva/interior/aerodrome)
+
+(1,1,1) = {"
+GH
+GH
+fj
+GH
+pl
+qY
+GH
+GH
+Zz
+Zz
+bb
+"}
+(2,1,1) = {"
+GH
+Jk
+Of
+Og
+Mx
+Of
+ir
+fm
+Tk
+Tk
+DB
+"}
+(3,1,1) = {"
+Kp
+Nc
+kP
+Tk
+EX
+EX
+zN
+VA
+Tk
+Tk
+Kp
+"}
+(4,1,1) = {"
+Kp
+Nc
+Ni
+nD
+mc
+Zk
+Tk
+nf
+Tk
+Tk
+Kp
+"}
+(5,1,1) = {"
+Kp
+RN
+Tk
+Tk
+Tk
+bX
+oA
+Tk
+yb
+Tk
+DB
+"}
+(6,1,1) = {"
+Kp
+BK
+Tk
+mc
+Tk
+Tk
+Tk
+TF
+Tk
+EX
+bb
+"}
+(7,1,1) = {"
+Kp
+Ln
+Fu
+Tk
+Tk
+Tk
+Tk
+ao
+mc
+lb
+bb
+"}
+(8,1,1) = {"
+Of
+Xo
+Sd
+Tk
+vG
+GV
+mc
+Tk
+Tk
+VA
+Zz
+"}
+(9,1,1) = {"
+GH
+us
+Kp
+Kp
+Kp
+iJ
+VD
+hG
+Ci
+VA
+Zz
+"}
+(10,1,1) = {"
+GH
+Nk
+VD
+Ac
+cD
+yk
+dD
+BJ
+gs
+gs
+bb
+"}
+(11,1,1) = {"
+GH
+GH
+GH
+bb
+bb
+GH
+GH
+aK
+fr
+GH
+bb
+"}

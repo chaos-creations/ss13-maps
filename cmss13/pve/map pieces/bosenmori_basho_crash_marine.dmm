@@ -1,0 +1,1028 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood/drip{
+	icon_state = "3"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"at" = (
+/obj/item/prop/colony/used_flare,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"aE" = (
+/obj/item/explosive/mine/sebb/active,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"bl" = (
+/obj/structure/barricade/deployable,
+/obj/item/storage/belt/medical/lifesaver{
+	pixel_x = -7;
+	pixel_y = 17
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"bD" = (
+/obj/structure/girder/displaced,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"bG" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "20"
+	},
+/obj/structure/prop/invuln/fire{
+	pixel_x = 8;
+	pixel_y = 10
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"bN" = (
+/turf/closed/shuttle/tripoli/transparent{
+	icon_state = "80"
+	},
+/area/bosenmori/shuttles/drop3)
+"bS" = (
+/obj/effect/decal/cleanable/blood/drip{
+	pixel_x = -8;
+	pixel_y = -1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/ammo_magazine/shotgun/slugs{
+	pixel_y = 17
+	},
+/turf/open/shuttle/dropship/light_grey_top_right,
+/area/bosenmori/shuttles/drop3)
+"bY" = (
+/obj/structure/bed/chair/dropship/passenger/folded{
+	pixel_y = 8;
+	buckling_y = 8
+	},
+/obj/item/ammo_magazine/m2c{
+	pixel_x = -17;
+	pixel_y = -12;
+	current_rounds = 0
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/attachable/heavy_barrel{
+	pixel_x = 20;
+	pixel_y = 3
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"ch" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "65"
+	},
+/obj/effect/attach_point/weapon/tripoli/right_wing,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"dx" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "26"
+	},
+/area/bosenmori/shuttles/drop3)
+"dJ" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "2"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"fg" = (
+/turf/closed/shuttle/tripoli/transparent{
+	icon_state = "86b"
+	},
+/area/bosenmori/shuttles/drop3)
+"fr" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "23"
+	},
+/area/bosenmori/shuttles/drop3)
+"fx" = (
+/obj/structure/prop/invuln/fire{
+	pixel_x = -7;
+	pixel_y = 17
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "38"
+	},
+/area/bosenmori/shuttles/drop3)
+"fD" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "84"
+	},
+/obj/effect/attach_point/electronics/tripoli,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"fP" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "35"
+	},
+/area/bosenmori/shuttles/drop3)
+"fX" = (
+/obj/structure/girder,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"gV" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 6;
+	pixel_y = -7
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"hn" = (
+/obj/structure/machinery/light/double{
+	dir = 4
+	},
+/obj/item/storage/pill_bottle/packet/oxycodone{
+	pixel_x = -7;
+	pixel_y = -4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"hp" = (
+/turf/closed/shuttle/tripoli/transparent{
+	icon_state = "78"
+	},
+/area/bosenmori/shuttles/drop3)
+"hG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = -1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 2
+	},
+/obj/structure/machinery/door/airlock/multi_tile/almayer/dropshiprear/ds1{
+	name = "\improper Tripoli cargo door"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_left_to_right,
+/area/bosenmori/shuttles/drop3)
+"io" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "73"
+	},
+/area/bosenmori/shuttles/drop3)
+"iU" = (
+/obj/structure/shuttle/part/tripoli,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"jx" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "103"
+	},
+/area/bosenmori/shuttles/drop3)
+"jN" = (
+/obj/structure/machinery/light/double{
+	dir = 4
+	},
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"jR" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "49"
+	},
+/obj/structure/shuttle/part/dropship2/transparent/engine_left_cap{
+	name = "\improper Tripoli"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"kh" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "48"
+	},
+/area/bosenmori/shuttles/drop3)
+"kx" = (
+/obj/structure/shuttle/part/dropship2/transparent/engine_left_cap{
+	name = "\improper Tripoli"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"kO" = (
+/turf/closed/shuttle/tripoli/transparent{
+	icon_state = "89a"
+	},
+/area/bosenmori/shuttles/drop3)
+"lx" = (
+/obj/structure/prop/invuln/fire{
+	pixel_x = -8;
+	pixel_y = 10
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "34"
+	},
+/area/bosenmori/shuttles/drop3)
+"mx" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/explosive/mine/active{
+	dir = 2
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_left_to_right,
+/area/bosenmori/shuttles/drop3)
+"mB" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "75"
+	},
+/area/bosenmori/shuttles/drop3)
+"mE" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "77"
+	},
+/area/bosenmori/shuttles/drop3)
+"mL" = (
+/obj/structure/bed/roller,
+/obj/item/prop/colony/usedbandage{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/blood{
+	icon_state = "csplatter2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"ne" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 11;
+	pixel_y = 2
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"nU" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 11;
+	pixel_y = 9
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"oJ" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "5"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"oZ" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
+	pixel_y = 26;
+	pixel_x = 10
+	},
+/obj/structure/extinguisher_cabinet/lifeboat{
+	pixel_y = 27;
+	pixel_x = -2
+	},
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"pM" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"qn" = (
+/obj/effect/attach_point/fuel/tripoli{
+	dir = 1
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "28"
+	},
+/area/bosenmori/shuttles/drop3)
+"qA" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/prop/helmetgarb/gunoil{
+	pixel_x = -15;
+	pixel_y = -4
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"rb" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "24"
+	},
+/area/bosenmori/shuttles/drop3)
+"rh" = (
+/obj/structure/shuttle/part/tripoli/transparent{
+	icon_state = "95a"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"rV" = (
+/obj/structure/platform_decoration{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/obj/structure/barricade/deployable{
+	dir = 1;
+	pixel_y = -10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"sM" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "85"
+	},
+/obj/effect/attach_point/weapon/tripoli/left_fore,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"tg" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/platform{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"tn" = (
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full";
+	pixel_y = 22
+	},
+/obj/structure/bed/chair/vehicle/dropship_cockpit/copilot{
+	dir = 1;
+	pixel_x = 8;
+	layer = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"tI" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "64"
+	},
+/area/bosenmori/shuttles/drop3)
+"tX" = (
+/obj/effect/decal/cleanable/blood,
+/obj/structure/machinery/m56d_hmg/auto{
+	dir = 8;
+	pixel_x = -12;
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_bottom_left,
+/area/bosenmori/shuttles/drop3)
+"uc" = (
+/obj/structure/barricade/metal/wired,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"ur" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = -9;
+	pixel_y = 3
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"uy" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "30"
+	},
+/area/bosenmori/shuttles/drop3)
+"uV" = (
+/obj/structure/prop/invuln/fire{
+	icon_state = "dynamic_4"
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "29"
+	},
+/area/bosenmori/shuttles/drop3)
+"vc" = (
+/obj/structure/girder/displaced,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"vh" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "4"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"vs" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = -9;
+	pixel_y = 12
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"xA" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/obj/structure/machinery/door/airlock/hatch/cockpit{
+	dir = 1
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"xH" = (
+/obj/structure/machinery/light/double{
+	dir = 8
+	},
+/obj/item/weapon/gun/rifle/m41aMK1/forecon{
+	pixel_x = 14;
+	pixel_y = 9
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"xJ" = (
+/obj/effect/decal/cleanable/blood/drip{
+	icon_state = "3"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_left_to_right,
+/area/bosenmori/shuttles/drop3)
+"zy" = (
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"zJ" = (
+/obj/item/stack/medical/bruise_pack{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/obj/item/ammo_magazine/rifle/m41aMK1/recon{
+	pixel_x = -7;
+	pixel_y = -6
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Ac" = (
+/obj/item/shard/shrapnel,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"Ap" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "17"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"BU" = (
+/obj/structure/machinery/landinglight/ds1/spoke,
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = -9;
+	pixel_y = -2
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"BW" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "22"
+	},
+/area/bosenmori/shuttles/drop3)
+"CD" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "74"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"CM" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"CV" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "21"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Da" = (
+/obj/item/stack/rods,
+/obj/effect/decal/cleanable/ash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"Dl" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "69"
+	},
+/area/bosenmori/shuttles/drop3)
+"DC" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Ek" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "47"
+	},
+/area/bosenmori/shuttles/drop3)
+"Er" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "33"
+	},
+/area/bosenmori/shuttles/drop3)
+"Ey" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "90"
+	},
+/obj/effect/attach_point/weapon/tripoli/right_fore,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"EU" = (
+/obj/effect/decal/cleanable/blood/drip{
+	icon_state = "3"
+	},
+/obj/structure/barricade/deployable{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"FW" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "43"
+	},
+/area/bosenmori/shuttles/drop3)
+"Gh" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "42"
+	},
+/area/bosenmori/shuttles/drop3)
+"GA" = (
+/obj/structure/extinguisher_cabinet/lifeboat,
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
+	pixel_y = 26;
+	pixel_x = -10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"HY" = (
+/obj/item/stack/rods,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Ic" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "83"
+	},
+/area/bosenmori/shuttles/drop3)
+"JW" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "16"
+	},
+/obj/structure/prop/invuln/fire{
+	pixel_x = 8;
+	pixel_y = 10
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Kd" = (
+/obj/effect/attach_point/crew_weapon/midway,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Km" = (
+/turf/closed/shuttle/tripoli/transparent{
+	icon_state = "86a"
+	},
+/area/bosenmori/shuttles/drop3)
+"Kt" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "46"
+	},
+/obj/structure/shuttle/part/dropship2/transparent/engine_right_cap{
+	name = "\improper Tripoli"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"KI" = (
+/obj/structure/shuttle/part/dropship2/transparent/engine_right_cap{
+	name = "\improper Tripoli"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Lo" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "91"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Mr" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 2
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = -1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_left_to_right,
+/area/bosenmori/shuttles/drop3)
+"Mu" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_bottom_right,
+/area/bosenmori/shuttles/drop3)
+"MN" = (
+/obj/structure/prop/invuln/fire{
+	pixel_x = -6;
+	pixel_y = 32
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "27"
+	},
+/area/bosenmori/shuttles/drop3)
+"MT" = (
+/obj/effect/attach_point/crew_weapon/tripoli,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Nl" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"PK" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "70"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"PZ" = (
+/obj/structure/girder/reinforced,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"Qp" = (
+/obj/item/shard/shrapnel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Qz" = (
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/platform_decoration{
+	dir = 8
+	},
+/obj/structure/barricade/deployable{
+	dir = 1;
+	pixel_y = -10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"QX" = (
+/obj/item/trash/uscm_mre{
+	pixel_y = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_top_left,
+/area/bosenmori/shuttles/drop3)
+"Ro" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/bosenmori/shuttles/drop3)
+"Rs" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "104"
+	},
+/area/bosenmori/shuttles/drop3)
+"Sp" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "8"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"SO" = (
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Tq" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "6"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Vl" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "3"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"VT" = (
+/obj/structure/shuttle/part/tripoli{
+	icon_state = "7"
+	},
+/turf/open/asphalt/cement_sunbleached,
+/area/bosenmori/shuttles/drop3)
+"Wl" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.7
+	},
+/obj/structure/platform{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Wy" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/obj/structure/barricade/metal/wired{
+	dir = 1;
+	pixel_y = -16
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/shuttles/drop3)
+"Wz" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "31"
+	},
+/area/bosenmori/shuttles/drop3)
+"XD" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "25"
+	},
+/area/bosenmori/shuttles/drop3)
+"XM" = (
+/turf/closed/shuttle/tripoli{
+	icon_state = "39"
+	},
+/area/bosenmori/shuttles/drop3)
+"ZV" = (
+/obj/effect/attach_point/fuel/tripoli{
+	dir = 1
+	},
+/turf/closed/shuttle/tripoli{
+	icon_state = "32"
+	},
+/area/bosenmori/shuttles/drop3)
+
+(1,1,1) = {"
+vs
+SO
+SO
+SO
+SO
+SO
+SO
+at
+aE
+ur
+Qp
+SO
+SO
+CM
+CM
+CM
+CM
+BU
+"}
+(2,1,1) = {"
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+Qp
+vc
+HY
+kx
+lx
+qn
+BW
+JW
+CM
+iU
+CM
+"}
+(3,1,1) = {"
+SO
+SO
+SO
+SO
+fD
+mB
+fX
+PZ
+Ro
+fX
+Kt
+fP
+uV
+fr
+Ap
+CM
+dJ
+SO
+"}
+(4,1,1) = {"
+SO
+SO
+SO
+SO
+sM
+mE
+oZ
+pM
+EU
+pM
+Ek
+Gh
+uy
+rb
+jx
+VT
+Vl
+SO
+"}
+(5,1,1) = {"
+SO
+SO
+rh
+fg
+Km
+hp
+QX
+Ac
+tX
+tg
+rV
+xH
+zJ
+uc
+hG
+SO
+SO
+SO
+"}
+(6,1,1) = {"
+SO
+Qp
+bD
+zy
+tn
+xA
+mx
+bY
+xJ
+MT
+Wy
+aa
+Kd
+bl
+Mr
+SO
+at
+aE
+"}
+(7,1,1) = {"
+SO
+SO
+PZ
+Da
+kO
+bN
+bS
+DC
+Mu
+Wl
+Qz
+hn
+mL
+uc
+Mr
+SO
+SO
+SO
+"}
+(8,1,1) = {"
+SO
+HY
+SO
+Qp
+Ey
+mE
+GA
+jN
+qA
+Nl
+kh
+FW
+Wz
+XD
+Rs
+Sp
+vh
+SO
+"}
+(9,1,1) = {"
+SO
+at
+SO
+SO
+Lo
+Ic
+io
+Dl
+tI
+FW
+jR
+fx
+ZV
+dx
+bG
+CM
+oJ
+SO
+"}
+(10,1,1) = {"
+SO
+SO
+aE
+SO
+SO
+SO
+CD
+PK
+ch
+CM
+KI
+XM
+Er
+MN
+CV
+CM
+Tq
+CM
+"}
+(11,1,1) = {"
+nU
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+ne
+CM
+CM
+SO
+CM
+CM
+CM
+CM
+gV
+"}

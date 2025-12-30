@@ -1,0 +1,668 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aj" = (
+/turf/open/floor/strata/green3{
+	dir = 4
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"aM" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/flora/bush/ausbushes/grassybush,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/golden_arrow/platoon_commander_rooms)
+"cD" = (
+/turf/open/floor/strata/multi_tiles/southeast,
+/area/golden_arrow/platoon_commander_rooms)
+"cH" = (
+/obj/structure/prop/almayer/computers/sensor_computer2,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"di" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/keycard_auth,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"dK" = (
+/obj/structure/reagent_dispensers/watertank,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"eh" = (
+/turf/open/floor/strata/green3{
+	dir = 2
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"hM" = (
+/obj/structure/bookcase{
+	icon_state = "book-5";
+	pixel_y = 18;
+	density = 0
+	},
+/turf/open/floor/strata/green4,
+/area/golden_arrow/platoon_commander_rooms)
+"ia" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/golden_arrow/platoon_commander_rooms)
+"if" = (
+/obj/structure/machinery/cm_vending/clothing/staff_officer,
+/turf/open/floor/strata/green3{
+	dir = 1
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"ig" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "leafybush_2"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/golden_arrow/platoon_commander_rooms)
+"jy" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/computer/communications{
+	dir = 1
+	},
+/turf/open/floor/strata/green4{
+	dir = 4
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"km" = (
+/obj/structure/foamed_metal,
+/obj/structure/foamed_metal,
+/turf/open/floor/strata/floor3/east,
+/area/space)
+"kt" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/turf/open/auto_turf/strata_grass/layer0,
+/area/golden_arrow/platoon_commander_rooms)
+"kR" = (
+/obj/structure/prop/almayer/computers/sensor_computer1,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"kU" = (
+/turf/closed/wall/strata_outpost/reinforced,
+/area/space)
+"ll" = (
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"lz" = (
+/obj/structure/foamed_metal,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"mM" = (
+/turf/closed/void,
+/area/golden_arrow/platoon_commander_rooms)
+"nT" = (
+/turf/open/floor/strata/multi_tiles,
+/area/golden_arrow/platoon_commander_rooms)
+"ol" = (
+/obj/structure/machinery/vending/cigarette,
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"oX" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8
+	},
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/briefing)
+"rQ" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/strata/multi_tiles/southeast,
+/area/golden_arrow/platoon_commander_rooms)
+"si" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/auto_turf/strata_grass/layer0,
+/area/golden_arrow/platoon_commander_rooms)
+"ss" = (
+/obj/structure/foamed_metal,
+/turf/open/floor/strata/floor3/east,
+/area/space)
+"sE" = (
+/obj/structure/machinery/door/poddoor/almayer/blended,
+/turf/closed/wall/strata_outpost/reinforced/hull,
+/area/golden_arrow/platoon_commander_rooms)
+"td" = (
+/obj/item/tool/mop{
+	pixel_x = -6;
+	pixel_y = 24
+	},
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"vl" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"wQ" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"wX" = (
+/obj/item/reagent_container/glass/bucket/janibucket{
+	pixel_x = -1;
+	pixel_y = 13
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"wZ" = (
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"yi" = (
+/obj/structure/bed/chair/comfy/lime{
+	dir = 2
+	},
+/turf/open/floor/strata/green3{
+	dir = 8
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"yy" = (
+/obj/structure/machinery/cm_vending/gear/staff_officer_armory,
+/turf/open/floor/strata/green4{
+	dir = 1
+	},
+/area/golden_arrow/platoon_commander_rooms)
+"Cz" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/flora/bush/ausbushes/lavendergrass,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/golden_arrow/platoon_commander_rooms)
+"CX" = (
+/obj/structure/largecrate/supply/medicine,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"En" = (
+/obj/structure/window/framed/strata/hull,
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/platoon_commander_rooms)
+"Ew" = (
+/turf/open/floor/strata/multi_tiles/southeast,
+/area/golden_arrow/platoon_commander_rooms{
+	name = "\improper Bridge"
+	})
+"FT" = (
+/obj/structure/machinery/door/airlock/almayer/command/reinforced{
+	dir = 4;
+	name = "\improper Platoon Commander's Office";
+	req_access = list();
+	req_one_access_txt = "240;241"
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"Go" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/prop/magazine/book{
+	name = "UPP Party Doctrine Booklet"
+	},
+/obj/item/prop/tableflag/upp{
+	pixel_x = 6;
+	pixel_y = 1
+	},
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/briefing)
+"Gw" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"Gy" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/computer/squad_changer{
+	dir = 8;
+	pixel_y = 8
+	},
+/obj/structure/machinery/computer/card{
+	dir = 8;
+	pixel_y = -6
+	},
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"GT" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "sunnybush_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/golden_arrow/platoon_commander_rooms)
+"Hi" = (
+/obj/structure/largecrate/supply,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"Ho" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 1;
+	pixel_y = 13
+	},
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "leafybush_2"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/golden_arrow/platoon_commander_rooms)
+"Ij" = (
+/obj/structure/prop/almayer/computers/sensor_computer3{
+	name = "weapon targetting computer"
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"Lu" = (
+/obj/structure/machinery/computer/med_data,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"MQ" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony{
+	dir = 4;
+	name = "\improper Engineering";
+	req_one_access = null
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"Nb" = (
+/turf/closed/void,
+/area/golden_arrow/briefing)
+"OO" = (
+/obj/structure/machinery/door/airlock/almayer/command/reinforced{
+	dir = 1;
+	name = "\improper Platoon Commander's Office";
+	req_access = list();
+	req_one_access_txt = "240;241"
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"OP" = (
+/obj/structure/machinery/computer/crew,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"OW" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/paper_bin,
+/obj/item/tool/pen{
+	pixel_x = 12
+	},
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/briefing)
+"Pr" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/surface/rack,
+/obj/item/device/radio/marine,
+/obj/item/device/radio/marine,
+/obj/item/device/radio/marine,
+/obj/item/clothing/glasses/welding{
+	pixel_y = 6
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = -4
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"PR" = (
+/obj/structure/machinery/photocopier,
+/turf/open/floor/strata/green4/west,
+/area/golden_arrow/platoon_commander_rooms)
+"RC" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/machinery/prop/almayer/CICmap,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"RO" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_x = -6;
+	pixel_y = 28
+	},
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"SM" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light{
+	dir = 2
+	},
+/obj/item/paper_bin/uscm{
+	pixel_y = 4
+	},
+/obj/item/tool/pen,
+/turf/open/floor/strata/floor2,
+/area/golden_arrow/platoon_commander_rooms)
+"ST" = (
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -6;
+	vector_y = -7
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/platoon_commander_rooms)
+"Ta" = (
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/briefing)
+"Uy" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/turf/open/floor/strata/floor3/east,
+/area/golden_arrow/briefing)
+"UK" = (
+/turf/closed/wall/strata_outpost/reinforced,
+/area/golden_arrow/briefing)
+"UW" = (
+/turf/closed/wall/strata_outpost/reinforced/hull,
+/area/space)
+"Vz" = (
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 6;
+	vector_y = 7
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/golden_arrow/briefing)
+"Wa" = (
+/turf/closed/wall/strata_outpost/reinforced/hull,
+/area/golden_arrow/platoon_commander_rooms)
+
+(1,1,1) = {"
+ss
+km
+UK
+OW
+Uy
+Go
+Ta
+UK
+Vz
+"}
+(2,1,1) = {"
+ss
+km
+UK
+Ta
+oX
+Ta
+Ta
+UK
+Nb
+"}
+(3,1,1) = {"
+ss
+km
+UK
+UK
+UK
+UK
+UK
+UK
+kU
+"}
+(4,1,1) = {"
+UW
+UW
+UW
+ss
+ss
+ss
+ss
+ss
+ss
+"}
+(5,1,1) = {"
+Wa
+mM
+Wa
+ss
+ss
+ss
+ss
+ss
+km
+"}
+(6,1,1) = {"
+Wa
+ST
+Wa
+Wa
+Wa
+Wa
+Wa
+Wa
+Wa
+"}
+(7,1,1) = {"
+Wa
+wZ
+wZ
+wZ
+wZ
+nT
+ia
+nT
+sE
+"}
+(8,1,1) = {"
+Wa
+ol
+wQ
+wZ
+wZ
+nT
+nT
+nT
+sE
+"}
+(9,1,1) = {"
+Wa
+Wa
+Wa
+Wa
+Wa
+cD
+cD
+Ho
+Wa
+"}
+(10,1,1) = {"
+Wa
+hM
+yi
+jy
+Wa
+cD
+cD
+si
+Wa
+"}
+(11,1,1) = {"
+Wa
+if
+ll
+eh
+OO
+cD
+cD
+kt
+Wa
+"}
+(12,1,1) = {"
+Wa
+yy
+aj
+PR
+Wa
+cD
+cD
+aM
+Wa
+"}
+(13,1,1) = {"
+Wa
+Wa
+Wa
+Wa
+Wa
+rQ
+cD
+GT
+Wa
+"}
+(14,1,1) = {"
+Wa
+dK
+CX
+td
+Wa
+Ew
+cD
+Cz
+Wa
+"}
+(15,1,1) = {"
+Wa
+Gw
+Hi
+wX
+Wa
+cD
+cD
+si
+Wa
+"}
+(16,1,1) = {"
+Wa
+Wa
+Wa
+MQ
+Wa
+cD
+cD
+ig
+Wa
+"}
+(17,1,1) = {"
+Wa
+lz
+Wa
+wZ
+wZ
+nT
+nT
+nT
+sE
+"}
+(18,1,1) = {"
+Wa
+lz
+Wa
+wZ
+wQ
+nT
+nT
+nT
+sE
+"}
+(19,1,1) = {"
+Wa
+Wa
+Wa
+FT
+Wa
+FT
+Wa
+Wa
+Wa
+"}
+(20,1,1) = {"
+Wa
+Wa
+RO
+ll
+Pr
+ll
+OP
+Wa
+Wa
+"}
+(21,1,1) = {"
+Wa
+cH
+ll
+ll
+ll
+ll
+ll
+Lu
+Wa
+"}
+(22,1,1) = {"
+Wa
+kR
+ll
+ll
+ll
+ll
+ll
+di
+Wa
+"}
+(23,1,1) = {"
+Wa
+RC
+ll
+ll
+vl
+ll
+ll
+SM
+Wa
+"}
+(24,1,1) = {"
+Wa
+Ij
+ll
+ll
+Gy
+ll
+ll
+di
+Wa
+"}
+(25,1,1) = {"
+Wa
+Wa
+En
+En
+Wa
+En
+En
+Wa
+Wa
+"}

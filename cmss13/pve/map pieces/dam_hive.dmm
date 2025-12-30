@@ -1,0 +1,547 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/closed/wall/mineral/bone_resin,
+/area/desert_dam/exterior/rock)
+"b" = (
+/obj/effect/landmark/corpsespawner/wysec,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"c" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 6
+	},
+/obj/effect/landmark/corpsespawner/wy/manager/burst,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"d" = (
+/obj/structure/prop/invuln/overhead_pipe,
+/obj/effect/alien/resin/sticky,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"e" = (
+/turf/closed/wall/r_wall/bunker,
+/area/desert_dam/interior/dam_interior/western_dam_cave)
+"f" = (
+/turf/closed/wall/rock/orange{
+	color = "black"
+	},
+/area/desert_dam/exterior/rock)
+"h" = (
+/obj/effect/alien/weeds/node,
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 8
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"j" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 10
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"l" = (
+/turf/closed/wall/resin/thick,
+/area/desert_dam/exterior/rock)
+"n" = (
+/obj/structure/mineral_door/resin/thick,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"o" = (
+/obj/effect/alien/weeds/node,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"p" = (
+/obj/effect/alien/resin/special/cluster,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"s" = (
+/obj/effect/alien/egg,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"t" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 6
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"u" = (
+/obj/effect/alien/resin/acid_pillar/strong,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"w" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 5
+	},
+/obj/effect/landmark/corpsespawner/wygoon,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"z" = (
+/obj/effect/alien/resin/sticky,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"A" = (
+/obj/effect/landmark/corpsespawner/wygoon,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"C" = (
+/obj/structure/prop/invuln/overhead_pipe,
+/obj/structure/prop/invuln/pipe_water,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"D" = (
+/obj/structure/prop/invuln/overhead_pipe,
+/obj/effect/landmark/corpsespawner/wygoon,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"E" = (
+/turf/closed/wall/resin/membrane,
+/area/desert_dam/exterior/rock)
+"F" = (
+/obj/effect/landmark/corpsespawner/colonist/burst,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"G" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 9
+	},
+/obj/effect/alien/resin/sticky,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"I" = (
+/obj/structure/prop/invuln/overhead_pipe,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"J" = (
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"L" = (
+/turf/closed/wall/r_wall/bunker,
+/area/desert_dam/interior/dam_interior/workshop)
+"M" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 10
+	},
+/obj/effect/landmark/corpsespawner/wygoon,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"P" = (
+/obj/effect/alien/weeds/node,
+/obj/structure/prop/invuln/overhead_pipe,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"Q" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 5
+	},
+/obj/effect/alien/egg,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"S" = (
+/turf/open/desert/rock/deep,
+/area/desert_dam/interior/dam_interior/western_dam_cave)
+"T" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 8
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"U" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 9
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"V" = (
+/obj/structure/mineral_door/resin/thick,
+/obj/structure/prop/invuln/overhead_pipe,
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"W" = (
+/obj/effect/alien/weeds/node,
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 5
+	},
+/turf/open/mars_cave,
+/area/desert_dam/exterior/rock)
+"Z" = (
+/turf/closed/wall/rock/orange,
+/area/desert_dam/exterior/rock)
+
+(1,1,1) = {"
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+a
+a
+a
+Z
+Z
+Z
+Z
+Z
+Z
+"}
+(2,1,1) = {"
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+a
+a
+a
+l
+a
+a
+a
+Z
+Z
+Z
+Z
+"}
+(3,1,1) = {"
+Z
+a
+a
+a
+a
+a
+a
+a
+a
+s
+E
+E
+E
+l
+a
+a
+a
+a
+a
+"}
+(4,1,1) = {"
+a
+a
+l
+J
+s
+a
+J
+J
+o
+J
+n
+J
+E
+l
+l
+a
+J
+z
+f
+"}
+(5,1,1) = {"
+a
+l
+l
+J
+F
+u
+z
+c
+I
+I
+V
+d
+W
+l
+J
+J
+t
+I
+f
+"}
+(6,1,1) = {"
+l
+t
+I
+I
+P
+I
+I
+U
+a
+a
+a
+J
+j
+I
+I
+P
+U
+a
+a
+"}
+(7,1,1) = {"
+l
+T
+J
+z
+J
+s
+a
+a
+a
+Z
+a
+a
+a
+p
+b
+z
+J
+a
+Z
+"}
+(8,1,1) = {"
+V
+G
+p
+a
+a
+a
+a
+Z
+Z
+Z
+Z
+Z
+a
+a
+J
+J
+a
+a
+Z
+"}
+(9,1,1) = {"
+V
+I
+w
+J
+a
+a
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+a
+a
+a
+a
+Z
+Z
+"}
+(10,1,1) = {"
+a
+J
+h
+z
+J
+a
+a
+Z
+a
+a
+a
+a
+a
+a
+Z
+Z
+Z
+Z
+Z
+"}
+(11,1,1) = {"
+J
+z
+j
+C
+I
+Q
+a
+a
+a
+l
+J
+n
+J
+a
+a
+Z
+Z
+Z
+S
+"}
+(12,1,1) = {"
+a
+J
+J
+z
+o
+T
+a
+l
+l
+J
+o
+n
+z
+s
+a
+a
+Z
+Z
+S
+"}
+(13,1,1) = {"
+a
+a
+a
+J
+J
+M
+I
+d
+I
+d
+I
+V
+I
+D
+d
+f
+Z
+Z
+S
+"}
+(14,1,1) = {"
+Z
+Z
+a
+a
+l
+J
+J
+J
+o
+A
+p
+a
+a
+J
+o
+f
+Z
+Z
+e
+"}
+(15,1,1) = {"
+Z
+Z
+Z
+a
+l
+l
+J
+z
+J
+J
+s
+a
+a
+a
+a
+a
+Z
+Z
+e
+"}
+(16,1,1) = {"
+Z
+Z
+Z
+a
+a
+a
+l
+s
+a
+a
+a
+a
+Z
+Z
+Z
+Z
+Z
+Z
+e
+"}
+(17,1,1) = {"
+Z
+Z
+Z
+Z
+Z
+a
+a
+a
+a
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+L
+"}
+(18,1,1) = {"
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+Z
+L
+L
+L
+"}

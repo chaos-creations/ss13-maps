@@ -1,0 +1,9909 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ae" = (
+/turf/closed/wall/shiva/prefabricated/orange,
+/area/shiva/interior/colony/research_hab)
+"af" = (
+/obj/item/lightstick/red/variant/planted,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"au" = (
+/obj/structure/platform/strata{
+	dir = 1
+	},
+/obj/structure/platform/strata{
+	dir = 4
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"aA" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/colony/research_hab)
+"aE" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/closed/wall/shiva/prefabricated/red,
+/area/shiva/interior/caves/research_caves)
+"aF" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"aK" = (
+/turf/closed/shuttle/elevator{
+	dir = 10
+	},
+/area/shiva/interior/colony/research_hab)
+"aL" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"aS" = (
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = 8;
+	pixel_y = -8
+	},
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = -2;
+	pixel_y = -8
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"aV" = (
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/colony/research_hab)
+"aW" = (
+/obj/effect/spawner/random/powercell,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"ba" = (
+/turf/closed/wall/shiva/prefabricated/blue,
+/area/shiva/interior/colony/research_hab)
+"bj" = (
+/obj/structure/barricade/handrail/wire,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"bq" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"br" = (
+/obj/structure/inflatable/popped,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"by" = (
+/obj/structure/reagent_dispensers,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"bz" = (
+/obj/structure/reagent_dispensers/water_cooler/stacks,
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"bA" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	name = "\improper Omicron Custodial Storage"
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"bD" = (
+/obj/item/frame/rack,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"bE" = (
+/obj/structure/flora/tree/dead/tree_3,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"bG" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"bH" = (
+/obj/structure/bed/chair/comfy/orange{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"bJ" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Straight"
+	},
+/obj/item/weapon/yautja/sword{
+	anchored = 1;
+	layer = 2.5;
+	pixel_x = -15;
+	pixel_y = -1
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"bK" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/toolbox,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"bL" = (
+/obj/structure/prop/ice_colony/surveying_device{
+	dir = 1
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"bM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"bN" = (
+/obj/structure/machinery/photocopier,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"bY" = (
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"bZ" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"cb" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	id = "turret"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"cd" = (
+/obj/structure/girder,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"ce" = (
+/obj/effect/spider/stickyweb,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"ck" = (
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"cm" = (
+/obj/effect/landmark/nightmare{
+	insert_tag = "labs-cave-complete"
+	},
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/oob)
+"cq" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"cu" = (
+/obj/structure/machinery/light/small,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"cw" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"cz" = (
+/obj/item/powerloader_clamp,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"cO" = (
+/turf/closed/shuttle/elevator{
+	dir = 6
+	},
+/area/shiva/interior/colony/research_hab)
+"cS" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"cW" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 4;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 5;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"dc" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"dd" = (
+/obj/structure/surface/table,
+/obj/item/circuitboard{
+	pixel_x = -3;
+	pixel_y = 18
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"dh" = (
+/obj/item/stack/cable_coil/random,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"di" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"dp" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/cameras{
+	pixel_y = 6
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"du" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"dy" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/lightstick/red,
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"dB" = (
+/obj/structure/barricade/handrail/wire,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"dL" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"dU" = (
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ea" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ed" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/closed/wall/shiva/ice,
+/area/shiva/exterior/research_alley)
+"ee" = (
+/obj/structure/surface/table,
+/obj/item/tool/pen/blue,
+/obj/item/paper_bin{
+	pixel_y = 5
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"eh" = (
+/obj/structure/surface/table,
+/obj/item/storage/donut_box{
+	pixel_y = 10
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ei" = (
+/obj/structure/surface/table/reinforced/prison{
+	dir = 4;
+	flipped = 1
+	},
+/obj/item/weapon/gun/rifle/m41aMK1,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"em" = (
+/obj/effect/landmark/hunter_primary,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"en" = (
+/obj/structure/surface/table,
+/obj/item/storage/fancy/cigarettes/lucky_strikes{
+	pixel_y = 8
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"eo" = (
+/obj/structure/surface/table,
+/obj/item/storage/fancy/crayons{
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/obj/effect/spawner/random/bomb_supply,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"er" = (
+/obj/structure/girder,
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"ew" = (
+/obj/structure/platform/strata{
+	dir = 1
+	},
+/obj/structure/platform/strata{
+	dir = 8
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"eA" = (
+/turf/closed/wall/shiva/prefabricated/orange,
+/area/shiva/exterior/cp_s_research)
+"eB" = (
+/obj/structure/prop/ice_colony/surveying_device/measuring_device{
+	dir = 4;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"eZ" = (
+/obj/item/device/flashlight,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"ff" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 8;
+	name = "\improper Omicron Field Gear Storage"
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"fg" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"fn" = (
+/obj/effect/landmark/queen_spawn,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"fp" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp/green,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"fr" = (
+/obj/structure/showcase{
+	density = 0;
+	desc = "What are this thing for?";
+	dir = 1;
+	health = 600;
+	icon = 'void-marines/icons/antimatter.dmi';
+	icon_state = "control_on";
+	layer = 4;
+	name = "Nuke Control";
+	pixel_y = 10
+	},
+/obj/structure/platform{
+	dir = 1
+	},
+/turf/open/floor/engine{
+	color = "#4957a5";
+	icon_state = "bcircuita"
+	},
+/area/shiva/interior/colony/research_hab)
+"fs" = (
+/obj/structure/prop/ice_colony/poly_kevlon_roll{
+	dir = 1
+	},
+/obj/structure/prop/ice_colony/poly_kevlon_roll{
+	dir = 1;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/poly_kevlon_roll{
+	dir = 1;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"fu" = (
+/obj/structure/closet/secure_closet/engineering_welding,
+/turf/open/floor/shiva{
+	dir = 10;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"fw" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"fL" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"fP" = (
+/obj/effect/landmark/xeno_spawn,
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"fR" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/structure/desertdam/decals/road_stop{
+	icon_state = "road_edge_decal5"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"gb" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"gi" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = 4;
+	pixel_y = 7
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"gr" = (
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"gv" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/colony/research_hab)
+"gy" = (
+/obj/structure/machinery/door_control/brbutton{
+	id = "turret"
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"gJ" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 8
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"gO" = (
+/obj/structure/barricade/wooden{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"gY" = (
+/obj/structure/closet/emcloset,
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"hd" = (
+/obj/structure/closet/fireaxecabinet{
+	pixel_y = 32
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"he" = (
+/obj/effect/spider/cocoon,
+/obj/effect/spider/stickyweb,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"hg" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/toolbox{
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"hk" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 1;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 5;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"hu" = (
+/obj/structure/bed/chair/comfy/orange,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"hE" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 5;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 6;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"hH" = (
+/obj/item/trash/cigbutt/ucigbutt{
+	pixel_x = 5;
+	pixel_y = 12
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"hQ" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"hV" = (
+/obj/item/lightstick/red/planted,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"hX" = (
+/obj/item/lightstick/red/variant/planted,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"id" = (
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	icon_state = "vent5";
+	pixel_x = 16;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"ij" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"in" = (
+/obj/effect/decal/remains/human,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"iw" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"iy" = (
+/obj/structure/reagent_dispensers,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"iB" = (
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/research_caves)
+"iD" = (
+/obj/item/tank/oxygen,
+/obj/item/tank/oxygen,
+/obj/structure/closet/crate/construction,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"iK" = (
+/obj/structure/surface/table,
+/obj/item/clipboard{
+	pixel_x = -2;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"iO" = (
+/obj/structure/platform_decoration/strata,
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"iQ" = (
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"iT" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/tech_supply,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"iX" = (
+/obj/structure/machinery/firealarm{
+	dir = 4;
+	pixel_x = 24
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"ja" = (
+/turf/open/auto_turf/snow/layer4,
+/area/shiva/exterior/research_alley)
+"jb" = (
+/obj/item/trash/cigbutt/ucigbutt,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"jj" = (
+/obj/structure/closet/toolcloset,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"jA" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = -5;
+	pixel_y = 11
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"jF" = (
+/obj/structure/platform_decoration,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"jH" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"jQ" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"jR" = (
+/obj/structure/desertdam/decals/road_stop,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"jZ" = (
+/obj/structure/ice/thin/indestructible{
+	icon_state = "Corner"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"kc" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"kp" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/powercell,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"ks" = (
+/obj/structure/surface/table,
+/obj/item/paper/janitor{
+	pixel_y = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ku" = (
+/obj/structure/sign{
+	desc = "If there is an attempt to enter, the defense systems will be activated.";
+	icon_state = "securearea";
+	name = "ALERT!";
+	pixel_y = 0;
+	pixel_x = -30
+	},
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"kx" = (
+/turf/open/floor/shiva{
+	icon_state = "yellowcorners"
+	},
+/area/shiva/interior/colony/research_hab)
+"kE" = (
+/obj/structure/inflatable/popped,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/research_caves)
+"kP" = (
+/obj/structure/inflatable,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"kV" = (
+/obj/structure/prop/invuln/ice_prefab{
+	dir = 1;
+	icon_state = "fab_2"
+	},
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"lf" = (
+/obj/item/lightstick/red/spoke/planted{
+	layer = 3.1;
+	pixel_x = -13;
+	pixel_y = 25
+	},
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"li" = (
+/obj/structure/surface/table,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"lj" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/bomb_supply,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 9;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"ln" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"lt" = (
+/obj/item/tool/warning_cone,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"lu" = (
+/obj/structure/closet/emcloset,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"lw" = (
+/obj/structure/machinery/cell_charger,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"lx" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"lB" = (
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"lE" = (
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"lN" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/colony/research_hab)
+"lT" = (
+/obj/effect/landmark/corpsespawner/pmc,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"lU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"lX" = (
+/obj/structure/surface/table,
+/obj/item/clothing/gloves/black,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"me" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"mi" = (
+/obj/structure/surface/table,
+/obj/item/tool/lighter/random{
+	pixel_y = 5
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"mj" = (
+/obj/structure/surface/table,
+/obj/item/frame/firstaid_arm_assembly{
+	pixel_y = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"mk" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 8;
+	icon_state = "Corner"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"ml" = (
+/obj/item/tool/warning_cone,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"mn" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"mr" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 8
+	},
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"mu" = (
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 12;
+	pixel_y = 25
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"mw" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/exterior/cp_s_research)
+"mx" = (
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"mz" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"mG" = (
+/obj/structure/closet/secure_closet/medical3{
+	req_access = null
+	},
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/storage/pill_bottle/dexalin/skillless,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"mL" = (
+/obj/structure/inflatable/popped,
+/obj/structure/girder,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/research_caves)
+"mO" = (
+/obj/structure/flora/tree/dead/tree_1,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"mX" = (
+/obj/effect/landmark/nightmare{
+	insert_tag = "south-spidercave"
+	},
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/oob)
+"ne" = (
+/turf/closed/shuttle/elevator{
+	dir = 4
+	},
+/area/shiva/interior/colony/research_hab)
+"ng" = (
+/obj/structure/surface/table,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/item/stock_parts/matter_bin/adv{
+	pixel_x = 6;
+	pixel_y = 13
+	},
+/obj/item/tool/lighter/zippo{
+	pixel_x = -14;
+	pixel_y = 14
+	},
+/obj/item/stack/medical/advanced/ointment/upgraded{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"nk" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 1;
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"nl" = (
+/turf/closed/wall/shiva/prefabricated/reinforced/hull,
+/area/shiva/interior/colony/research_hab)
+"nH" = (
+/obj/structure/machinery/microwave{
+	pixel_y = 6
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"nJ" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"nP" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp/green,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"nS" = (
+/obj/structure/girder,
+/turf/open/floor{
+	icon_state = "dark2"
+	},
+/area/shiva/interior/caves/research_caves)
+"nY" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"om" = (
+/obj/item/stack/rods,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"ot" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/toolbox,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ow" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"oB" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/toolbox,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"oK" = (
+/obj/structure/platform,
+/turf/open/floor/engine{
+	color = "#4957a5";
+	icon_state = "bcircuita"
+	},
+/area/shiva/interior/colony/research_hab)
+"oV" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/colony/research_hab)
+"oW" = (
+/obj/structure/closet/firecloset,
+/obj/item/explosive/grenade/high_explosive/pmc,
+/turf/open/floor/shiva{
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"oX" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"oZ" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"pb" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"pi" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	start_charge = 0
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"pj" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"pm" = (
+/obj/item/reagent_container/glass/bucket/mopbucket,
+/obj/item/tool/mop,
+/obj/item/reagent_container/glass/bucket,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"pq" = (
+/obj/structure/surface/table,
+/obj/item/evidencebag{
+	pixel_y = 10
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"pA" = (
+/obj/effect/landmark/structure_spawner/xvx_hive/xeno_core,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"pG" = (
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"pI" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"pJ" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/shiva{
+	dir = 10;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"pL" = (
+/obj/structure/surface/table,
+/obj/item/tool/kitchen/knife{
+	pixel_x = 10;
+	pixel_y = 6
+	},
+/obj/item/reagent_container/food/snacks/grown/goldapple{
+	pixel_y = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"pN" = (
+/obj/structure/closet/secure_closet/medical3{
+	req_access = null
+	},
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/storage/pill_bottle/inaprovaline/skillless,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"pT" = (
+/obj/structure/surface/rack,
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"qc" = (
+/obj/structure/surface/table,
+/obj/item/clothing/suit/armor/hos,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"qd" = (
+/obj/structure/closet/radiation,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"qf" = (
+/obj/item/stool,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"qg" = (
+/obj/structure/surface/rack,
+/obj/item/tool/pickaxe/plasmacutter,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"qj" = (
+/obj/effect/spider/cocoon{
+	icon_state = "cocoon_large2"
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"qk" = (
+/obj/structure/surface/table,
+/obj/item/storage/firstaid/adv{
+	pixel_x = 2;
+	pixel_y = 10
+	},
+/obj/item/storage/firstaid/adv,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"qo" = (
+/obj/vehicle/train/cargo/trolley,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"qt" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/toolbox{
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"qC" = (
+/obj/effect/decal/cleanable/blood,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"qI" = (
+/obj/structure/platform_decoration{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"qJ" = (
+/turf/closed/shuttle/elevator/gears,
+/area/shiva/interior/colony/research_hab)
+"qL" = (
+/obj/structure/surface/table,
+/obj/item/stack/medical/advanced/bruise_pack/upgraded{
+	pixel_x = -3;
+	pixel_y = 14
+	},
+/obj/item/stack/medical/advanced/ointment/upgraded{
+	pixel_x = 4;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"rh" = (
+/obj/structure/platform{
+	dir = 8
+	},
+/obj/structure/machinery/fuelcell_recycler{
+	pixel_y = 2;
+	pixel_x = 6
+	},
+/turf/open/floor/engine{
+	color = "#4957a5";
+	icon_state = "bcircuita"
+	},
+/area/shiva/interior/colony/research_hab)
+"rr" = (
+/obj/structure/surface/table,
+/obj/item/device/reagent_scanner,
+/obj/effect/landmark/good_item,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"rw" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 1;
+	icon_state = "Corner"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"rz" = (
+/obj/structure/platform/strata{
+	dir = 8
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"rF" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"rH" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"rI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"rO" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 1
+	},
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"rP" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/glass/beaker/cryopredmix{
+	pixel_x = -10
+	},
+/obj/item/clothing/mask/gas,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"rV" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/caves/cp_camp)
+"rZ" = (
+/obj/structure/surface/rack,
+/obj/item/tool/lighter/zippo,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"sd" = (
+/obj/item/tool/pickaxe,
+/obj/structure/surface/rack,
+/obj/item/tool/pickaxe{
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/obj/item/tool/pickaxe{
+	pixel_x = 4;
+	pixel_y = -4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"sf" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 10;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"si" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/emails{
+	dir = 4
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"sv" = (
+/obj/structure/platform/strata{
+	dir = 1
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"sH" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/caves/left_spiders)
+"sJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"sL" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 10
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"sP" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"sR" = (
+/obj/structure/ice/thin/indestructible{
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"sT" = (
+/obj/structure/machinery/door/airlock/multi_tile/elevator/access/research,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"sZ" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 8;
+	layer = 2.98
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ta" = (
+/obj/structure/ice/thin/indestructible,
+/obj/structure/prop/invuln{
+	desc = "Its eyes follow you around through the ice.";
+	dir = 4;
+	icon = 'icons/mob/xenos/queen.dmi';
+	icon_state = "Normal Queen Knocked Down";
+	layer = 2.5;
+	name = "frozen creature";
+	pixel_x = -15;
+	pixel_y = -16
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"tb" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"td" = (
+/turf/closed/shuttle/elevator{
+	dir = 5
+	},
+/area/shiva/interior/colony/research_hab)
+"tm" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 5;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"tn" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/obj/effect/landmark/corpsespawner/pmc,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"tw" = (
+/obj/structure/ice/thin/single{
+	opacity = 1;
+	unacidable = 0
+	},
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"tz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "lw_entr"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"tD" = (
+/obj/structure/sign{
+	desc = "If there is an attempt to enter, the defense systems will be activated.";
+	icon_state = "securearea";
+	name = "ALERT!";
+	pixel_y = 0;
+	pixel_x = -30
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/exterior/cp_s_research)
+"tE" = (
+/turf/closed/wall/shiva/prefabricated/blue,
+/area/shiva/interior/caves/cp_camp)
+"tI" = (
+/obj/structure/prop/ice_colony/surveying_device{
+	dir = 4
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"tN" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"tP" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "lw_entr"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"tQ" = (
+/obj/structure/machinery/constructable_frame{
+	icon_state = "box_1"
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ua" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ut" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "lw_entr"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"uw" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/cameras{
+	dir = 4;
+	pixel_y = 6
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"uz" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/colony/research_hab)
+"uB" = (
+/obj/structure/prop/invuln/ice_prefab/standalone{
+	icon_state = "white"
+	},
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"uC" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"uD" = (
+/obj/effect/spider/stickyweb,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"uF" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"uI" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Corner"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"uL" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"uN" = (
+/obj/structure/filingcabinet{
+	pixel_x = 8;
+	pixel_y = 4
+	},
+/obj/structure/filingcabinet{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"uO" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/caves/research_caves)
+"uS" = (
+/obj/structure/prop/ice_colony/surveying_device,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"vb" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"vc" = (
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/cp_s_research)
+"ve" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"vf" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"vh" = (
+/obj/structure/prop/ice_colony/surveying_device/measuring_device,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"vj" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = -5;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = 10;
+	pixel_y = 16
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"vx" = (
+/obj/structure/surface/table,
+/obj/item/tool/wrench{
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"vy" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"vC" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"vD" = (
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	icon_state = "vent4";
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"vG" = (
+/obj/item/stack/sheet/metal,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"vI" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"vJ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"vL" = (
+/obj/structure/machinery/microwave{
+	pixel_y = 6
+	},
+/obj/structure/surface/table,
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"vM" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"vN" = (
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"vU" = (
+/obj/structure/prop/invuln/ice_prefab{
+	dir = 9
+	},
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/interior/caves/cp_camp)
+"vZ" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/tool,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"wf" = (
+/obj/structure/machinery/vending/cola/research,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"wk" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"wl" = (
+/obj/structure/platform/strata{
+	dir = 1
+	},
+/obj/structure/platform/strata{
+	dir = 4
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/left_spiders)
+"wn" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"wo" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/cp_s_research)
+"wt" = (
+/obj/item/tank/oxygen,
+/obj/item/tank/oxygen,
+/obj/structure/closet/crate/construction,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"wx" = (
+/obj/structure/closet/toolcloset,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"wz" = (
+/obj/item/reagent_container/glass/beaker/cryopredmix{
+	pixel_x = -10
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"wA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"wE" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = 7;
+	pixel_y = 14
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"wF" = (
+/obj/item/tool/shovel/snow,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"wI" = (
+/obj/structure/prop/invuln/ice_prefab{
+	icon_state = "fab_2"
+	},
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"wJ" = (
+/obj/structure/bed/chair/comfy/orange{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"wQ" = (
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/colony/research_hab)
+"wS" = (
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"wT" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"wV" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/colony/research_hab)
+"wX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"wY" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/exterior/research_alley)
+"wZ" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/box/donkpockets{
+	pixel_x = 7;
+	pixel_y = 8
+	},
+/obj/item/storage/box/donkpockets{
+	pixel_x = -6;
+	pixel_y = 7
+	},
+/obj/item/storage/box/donkpockets{
+	pixel_y = 3
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"xc" = (
+/obj/item/lightstick/red/variant/planted,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"xe" = (
+/obj/structure/prop/invuln/ice_prefab/standalone/trim,
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	icon_state = "windsock";
+	pixel_x = 6;
+	pixel_y = -1
+	},
+/turf/closed/wall/shiva/ice,
+/area/shiva/exterior/research_alley)
+"xg" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"xj" = (
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 15;
+	pixel_y = -3
+	},
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = -16;
+	pixel_y = -3
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"xl" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"xm" = (
+/obj/structure/surface/table,
+/obj/item/storage/fancy/cigarettes/lucky_strikes{
+	pixel_y = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"xp" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/reagent_scanner,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"xw" = (
+/obj/structure/surface/table,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"xx" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/t_scanner,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"xA" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 6;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 8;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"xB" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"xM" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"xN" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/food/drinks/bottle/vodka{
+	pixel_y = 6
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"xP" = (
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/research_caves)
+"xY" = (
+/obj/structure/surface/rack,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"yb" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"yd" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ye" = (
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"yi" = (
+/obj/structure/girder,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"yj" = (
+/obj/structure/machinery/space_heater,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/exterior/research_alley)
+"yl" = (
+/turf/open/floor/corsat{
+	icon_state = "box"
+	},
+/area/shiva/interior/colony/research_hab)
+"yn" = (
+/obj/structure/surface/table,
+/obj/item/reagent_container/food/drinks/bottle/vodka/chess/b_queen{
+	pixel_y = 7
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ys" = (
+/obj/structure/surface/table,
+/obj/item/tool/wrench{
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"yu" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/flashlight/slime{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/obj/item/device/flashlight/slime{
+	pixel_x = 2
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"yz" = (
+/obj/structure/platform{
+	dir = 4
+	},
+/obj/structure/machinery/keycard_auth{
+	pixel_y = 7
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/engine{
+	color = "#4957a5";
+	icon_state = "bcircuita"
+	},
+/area/shiva/interior/colony/research_hab)
+"yF" = (
+/obj/structure/surface/rack,
+/obj/item/clothing/suit/storage/labcoat/researcher,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"yI" = (
+/obj/structure/ice/thin/single{
+	opacity = 1;
+	unacidable = 0
+	},
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"yL" = (
+/obj/structure/platform/strata,
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"yR" = (
+/obj/structure/reagent_dispensers/water_cooler{
+	density = 0;
+	pixel_x = -10;
+	pixel_y = 19
+	},
+/obj/structure/reagent_dispensers/water_cooler{
+	density = 0;
+	pixel_y = 19
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"za" = (
+/obj/structure/barricade/handrail/wire,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ze" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"zh" = (
+/obj/item/powerloader_clamp,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"zo" = (
+/obj/structure/surface/table,
+/obj/item/frame/firstaid_arm_assembly{
+	pixel_x = 4;
+	pixel_y = 12
+	},
+/obj/item/tool/wrench{
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"zq" = (
+/obj/structure/surface/table,
+/obj/structure/window{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"zt" = (
+/turf/open/floor/shiva{
+	dir = 5;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"zu" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"zw" = (
+/obj/structure/closet/radiation,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"zD" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/shiva{
+	dir = 5;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"zE" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"zF" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"zQ" = (
+/obj/structure/prop/invuln{
+	desc = "Boy am I glad that he's in there and that we're out here and that we're in there and that he's the sheriff.";
+	dir = 4;
+	icon = 'icons/mob/mob.dmi';
+	icon_state = "oldstuff";
+	layer = 2.5;
+	name = "frozen creature";
+	pixel_y = -12
+	},
+/obj/structure/prop/invuln{
+	desc = "Let's take the caveman back to the malt shop.";
+	dir = 4;
+	icon = 'icons/mob/humans/onmob/head_0.dmi';
+	icon_state = "hopcap";
+	layer = 2.5;
+	name = "frozen hat";
+	pixel_x = -1;
+	pixel_y = -11
+	},
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"zY" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/emails{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Aa" = (
+/obj/item/paper/research_notes/good,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"An" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 1
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Aq" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/toolbox,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"Ar" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"Av" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/powercell,
+/obj/effect/spawner/random/bomb_supply,
+/obj/effect/landmark/crap_item,
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Aw" = (
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"AF" = (
+/obj/item/frame/rack,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"AI" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"AW" = (
+/obj/item/packageWrap,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Bb" = (
+/turf/open/floor/shiva,
+/area/shiva/interior/caves/research_caves)
+"Bf" = (
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Bj" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"Bu" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Bw" = (
+/obj/structure/prop/ice_colony/soil_net,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"Bx" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp/green,
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Bz" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"BA" = (
+/obj/structure/machinery/firealarm{
+	pixel_y = 24
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"BC" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"BG" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/pill_bottle/bicaridine,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"BJ" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = 4;
+	pixel_y = 7
+	},
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = -5;
+	pixel_y = 11
+	},
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"BK" = (
+/obj/structure/closet/secure_closet/guncabinet,
+/obj/item/weapon/gun/rifle/m41aMK1,
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/obj/item/storage/belt/marine,
+/obj/item/clothing/suit/armor/riot/marine,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Cb" = (
+/obj/structure/machinery/door/airlock/multi_tile/elevator/research,
+/turf/open/shuttle/elevator/grating,
+/area/shiva/interior/colony/research_hab)
+"Cc" = (
+/obj/structure/machinery/colony_floodlight,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"Ce" = (
+/obj/structure/surface/table,
+/obj/item/clothing/gloves/black,
+/obj/effect/landmark/crap_item,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 9;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Ch" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	dir = 1;
+	name = "\improper Omicron Technical Storage"
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Cr" = (
+/obj/item/reagent_container/food/drinks/flask/vacuumflask{
+	pixel_x = -5;
+	pixel_y = 4
+	},
+/obj/structure/surface/rack,
+/obj/item/reagent_container/food/drinks/flask/vacuumflask{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"Cu" = (
+/obj/structure/largecrate/random/case,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Cw" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"CB" = (
+/obj/structure/bed/roller,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"CD" = (
+/obj/structure/machinery/space_heater,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"CE" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_18"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"CF" = (
+/obj/item/tool/warning_cone,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"CI" = (
+/obj/structure/machinery/vending/cigarette/colony,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"CK" = (
+/obj/structure/ice/thin/single{
+	opacity = 1;
+	unacidable = 0
+	},
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"CN" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"CO" = (
+/obj/structure/surface/table,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"CT" = (
+/obj/structure/prop/invuln/ice_prefab{
+	dir = 9
+	},
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	icon_state = "vent5";
+	pixel_y = 10
+	},
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/interior/caves/cp_camp)
+"CW" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/explosive_mines,
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"Da" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"Dd" = (
+/obj/structure/prop/ice_colony/soil_net,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Dg" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Dk" = (
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Dl" = (
+/obj/structure/prop/invuln/ice_prefab{
+	dir = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Do" = (
+/obj/structure/girder,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Dt" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Du" = (
+/obj/item/paper/janitor{
+	pixel_y = 8
+	},
+/obj/structure/surface/table,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Dv" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellowcorners"
+	},
+/area/shiva/interior/colony/research_hab)
+"Dz" = (
+/obj/effect/spider/cocoon{
+	icon_state = "cocoon_large1"
+	},
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"DA" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"DC" = (
+/obj/structure/inflatable,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"DD" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"DE" = (
+/mob/living/simple_animal/hostile/giant_spider/nurse,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"DH" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"DJ" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"DQ" = (
+/obj/item/stool,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"DS" = (
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/cp_s_research)
+"DZ" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Eb" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"En" = (
+/obj/structure/platform_decoration{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"Ep" = (
+/obj/structure/tunnel{
+	id = "north_research_tunnel"
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"Eu" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Ex" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/emps,
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"EH" = (
+/obj/structure/showcase{
+	desc = "What are this thing for?";
+	dir = 1;
+	health = 600;
+	icon = 'void-marines/icons/antimatter.dmi';
+	icon_state = "core_activated";
+	name = "Core Server"
+	},
+/turf/open/floor/corsat{
+	icon_state = "box"
+	},
+/area/shiva/interior/colony/research_hab)
+"EI" = (
+/obj/structure/prop/ice_colony/soil_net,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"EK" = (
+/obj/structure/surface/rack,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"EM" = (
+/obj/structure/surface/rack,
+/obj/effect/landmark/crap_item,
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ES" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 8;
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"EV" = (
+/mob/living/simple_animal/hostile/giant_spider/hunter,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"EW" = (
+/obj/structure/surface/rack,
+/obj/item/storage/briefcase/inflatable,
+/obj/item/storage/box/lightstick/red,
+/obj/item/storage/box/lightstick/red,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"EX" = (
+/obj/structure/inflatable/popped,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Fa" = (
+/obj/structure/surface/table,
+/obj/item/circuitboard/apc,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Fb" = (
+/turf/closed/wall/shiva/prefabricated/red,
+/area/shiva/interior/colony/research_hab)
+"Fi" = (
+/obj/item/paper/research_notes/decent,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Fk" = (
+/obj/structure/surface/table,
+/obj/effect/landmark/corpsespawner/scientist,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Fl" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/door/window/eastright{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Fq" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8;
+	layer = 2.991
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Fv" = (
+/obj/structure/inflatable/popped,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"FJ" = (
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"FN" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/beakers,
+/obj/item/reagent_container/glass/beaker{
+	pixel_x = 14;
+	pixel_y = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"FQ" = (
+/obj/structure/bed/chair/comfy/beige,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"FU" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"FW" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 4;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 9;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Gd" = (
+/obj/item/device/binoculars/civ,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Gf" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Gi" = (
+/obj/structure/surface/table{
+	dir = 4;
+	flipped = 1
+	},
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"GA" = (
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"GJ" = (
+/obj/structure/closet/secure_closet/medical3{
+	req_access = null
+	},
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/storage/pill_bottle/bicaridine/skillless,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"GM" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"GP" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"GY" = (
+/mob/living/simple_animal/hostile/giant_spider/hunter,
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"GZ" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Hc" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"Hf" = (
+/obj/structure/surface/table,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/item/clothing/gloves/black,
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"Hg" = (
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 12;
+	pixel_y = 25
+	},
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"Hi" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 4;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 1;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Hn" = (
+/turf/closed/shuttle/elevator{
+	dir = 8
+	},
+/area/shiva/interior/colony/research_hab)
+"Hp" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Hq" = (
+/obj/effect/landmark/xeno_hive_spawn,
+/obj/effect/landmark/ert_spawns/groundside_xeno,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Hs" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/toolbox/emergency,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Hu" = (
+/obj/structure/machinery/light/double,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"HC" = (
+/obj/structure/surface/rack,
+/obj/item/device/flashlight,
+/obj/item/device/t_scanner,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"HG" = (
+/obj/structure/pipes/vents,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"HP" = (
+/obj/structure/machinery/vending/coffee,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"HS" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"HV" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret";
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"Ia" = (
+/obj/structure/surface/rack,
+/obj/effect/landmark/good_item,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Ij" = (
+/obj/effect/spider/stickyweb,
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"Im" = (
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/left_spiders)
+"Ix" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	name = "\improper Omicron Temporary Sample Storage";
+	req_access_txt = "100"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Iz" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 1
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"II" = (
+/obj/structure/surface/table{
+	dir = 4;
+	flipped = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"IL" = (
+/obj/structure/girder,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"IQ" = (
+/obj/structure/closet/radiation,
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"IS" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"IV" = (
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/exterior/research_alley)
+"IX" = (
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = 15;
+	pixel_y = -3
+	},
+/obj/item/lightstick/red/spoke/planted{
+	pixel_x = -16;
+	pixel_y = -3
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"IZ" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8;
+	layer = 2.991
+	},
+/obj/structure/barricade/handrail/wire,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Jh" = (
+/obj/structure/closet/secure_closet/medical3{
+	req_access = null
+	},
+/obj/effect/spawner/random/attachment,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Jk" = (
+/obj/vehicle/train/cargo/engine,
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Jn" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/caves/research_caves)
+"Jo" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"JI" = (
+/obj/structure/surface/table,
+/obj/item/xeno_egg{
+	pixel_x = 2;
+	pixel_y = 11
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"JP" = (
+/obj/structure/computerframe,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"JR" = (
+/obj/structure/machinery/constructable_frame{
+	icon_state = "box_1"
+	},
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"JT" = (
+/obj/structure/machinery/light/double,
+/obj/structure/surface/rack,
+/obj/item/clothing/mask/gas,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"JU" = (
+/obj/structure/machinery/light,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Ke" = (
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/oob)
+"Kf" = (
+/turf/closed/shuttle/elevator/research,
+/area/shiva/interior/colony/research_hab)
+"Kq" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/closed/wall/shiva/prefabricated/orange,
+/area/shiva/interior/colony/research_hab)
+"Ku" = (
+/obj/structure/platform/strata{
+	dir = 1
+	},
+/obj/structure/platform/strata{
+	dir = 8
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/left_spiders)
+"Kw" = (
+/obj/structure/closet/radiation,
+/obj/effect/spawner/random/technology_scanner,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"KB" = (
+/obj/item/circuitboard,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"KL" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/obj/structure/barricade/handrail/wire,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"KM" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"KN" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"KP" = (
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/exterior/research_alley)
+"KT" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin/adv{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/stock_parts/matter_bin/adv{
+	pixel_x = 6;
+	pixel_y = 13
+	},
+/obj/item/device/implanter/subdermal_armor{
+	pixel_x = 12
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"KV" = (
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/cp_s_research)
+"Ld" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/colony/research_hab)
+"Lj" = (
+/obj/item/clothing/shoes/snow,
+/obj/structure/surface/rack,
+/obj/item/clothing/shoes/snow,
+/obj/item/clothing/suit/storage/snow_suit,
+/obj/item/clothing/suit/storage/snow_suit,
+/obj/item/tank/emergency_oxygen/engi,
+/obj/effect/decal/strata_decals/grime/grime3{
+	dir = 8
+	},
+/obj/item/clothing/mask/rebreather,
+/obj/item/tank/emergency_oxygen/engi,
+/obj/item/clothing/mask/rebreather,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Ln" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Lq" = (
+/obj/structure/surface/table,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 5;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Lt" = (
+/obj/effect/spider/cocoon,
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"Lw" = (
+/obj/item/reagent_container/food/drinks/flask/vacuumflask,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Lz" = (
+/obj/structure/reagent_dispensers/watertank,
+/turf/open/floor/shiva{
+	dir = 10;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"LB" = (
+/obj/structure/inflatable/popped,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/exterior/research_alley)
+"LE" = (
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/research_caves)
+"LF" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/tool,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"LI" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"LJ" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/obj/structure/prop/ice_colony/surveying_device/measuring_device{
+	dir = 4;
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/obj/structure/prop/ice_colony/surveying_device/measuring_device{
+	dir = 1;
+	pixel_x = 7;
+	pixel_y = 16
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"LM" = (
+/obj/structure/largecrate/random/mini/med,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/cp_s_research)
+"LN" = (
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"LO" = (
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"LS" = (
+/obj/structure/closet/toolcloset,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"LX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/desertdam/decals/road_stop{
+	icon_state = "road_edge_decal8"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"LZ" = (
+/obj/structure/window/framed/shiva,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Mh" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Mi" = (
+/obj/structure/pipes/vents,
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"Mm" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 4;
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 10;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Mp" = (
+/obj/structure/bed/chair/comfy/orange{
+	dir = 4
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Ms" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "End"
+	},
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "End"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"MB" = (
+/obj/structure/surface/rack,
+/obj/item/tool/shovel/snow,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"MC" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_21"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"MI" = (
+/obj/item/paper/research_notes{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"MJ" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"MO" = (
+/obj/structure/prop/ice_colony/soil_net,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"MP" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor{
+	icon_state = "platebot"
+	},
+/area/shiva/interior/colony/research_hab)
+"MU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	id = "turret"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"MW" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Nd" = (
+/obj/structure/closet/secure_closet/freezer/fridge,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Ng" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Nj" = (
+/obj/structure/prop/ice_colony/surveying_device{
+	dir = 4
+	},
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"Nm" = (
+/obj/structure/platform/strata{
+	dir = 4
+	},
+/obj/structure/platform/strata,
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"No" = (
+/obj/structure/inflatable,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Nq" = (
+/obj/structure/surface/table,
+/obj/item/dogtag,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Ns" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/flashlight/slime{
+	pixel_x = 8;
+	pixel_y = 12
+	},
+/obj/item/device/flashlight/slime{
+	pixel_x = 7;
+	pixel_y = -1
+	},
+/obj/item/paper/research_notes{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Nu" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Nz" = (
+/obj/item/tool/mop{
+	desc = "Unlock the power of Mop-Fu!";
+	force = 35;
+	pixel_x = -12;
+	pixel_y = 24
+	},
+/obj/item/reagent_container/glass/bucket/janibucket{
+	pixel_x = 4;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"NB" = (
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"NG" = (
+/turf/closed/shuttle/elevator/button/research,
+/area/shiva/interior/colony/research_hab)
+"NH" = (
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"NJ" = (
+/obj/structure/inflatable,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"NM" = (
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"NN" = (
+/obj/item/tool/screwdriver,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"NO" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"NV" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"NW" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"NX" = (
+/obj/structure/surface/table,
+/obj/item/circuitboard{
+	pixel_x = -3;
+	pixel_y = 18
+	},
+/obj/item/circuitboard{
+	pixel_x = 6;
+	pixel_y = 3
+	},
+/obj/item/tool/screwdriver{
+	pixel_y = 12
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Oa" = (
+/turf/closed/shuttle/elevator,
+/area/shiva/interior/colony/research_hab)
+"Od" = (
+/obj/structure/surface/rack,
+/obj/item/tool/shovel/snow,
+/obj/item/storage/belt/utility/full,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"Oh" = (
+/obj/structure/powerloader_wreckage,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"On" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Or" = (
+/obj/structure/platform/strata,
+/obj/structure/platform/strata{
+	dir = 4
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"Ou" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "lw_entr"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"OD" = (
+/obj/structure/prop/invuln/ice_prefab{
+	dir = 1
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"OL" = (
+/turf/closed/wall/shiva/prefabricated/red,
+/area/shiva/interior/oob)
+"OS" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"OV" = (
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Pc" = (
+/obj/structure/surface/table{
+	dir = 4;
+	flipped = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Pg" = (
+/obj/structure/prop/ice_colony/surveying_device,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Pm" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Pp" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	start_charge = 0
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"PA" = (
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"PL" = (
+/turf/open/auto_turf/ice/layer2,
+/area/shiva/interior/caves/cp_camp)
+"PM" = (
+/obj/item/paper/research_notes/grant,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"PV" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"PW" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowcorners"
+	},
+/area/shiva/interior/colony/research_hab)
+"PY" = (
+/obj/vehicle/train/cargo/trolley,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Qf" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp/green{
+	pixel_y = 7
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Qj" = (
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Qs" = (
+/obj/structure/prop/ice_colony/ground_wire,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Qu" = (
+/obj/structure/bed/roller,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Qx" = (
+/obj/effect/landmark/xeno_hive_spawn,
+/obj/effect/landmark/ert_spawns/groundside_xeno,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"QL" = (
+/obj/structure/inflatable/popped,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"QM" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 8;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 5;
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"QO" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"QQ" = (
+/obj/structure/closet/secure_closet/freezer/fridge,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"QT" = (
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"QU" = (
+/turf/open/auto_turf/snow/layer4,
+/area/shiva/interior/caves/research_caves)
+"QY" = (
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"QZ" = (
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Rc" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"Ro" = (
+/obj/item/tool/wrench,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"Rp" = (
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	pixel_y = 5
+	},
+/obj/structure/prop/ice_colony/dense/ice_tray{
+	dir = 5;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Rq" = (
+/obj/effect/decal/remains/xeno,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"RF" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/colony/research_hab)
+"RH" = (
+/obj/structure/prop/ice_colony/surveying_device/measuring_device{
+	dir = 8;
+	pixel_x = -6;
+	pixel_y = 13
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"RK" = (
+/obj/structure/prop/ice_colony/surveying_device/measuring_device,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"RP" = (
+/obj/item/trash/cigbutt/ucigbutt{
+	pixel_y = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"RT" = (
+/obj/structure/platform/strata{
+	dir = 8
+	},
+/obj/structure/platform/strata,
+/turf/open/gm/river,
+/area/shiva/interior/caves/left_spiders)
+"RU" = (
+/obj/structure/surface/table,
+/obj/structure/machinery/computer/cameras{
+	dir = 8;
+	pixel_y = 6
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"RV" = (
+/obj/item/lightstick/red/variant/planted,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"RY" = (
+/obj/structure/closet/secure_closet/medical3{
+	req_access = null
+	},
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/explosive/grenade/custom/cleaner,
+/obj/item/storage/pill_bottle/kelotane/skillless,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"RZ" = (
+/obj/structure/prop/invuln/ice_prefab/standalone/trim{
+	icon_state = "white_trim"
+	},
+/turf/closed/wall/shiva/ice,
+/area/shiva/exterior/research_alley)
+"Sc" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/multitool,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Sd" = (
+/obj/effect/landmark/monkey_spawn,
+/turf/open/auto_turf/snow/layer1,
+/area/shiva/interior/caves/cp_camp)
+"Sf" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Si" = (
+/obj/structure/surface/table,
+/obj/item/ashtray/plastic,
+/obj/item/trash/cigbutt/ucigbutt{
+	pixel_x = 5;
+	pixel_y = 12
+	},
+/obj/item/trash/cigbutt/ucigbutt,
+/obj/item/trash/cigbutt/cigarbutt{
+	pixel_x = 5;
+	pixel_y = 11
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Sk" = (
+/obj/structure/desertdam/decals/road_stop,
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "lw_entr"
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Sq" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"SD" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/item/weapon/gun/rifle/m41aMK1,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"SH" = (
+/obj/structure/inflatable,
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/research_caves)
+"SW" = (
+/obj/effect/landmark/monkey_spawn,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/cp_camp)
+"Tb" = (
+/obj/structure/pipes/vents,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Tk" = (
+/obj/structure/surface/table,
+/obj/item/clothing/mask/gas,
+/turf/open/floor/carpet,
+/area/shiva/interior/colony/research_hab)
+"Tl" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Tr" = (
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/interior/caves/research_caves)
+"Ts" = (
+/turf/closed/shuttle/elevator{
+	dir = 9
+	},
+/area/shiva/interior/colony/research_hab)
+"Tu" = (
+/obj/structure/surface/table,
+/obj/item/stock_parts/matter_bin{
+	pixel_x = -5;
+	pixel_y = 14
+	},
+/obj/item/ashtray/glass,
+/obj/item/trash/cigbutt,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Tx" = (
+/obj/item/stack/sheet/metal,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"TC" = (
+/turf/closed/shuttle/elevator{
+	dir = 1
+	},
+/area/shiva/interior/colony/research_hab)
+"TD" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"TF" = (
+/obj/vehicle/train/cargo/trolley,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"TJ" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"TL" = (
+/obj/structure/bed/chair/comfy/orange{
+	dir = 8
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"TR" = (
+/obj/structure/machinery/disposal,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"TW" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_18"
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"TY" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Ud" = (
+/obj/structure/girder,
+/turf/open/floor/shiva,
+/area/shiva/interior/caves/research_caves)
+"Ui" = (
+/turf/open/auto_turf/snow/layer4,
+/area/shiva/exterior/cp_s_research)
+"Us" = (
+/obj/structure/closet/crate/trashcart,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Uu" = (
+/obj/structure/surface/table,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"Ux" = (
+/obj/structure/prop/ice_colony/surveying_device/measuring_device{
+	dir = 8;
+	pixel_x = -6;
+	pixel_y = 13
+	},
+/turf/open/auto_turf/ice/layer0,
+/area/shiva/interior/caves/cp_camp)
+"Uy" = (
+/obj/structure/bed/chair/office/dark,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"UD" = (
+/obj/item/ammo_magazine/rifle/ap,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"UH" = (
+/turf/open/shuttle/elevator,
+/area/shiva/interior/colony/research_hab)
+"UP" = (
+/obj/structure/surface/table,
+/obj/item/device/binoculars/range{
+	pixel_x = 2;
+	pixel_y = 10
+	},
+/obj/item/device/flashlight/lamp/green{
+	pixel_x = -14;
+	pixel_y = 14
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"UU" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"UV" = (
+/obj/structure/closet/hydrant{
+	pixel_y = 32
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"Vi" = (
+/obj/structure/prop/invuln/ice_prefab/standalone,
+/turf/open/auto_turf/snow/layer2,
+/area/shiva/exterior/research_alley)
+"Vk" = (
+/obj/structure/surface/table,
+/obj/item/paper_bin{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/tool/pen/blue,
+/obj/item/storage/box/gloves{
+	pixel_x = 7;
+	pixel_y = 14
+	},
+/turf/open/floor/strata{
+	icon_state = "floor2"
+	},
+/area/shiva/interior/colony/research_hab)
+"Vt" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname{
+	dir = 1;
+	req_one_access = null
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"Vu" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Vx" = (
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"VI" = (
+/obj/effect/landmark/structure_spawner/setup/distress/xeno_weed_node,
+/turf/open/floor/shiva{
+	dir = 6;
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"VK" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/exterior/research_alley)
+"VO" = (
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"VV" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 8;
+	icon_state = "End"
+	},
+/obj/structure/ice/thin/indestructible{
+	dir = 8;
+	icon_state = "End"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"Wb" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/shiva{
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Wi" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Wj" = (
+/obj/effect/landmark/xeno_spawn,
+/obj/structure/machinery/light/double{
+	dir = 1;
+	pixel_y = 9
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Wr" = (
+/obj/structure/platform/strata,
+/obj/structure/platform/strata{
+	dir = 8
+	},
+/turf/open/gm/river,
+/area/shiva/interior/caves/cp_camp)
+"Wt" = (
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"WC" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"WJ" = (
+/obj/effect/spider/cocoon{
+	icon_state = "cocoon_large3"
+	},
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"WK" = (
+/obj/structure/surface/table,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/item/clipboard{
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"WM" = (
+/obj/structure/prop/invuln/dense/ice_tray{
+	dir = 10;
+	pixel_y = -9
+	},
+/obj/structure/prop/invuln/dense/ice_tray{
+	pixel_y = 10
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"WO" = (
+/obj/structure/surface/rack,
+/obj/item/storage/box/lightstick/red,
+/obj/item/storage/box/lightstick/red,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"WP" = (
+/obj/structure/bed/chair/comfy/beige{
+	dir = 1
+	},
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"WT" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/obj/structure/barricade/handrail/wire,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"WW" = (
+/obj/structure/surface/table,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"WY" = (
+/obj/structure/inflatable/popped,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/research_alley)
+"WZ" = (
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Straight"
+	},
+/obj/structure/ice/thin/indestructible{
+	dir = 4;
+	icon_state = "Straight"
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/ice/noweed,
+/area/shiva/interior/colony/research_hab)
+"Xa" = (
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"Xe" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Xp" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/paper_bin{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/tool/pen/blue,
+/obj/item/storage/box/gloves{
+	pixel_x = 7;
+	pixel_y = 14
+	},
+/turf/open/floor/shiva{
+	icon_state = "multi_tiles"
+	},
+/area/shiva/interior/colony/research_hab)
+"Xq" = (
+/obj/effect/landmark/queen_spawn,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Xu" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp{
+	pixel_y = 7
+	},
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Xy" = (
+/obj/structure/surface/rack,
+/obj/item/clothing/mask/gas,
+/turf/open/floor/shiva{
+	dir = 10;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"XB" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/caves/research_caves)
+"XF" = (
+/obj/structure/computerframe,
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "redfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"XM" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"XN" = (
+/obj/vehicle/train/cargo/engine,
+/turf/open/auto_turf/snow/layer0,
+/area/shiva/exterior/cp_s_research)
+"XO" = (
+/obj/structure/closet/radiation,
+/obj/effect/spawner/random/powercell,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"XS" = (
+/obj/structure/machinery/defenses/sentry/premade/dumb{
+	desc = "A deployable, semi-automated turret with AI targeting capabilities. Armed with an M30 Autocannon and a high-capacity drum magazine. This one's IFF system has been fried via acid damage, and it will open fire on any targets within range.";
+	name = "Damaged UA-577 Gauss Turret"
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/shiva/interior/colony/research_hab)
+"XX" = (
+/obj/structure/closet/crate,
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+"XY" = (
+/turf/open/floor/plating,
+/area/shiva/interior/caves/research_caves)
+"XZ" = (
+/obj/structure/surface/table,
+/obj/item/device/whistle,
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"Yp" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Yu" = (
+/obj/structure/platform/strata{
+	dir = 4
+	},
+/obj/structure/platform/strata,
+/turf/open/gm/river,
+/area/shiva/interior/caves/left_spiders)
+"Yx" = (
+/obj/structure/prop/invuln/ice_prefab/trim{
+	dir = 6
+	},
+/turf/closed/wall/shiva/ice,
+/area/shiva/interior/caves/cp_camp)
+"Yy" = (
+/turf/closed/wall/shiva/prefabricated/red,
+/area/shiva/interior/caves/research_caves)
+"YC" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/open/floor/shiva{
+	dir = 8;
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"YD" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/tech_supply,
+/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"YJ" = (
+/obj/item/weapon/twohanded/spear,
+/turf/open/floor/shiva{
+	dir = 4;
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"YZ" = (
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/exterior/cp_s_research)
+"Ze" = (
+/obj/structure/fence,
+/turf/open/auto_turf/snow/layer3,
+/area/shiva/exterior/research_alley)
+"Zf" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/research_caves)
+"Zi" = (
+/obj/item/stool,
+/turf/open/floor/shiva{
+	icon_state = "yellowfull"
+	},
+/area/shiva/interior/colony/research_hab)
+"Zr" = (
+/obj/structure/surface/table,
+/obj/item/clothing/gloves/latex,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Zu" = (
+/obj/item/device/motiondetector/hacked,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"Zw" = (
+/obj/effect/landmark/structure_spawner/xvx_hive/xeno_core,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ZC" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva{
+	icon_state = "purplefull"
+	},
+/area/shiva/interior/colony/research_hab)
+"ZE" = (
+/turf/open/shuttle/elevator/grating,
+/area/shiva/interior/colony/research_hab)
+"ZG" = (
+/obj/structure/surface/table,
+/obj/item/device/flashlight/lamp/green,
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/floor/shiva{
+	icon_state = "floor3"
+	},
+/area/shiva/interior/colony/research_hab)
+"ZH" = (
+/obj/structure/prop/invuln/ice_prefab/trim{
+	dir = 4
+	},
+/obj/structure/prop/invuln/ice_prefab/roof_greeble{
+	dir = 1
+	},
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/cp_camp)
+"ZJ" = (
+/obj/structure/closet/secure_closet/engineering_welding,
+/turf/open/floor/shiva{
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"ZP" = (
+/obj/structure/surface/table,
+/obj/effect/spawner/random/toolbox,
+/turf/open/floor/shiva{
+	dir = 1;
+	icon_state = "yellow"
+	},
+/area/shiva/interior/colony/research_hab)
+"ZS" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8;
+	layer = 2.991
+	},
+/obj/item/newspaper,
+/turf/open/floor/shiva,
+/area/shiva/interior/colony/research_hab)
+"ZW" = (
+/obj/effect/spider/cocoon,
+/turf/open/auto_turf/ice/layer1,
+/area/shiva/interior/caves/left_spiders)
+"ZY" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shiva/interior/colony/research_hab)
+
+(1,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(2,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+OL
+Fb
+Fb
+Fb
+Fb
+Ke
+Ke
+Ke
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(3,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+ae
+ae
+ae
+ae
+ae
+Ke
+Fb
+MC
+AW
+NO
+ow
+NO
+NO
+ow
+ks
+ve
+ve
+ks
+MC
+Fb
+Fb
+Fb
+Fb
+Fb
+fp
+li
+XF
+Fb
+Fb
+nP
+en
+dd
+JR
+Fb
+Fb
+mx
+mx
+mx
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(4,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+ae
+ae
+Aw
+Zi
+Aw
+Aw
+ae
+Fb
+Fb
+fP
+vb
+ye
+ow
+ye
+vb
+fP
+ow
+ow
+ow
+ow
+ow
+UU
+Fb
+Fb
+Dk
+Dk
+NO
+GP
+NO
+NO
+Dk
+NO
+NO
+GP
+NO
+Dk
+NO
+NO
+Dk
+mx
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(5,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+Mm
+mx
+Zi
+FN
+Zr
+Zi
+ae
+Fb
+Fb
+rF
+pA
+Hq
+ow
+fn
+NO
+rF
+Qf
+yb
+sZ
+Qf
+ow
+UU
+Fb
+Fb
+Dk
+mx
+du
+du
+du
+du
+mx
+du
+du
+du
+du
+mx
+du
+mx
+NM
+mx
+Fb
+wQ
+wQ
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(6,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+hk
+mx
+Aw
+rP
+gi
+Aw
+Bf
+mx
+ow
+fP
+rF
+OV
+ow
+OV
+rF
+fP
+ks
+ve
+ve
+Du
+ow
+Fb
+Fb
+li
+NM
+FJ
+Dk
+NO
+NO
+NO
+Dk
+NO
+NO
+NO
+NO
+Dk
+Dk
+FJ
+NM
+mx
+cd
+aV
+wQ
+RF
+Ke
+Ke
+Ke
+Ke
+"}
+(7,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+Rp
+mx
+Aw
+mx
+DQ
+Aw
+Bf
+mx
+ow
+Bf
+mx
+mx
+Bf
+mx
+mx
+Bf
+ow
+ow
+ow
+ow
+ow
+Wb
+Fb
+XF
+NM
+FJ
+NM
+Fb
+Fb
+Fb
+Fb
+Bf
+ow
+cz
+ow
+Bf
+Dk
+FJ
+Dk
+mx
+cd
+RF
+RF
+aV
+RF
+Ke
+Ke
+Ke
+"}
+(8,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+ae
+mx
+Aw
+mx
+mx
+Aw
+Bf
+lt
+ow
+Bf
+mx
+mx
+CF
+mx
+mx
+Bf
+ow
+ow
+ow
+ow
+ow
+oW
+Fb
+li
+nY
+FJ
+NM
+Fb
+Bx
+xw
+Bf
+NM
+NM
+Oh
+NM
+ow
+NM
+FJ
+NM
+mx
+RF
+RF
+RF
+wQ
+wQ
+Ke
+Ke
+Ke
+"}
+(9,1,1) = {"
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+ae
+sf
+mx
+Aw
+DQ
+mx
+Aw
+Bf
+mx
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ml
+ow
+ow
+ZS
+IZ
+Bf
+Fb
+Fb
+Fb
+Bf
+Bf
+Bf
+Fb
+JI
+Ng
+Bf
+RF
+Ro
+RF
+zh
+RF
+NM
+FJ
+NM
+mx
+mx
+Do
+Fb
+wQ
+aV
+RF
+Ke
+Ke
+"}
+(10,1,1) = {"
+Ke
+Ke
+uD
+uD
+uD
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+mX
+Ke
+Ke
+ae
+tm
+mx
+Zi
+vx
+mj
+Aw
+Bf
+qf
+Bf
+ae
+LZ
+LZ
+LZ
+Fb
+Gf
+Gf
+Fb
+Fb
+Fq
+za
+FJ
+Fb
+Fb
+Fb
+ow
+ow
+ow
+Fb
+xm
+Bf
+Bf
+uI
+sR
+jZ
+VV
+RF
+NM
+FJ
+NM
+mx
+RF
+RF
+Fb
+RF
+wQ
+aV
+Ke
+Ke
+"}
+(11,1,1) = {"
+Ke
+ce
+Im
+Im
+EV
+uD
+uD
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+DH
+Ke
+Ke
+Ke
+ae
+cW
+mx
+Aw
+Nq
+pq
+Zi
+wz
+mx
+mx
+LZ
+pL
+wS
+wS
+LZ
+mx
+ow
+Fb
+Fb
+mx
+IZ
+FJ
+zq
+uw
+Eb
+Bf
+Bf
+Bf
+Fb
+mi
+Bf
+Bf
+ES
+zQ
+bJ
+WZ
+RF
+NM
+FJ
+NM
+RF
+mx
+mx
+RF
+RF
+wQ
+aV
+Ke
+Ke
+"}
+(12,1,1) = {"
+Ke
+ce
+Im
+lE
+DH
+bY
+uD
+Ke
+Ke
+Ke
+lE
+DH
+lE
+DH
+lE
+Ke
+Ke
+Ke
+ae
+ae
+ae
+Aw
+Aw
+Zi
+Aw
+Bf
+mx
+mx
+LZ
+vL
+wS
+wS
+LZ
+FJ
+Bf
+Pm
+Fb
+Fq
+za
+FJ
+Fl
+DA
+mx
+FJ
+mx
+FJ
+LZ
+JP
+pI
+Bf
+rw
+nk
+mk
+Ms
+RF
+NM
+FJ
+NM
+mx
+RF
+mx
+RF
+RF
+RF
+aV
+Ke
+Ke
+"}
+(13,1,1) = {"
+qj
+Im
+bY
+DH
+DH
+lE
+DH
+lE
+lE
+tw
+DH
+lE
+EV
+lE
+DH
+yI
+nl
+nl
+nl
+nl
+nl
+Bf
+Bf
+Bf
+Bf
+Bf
+mx
+mx
+ae
+Vk
+wS
+wS
+LZ
+FJ
+ow
+lu
+Fb
+mx
+Fq
+Bf
+zq
+Xu
+FJ
+mx
+FJ
+mx
+LZ
+ZG
+NX
+Bf
+RF
+RF
+RF
+RF
+RF
+NM
+FJ
+VI
+me
+Vx
+RF
+Fb
+RF
+RF
+aV
+Ke
+Ke
+"}
+(14,1,1) = {"
+qj
+Im
+DH
+uD
+uD
+DH
+lE
+Im
+lE
+tw
+DH
+lE
+DH
+lE
+DH
+yI
+nl
+Qj
+DZ
+Qj
+du
+mx
+zu
+mx
+du
+ae
+ae
+ae
+ae
+ae
+Aw
+Aw
+LZ
+FJ
+Bf
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+mn
+mx
+FJ
+mx
+FJ
+Fb
+Fb
+Fb
+Bf
+NM
+NM
+NM
+NM
+ow
+NM
+FJ
+aF
+mx
+cq
+RF
+Fb
+RF
+RF
+aV
+Ke
+Ke
+"}
+(15,1,1) = {"
+bY
+lE
+uD
+sH
+sH
+uD
+DH
+DH
+uD
+sH
+sH
+sH
+sH
+ZW
+he
+yI
+nl
+Wj
+Zw
+me
+mx
+FJ
+zu
+FJ
+mx
+ae
+dy
+Ex
+CW
+ae
+Aw
+Aw
+Fb
+NH
+ow
+Us
+Fb
+lu
+Pm
+Fb
+Fb
+Bf
+Bf
+Bf
+Bf
+Bf
+Fb
+mx
+ow
+ow
+Bf
+ow
+Bf
+ow
+Bf
+Dk
+FJ
+VI
+gv
+Vx
+mx
+mx
+RF
+RF
+wQ
+Ke
+Ke
+"}
+(16,1,1) = {"
+DH
+lE
+Ku
+RT
+sH
+DH
+Im
+lE
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+nl
+Qj
+DZ
+Qj
+du
+mx
+zu
+mx
+BC
+jA
+mr
+rO
+mr
+Aw
+pj
+Aw
+Vt
+FJ
+ow
+ow
+Bf
+ow
+Bf
+ow
+bZ
+mx
+Xa
+Xa
+Xa
+Bf
+ow
+Bf
+FJ
+mx
+FJ
+mx
+FJ
+mx
+FJ
+mx
+FJ
+NM
+Qx
+mx
+mx
+RF
+RF
+wQ
+aV
+Ke
+Ke
+"}
+(17,1,1) = {"
+uD
+DH
+wl
+Yu
+he
+DH
+lE
+ZW
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+nl
+mx
+Qx
+mx
+mx
+FJ
+zu
+FJ
+FQ
+xN
+wS
+wS
+wS
+pb
+ys
+Aw
+Fb
+mx
+du
+vf
+du
+du
+du
+mx
+bZ
+mx
+Xa
+Xa
+Xa
+Bf
+ow
+Bf
+FJ
+mx
+FJ
+mx
+FJ
+mx
+FJ
+mx
+FJ
+NM
+Xq
+RF
+RF
+mx
+RF
+wQ
+RF
+Ke
+Ke
+"}
+(18,1,1) = {"
+lE
+DH
+qj
+he
+DH
+lE
+Im
+Lt
+Ku
+RT
+sH
+sH
+sH
+sH
+sH
+sH
+nl
+hd
+mx
+mx
+mx
+FJ
+zu
+FJ
+FQ
+yn
+wS
+zF
+BJ
+Aw
+Bf
+Aw
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Fb
+Bf
+Bf
+Bf
+Bf
+Bf
+Fb
+mx
+ow
+ow
+Bf
+ow
+Bf
+ow
+Bf
+Dk
+FJ
+VI
+me
+Vx
+RF
+mx
+RF
+wQ
+Ke
+Ke
+Ke
+"}
+(19,1,1) = {"
+DH
+uD
+uD
+DH
+DE
+uD
+Im
+bY
+wl
+Yu
+sH
+sH
+sH
+sH
+sH
+sH
+nl
+mx
+Xq
+mx
+mx
+FJ
+zu
+FJ
+mx
+ae
+wS
+wS
+wS
+Aw
+hg
+WP
+Fb
+qk
+qt
+qc
+vI
+BK
+Fb
+Fb
+Fb
+NH
+mx
+FJ
+mx
+mx
+Fb
+Fb
+Fb
+Bf
+NM
+NM
+NM
+NM
+ow
+NM
+FJ
+aF
+Zw
+cq
+RF
+Fb
+RF
+wQ
+Ke
+Ke
+Ke
+"}
+(20,1,1) = {"
+lE
+Im
+DH
+DH
+uD
+DH
+ce
+Im
+ZW
+sH
+sH
+sH
+sH
+uD
+uD
+sH
+nl
+Vx
+me
+Vx
+mx
+FJ
+zu
+FJ
+mx
+Vt
+wS
+wS
+wS
+Aw
+xl
+Aw
+Vt
+ow
+Xe
+Bf
+Bf
+BK
+Fb
+Fb
+Fb
+Bf
+Bf
+Bf
+Bf
+Bf
+Fb
+Bx
+si
+Bf
+RF
+RF
+RF
+RF
+RF
+NM
+FJ
+VI
+me
+Vx
+mx
+Fb
+wQ
+RF
+Ke
+Ke
+Ke
+"}
+(21,1,1) = {"
+sH
+sH
+Ij
+DH
+uD
+uD
+DH
+lE
+Lt
+sH
+sH
+lE
+lE
+Im
+DH
+sH
+nl
+Wj
+mx
+me
+mx
+FJ
+zu
+FJ
+mx
+ae
+bz
+Hf
+Tk
+ae
+Aw
+Aw
+Fb
+ow
+Bf
+Bf
+BK
+Fb
+Fb
+tQ
+FJ
+mx
+FJ
+mx
+Bf
+Fb
+Fb
+ee
+Ng
+Bf
+uI
+sR
+jZ
+VV
+RF
+NM
+FJ
+NM
+RF
+Do
+Fb
+Fb
+wQ
+Ke
+Ke
+Ke
+Ke
+"}
+(22,1,1) = {"
+sH
+Ku
+RT
+fw
+uD
+DH
+lE
+Im
+Im
+Lt
+tw
+Im
+Im
+bY
+DH
+CK
+nl
+Vx
+me
+Vx
+mx
+FJ
+zu
+FJ
+ae
+ae
+ae
+ae
+ae
+ae
+ae
+ae
+Fb
+hQ
+Bf
+ow
+Fb
+Fb
+CO
+Bf
+Bf
+Bf
+Bf
+Tl
+iy
+Yy
+Fb
+WK
+Bf
+Bf
+ES
+ta
+rH
+WZ
+RF
+NM
+FJ
+Dk
+mx
+RF
+RF
+mx
+RF
+Ke
+Ke
+cm
+Ke
+"}
+(23,1,1) = {"
+sH
+wl
+Yu
+Lt
+Im
+uD
+DH
+uD
+DH
+bY
+tw
+lE
+lE
+DH
+lE
+CK
+nl
+nl
+nl
+nl
+nl
+FJ
+zu
+FJ
+Ce
+gr
+xg
+Uu
+Uu
+Lz
+ae
+ae
+dp
+Dt
+ow
+ow
+An
+mx
+FJ
+mx
+FJ
+vN
+Bf
+Fb
+Yy
+Yy
+Fb
+ng
+Bf
+Bf
+rw
+nk
+mk
+Ms
+RF
+NM
+FJ
+Dk
+Dk
+Do
+RF
+wQ
+wQ
+Ke
+Ke
+Ke
+Ke
+"}
+(24,1,1) = {"
+sH
+sH
+sH
+WJ
+lE
+Im
+DE
+lE
+uD
+DH
+tw
+lE
+EV
+lE
+DH
+CK
+CK
+CK
+CK
+sH
+ae
+FJ
+zu
+FJ
+lX
+mx
+mx
+mx
+mx
+PW
+Lz
+ae
+WW
+RU
+Fb
+Fb
+Fb
+Bf
+Bf
+Bf
+Bf
+Tl
+Bf
+Yy
+uO
+uO
+Fb
+eh
+pI
+Bf
+RF
+RF
+RF
+RF
+RF
+NM
+mx
+mx
+NM
+Fb
+wQ
+wQ
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(25,1,1) = {"
+sH
+sH
+sH
+Ku
+RT
+lE
+Im
+DH
+DH
+lE
+tw
+DH
+lE
+DH
+lE
+DH
+DH
+DH
+DH
+sH
+ae
+FJ
+zu
+FJ
+rr
+mx
+Vu
+HG
+mx
+mx
+Hu
+ae
+ae
+ae
+ae
+ae
+mx
+RF
+mx
+mx
+vN
+Fb
+Yy
+Yy
+uO
+uO
+Fb
+ZG
+zY
+Bf
+NM
+NM
+NM
+NM
+ow
+Dk
+Dk
+FJ
+NM
+Fb
+RF
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(26,1,1) = {"
+sH
+sH
+sH
+wl
+Yu
+DH
+bY
+DH
+lE
+DH
+tw
+lE
+DH
+bY
+GY
+bY
+lE
+sH
+sH
+sH
+ae
+NH
+zu
+FJ
+Lq
+iX
+GM
+LO
+LO
+Dv
+Wt
+ae
+ae
+ae
+ae
+Bf
+Bf
+Bf
+Bf
+vN
+RF
+uO
+uO
+uO
+uO
+uO
+Fb
+Fb
+Fb
+Bf
+Bf
+ow
+Bf
+Nu
+Bf
+mx
+NM
+FJ
+NM
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(27,1,1) = {"
+sH
+sH
+sH
+sH
+sH
+bY
+DH
+lE
+DH
+lE
+sH
+Dz
+bY
+Im
+ce
+sH
+sH
+sH
+sH
+sH
+ae
+FJ
+zu
+FJ
+ae
+ae
+Ix
+ae
+ae
+gY
+PW
+Xy
+ae
+ae
+mx
+RF
+mx
+vN
+RF
+RF
+Yy
+bq
+uO
+uO
+uO
+uO
+uO
+uO
+Fb
+Bf
+Bf
+Fb
+Fb
+Fb
+Fb
+Fb
+NM
+FJ
+NM
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(28,1,1) = {"
+sH
+sH
+sH
+sH
+sH
+Im
+lE
+lE
+sH
+sH
+sH
+qj
+lE
+lE
+sH
+sH
+ba
+ba
+ba
+ba
+ba
+FJ
+zu
+mx
+du
+du
+xM
+mx
+LZ
+Cw
+mx
+JT
+ae
+Bf
+vN
+Bf
+Bf
+Bf
+vN
+bq
+bq
+uO
+uO
+bq
+iB
+uO
+uO
+uO
+Fb
+Bf
+Bf
+Fb
+Fb
+Fb
+Fb
+Fb
+ow
+ow
+ow
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(29,1,1) = {"
+XM
+XM
+sH
+sH
+lE
+bY
+DH
+lE
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+ba
+uF
+uF
+XX
+ba
+FJ
+zu
+zu
+zu
+zu
+YC
+FJ
+LZ
+zD
+LO
+gb
+ae
+mx
+mx
+mx
+mx
+RF
+Yy
+XY
+bq
+uO
+bq
+bq
+bq
+bq
+bq
+iB
+Fb
+Bf
+Bf
+Fb
+Fb
+Fb
+Fb
+Fb
+NM
+FJ
+NM
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(30,1,1) = {"
+XM
+bG
+XM
+sH
+tw
+tw
+tw
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+sH
+ba
+vN
+vN
+vN
+Vt
+mx
+du
+du
+mx
+zu
+YC
+FJ
+ae
+ae
+ae
+ae
+ae
+Bf
+Bf
+vN
+Bf
+XY
+bq
+bq
+xP
+xP
+xP
+bq
+iB
+iB
+xP
+xP
+mL
+XY
+XY
+uO
+uO
+uO
+uO
+Fb
+EX
+Fv
+EX
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(31,1,1) = {"
+LI
+LI
+XM
+tI
+XM
+XM
+eB
+rV
+rV
+rV
+nl
+sH
+sH
+sd
+sd
+sH
+ba
+vN
+vN
+ba
+ba
+ba
+ba
+ba
+CE
+zu
+YC
+FJ
+mx
+mx
+Hp
+mx
+mx
+mx
+mx
+mx
+mx
+bq
+bq
+iB
+xP
+bq
+bq
+bq
+bq
+bq
+xP
+xP
+QL
+XY
+iB
+Lj
+uO
+uO
+uO
+Fb
+NM
+FJ
+NM
+Fb
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(32,1,1) = {"
+LI
+LI
+XM
+lB
+lB
+RK
+XM
+rV
+rV
+rV
+nl
+sH
+Cr
+Da
+Da
+ba
+ba
+vN
+vN
+ba
+by
+wF
+EW
+ba
+Aw
+Aw
+nJ
+Aw
+Aw
+Aw
+Aw
+Aw
+Aw
+Bf
+Bf
+vN
+RF
+XY
+bq
+bq
+iB
+bq
+bq
+xP
+xP
+bq
+bq
+CD
+kE
+bq
+bq
+bq
+uO
+uO
+uO
+Yy
+XY
+XY
+Bb
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(33,1,1) = {"
+XM
+XM
+LI
+LI
+lB
+XM
+tE
+NB
+NB
+rV
+nl
+QQ
+uz
+uz
+Da
+om
+vN
+vN
+vN
+ba
+by
+vN
+vN
+bA
+Aw
+FJ
+nJ
+FJ
+FJ
+FJ
+Aw
+FJ
+Wi
+mx
+RF
+mx
+vN
+bq
+iB
+bq
+iB
+iB
+iB
+xP
+bq
+xP
+xP
+bq
+kE
+xP
+bq
+CD
+uO
+uO
+uO
+Yy
+bq
+Bb
+XY
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(34,1,1) = {"
+XM
+XM
+jH
+LI
+LI
+lB
+XM
+XM
+NB
+XM
+nl
+aA
+uz
+uz
+Da
+vN
+om
+vN
+vN
+bA
+pm
+vN
+cu
+ba
+Aw
+Bf
+nJ
+Bf
+Bf
+Bf
+Aw
+oX
+Aw
+mx
+mx
+RF
+ae
+uO
+uO
+uO
+iB
+iB
+iB
+iB
+bq
+bq
+bq
+bq
+SH
+SH
+No
+uO
+uO
+uO
+uO
+Ud
+bq
+XY
+Bb
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(35,1,1) = {"
+XM
+XM
+XM
+bG
+LI
+LI
+lB
+XM
+NB
+XM
+nl
+Ld
+uz
+uz
+Da
+ba
+ba
+vN
+vN
+ba
+vN
+vN
+vN
+ba
+TW
+mx
+GM
+jb
+RP
+AI
+mx
+mx
+Aw
+ae
+ae
+ae
+ae
+ae
+ae
+uO
+uO
+uO
+bq
+bq
+bq
+xP
+iB
+iB
+bq
+iB
+iB
+uO
+uO
+uO
+uO
+uO
+bq
+Lj
+bq
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(36,1,1) = {"
+XM
+LI
+XM
+LI
+LI
+SW
+LI
+em
+XM
+XM
+nl
+oV
+wV
+iD
+lN
+lN
+ba
+vN
+vN
+ba
+Bz
+ln
+ln
+ba
+Aw
+Bf
+nJ
+Tu
+RP
+iK
+MJ
+Bf
+Aw
+ae
+lj
+LS
+Av
+pJ
+ae
+uO
+uO
+uO
+uO
+uO
+bq
+xP
+iB
+iB
+xP
+bq
+bq
+Zf
+uO
+uO
+Lj
+Qs
+gJ
+sP
+gJ
+nS
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(37,1,1) = {"
+LI
+LI
+LI
+LI
+LI
+jH
+LI
+lB
+XM
+rV
+nl
+lN
+lN
+wt
+lN
+lN
+ba
+vN
+vN
+ba
+ba
+ba
+ba
+ba
+Aw
+FJ
+Uy
+KT
+hH
+hg
+MJ
+FJ
+Aw
+LZ
+oB
+mx
+mx
+Wt
+ae
+uO
+uO
+uO
+uO
+bq
+bq
+bq
+xP
+xP
+xP
+bq
+bq
+bq
+uO
+Lj
+bq
+iB
+xP
+bq
+bq
+uO
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(38,1,1) = {"
+LI
+XM
+XM
+XM
+LI
+jH
+XM
+XM
+rV
+rV
+nl
+lN
+lN
+lN
+lN
+lN
+ba
+om
+vN
+vN
+vN
+vN
+ba
+yR
+Aw
+FJ
+nJ
+yl
+Xa
+yl
+Aw
+FJ
+Aw
+LZ
+YD
+mx
+mx
+bK
+ae
+uO
+uO
+uO
+uO
+bq
+bq
+bq
+iB
+bq
+bq
+xP
+bq
+bq
+uO
+iB
+bq
+bq
+xP
+bq
+uO
+uO
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(39,1,1) = {"
+LI
+LI
+XM
+LI
+LI
+lB
+XM
+rV
+rV
+rV
+lN
+lN
+lN
+ba
+ba
+ba
+ba
+vN
+dh
+vN
+vN
+vN
+Vt
+mx
+Aw
+CB
+nJ
+jF
+yz
+En
+Aw
+Bf
+Aw
+LZ
+GA
+mx
+mx
+Ia
+ae
+uO
+uO
+uO
+uO
+bq
+bq
+bq
+bq
+bq
+bq
+bq
+xP
+xP
+bq
+iB
+bq
+xP
+xP
+bq
+uO
+uO
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(40,1,1) = {"
+LI
+Cu
+rV
+XM
+jH
+lB
+XM
+rV
+XM
+XM
+lN
+lN
+lN
+ba
+vN
+vN
+vN
+dh
+vN
+gO
+ba
+ba
+ba
+ba
+ea
+FJ
+nJ
+oK
+EH
+fr
+Aw
+FJ
+fg
+ae
+GA
+mx
+mx
+JU
+ae
+uO
+uO
+uO
+bq
+iB
+bq
+bq
+uO
+bq
+iB
+bq
+xP
+xP
+xP
+bq
+bq
+xP
+xP
+XY
+uO
+er
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(41,1,1) = {"
+XM
+wT
+rV
+XM
+LI
+lB
+XM
+tE
+NB
+NB
+XM
+lN
+lN
+ba
+vN
+KM
+vN
+vN
+om
+XX
+ba
+Rq
+ba
+GJ
+Aw
+UD
+Qu
+qI
+rh
+LN
+Aw
+FJ
+Aw
+Ch
+mx
+mx
+mx
+Wt
+ae
+uO
+uO
+uO
+iB
+bq
+bq
+bq
+uO
+bq
+bq
+bq
+bq
+bq
+bq
+bq
+xP
+bq
+bq
+XY
+XY
+er
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(42,1,1) = {"
+PL
+rV
+rV
+rV
+LI
+LI
+lB
+tE
+XM
+XM
+NB
+lN
+lN
+ba
+vN
+ba
+ba
+ba
+ba
+ba
+ba
+vN
+ba
+RY
+Aw
+Bf
+nJ
+yl
+Xa
+yl
+Aw
+Bf
+fg
+ae
+BA
+mx
+mx
+vZ
+ae
+uO
+uO
+uO
+iB
+bq
+bq
+uO
+uO
+bq
+bq
+xP
+xP
+bq
+bq
+bq
+xP
+bq
+XY
+bq
+XY
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(43,1,1) = {"
+rV
+rV
+rV
+XM
+XM
+jH
+LI
+yi
+lB
+XM
+XM
+rV
+rV
+ba
+cS
+ba
+ZC
+ZC
+ba
+ba
+ba
+in
+ba
+mG
+Aw
+FJ
+Uy
+Si
+mx
+qL
+Aw
+FJ
+Aw
+ae
+ZP
+mx
+mx
+WO
+ae
+ae
+ae
+uO
+bq
+bq
+bq
+uO
+uO
+uO
+bq
+xP
+bq
+xP
+bq
+iB
+uO
+Yy
+XY
+XY
+bq
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(44,1,1) = {"
+PL
+rV
+XM
+LI
+LI
+LI
+LI
+jH
+lB
+XM
+PL
+rV
+rV
+NB
+RF
+yd
+ze
+ze
+yd
+TR
+ba
+Rq
+ba
+pN
+Aw
+FJ
+nJ
+UP
+mx
+Fk
+Wi
+FJ
+Aw
+LZ
+GA
+mx
+mx
+PW
+xg
+fu
+ae
+uO
+bq
+xP
+xP
+bq
+uO
+uO
+uO
+xP
+xP
+xP
+bq
+iB
+uO
+er
+Jn
+Jn
+Jn
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(45,1,1) = {"
+XM
+XM
+LI
+LI
+LI
+LI
+LI
+LI
+Sd
+XM
+PL
+rV
+rV
+PL
+yd
+RF
+RF
+yd
+RF
+Jh
+ba
+ba
+ba
+ba
+ea
+Bf
+nJ
+bN
+mx
+zo
+Aw
+oX
+Aw
+LZ
+GA
+xg
+LO
+LO
+mx
+ZJ
+ae
+ae
+pi
+xP
+xP
+bq
+bq
+uO
+bq
+bq
+xP
+bq
+bq
+uO
+uO
+Yy
+Jn
+Jn
+Jn
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(46,1,1) = {"
+LI
+LI
+LI
+XM
+IL
+XM
+XM
+lB
+lB
+XM
+XM
+rV
+rV
+PL
+aV
+yd
+yd
+vG
+yd
+Jh
+ba
+yF
+yF
+ba
+TW
+mx
+GM
+mx
+mx
+aL
+mx
+mz
+Aw
+LZ
+GA
+LO
+xg
+xg
+mx
+Wt
+Ch
+vN
+bq
+bq
+bq
+bq
+bq
+bq
+bq
+bq
+xP
+bq
+bq
+bq
+uO
+Yy
+xP
+bq
+iB
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(47,1,1) = {"
+XM
+XM
+XM
+XM
+XM
+tE
+XM
+XM
+XM
+XM
+PL
+rV
+rV
+PL
+yd
+aV
+yd
+RF
+RF
+tb
+QT
+du
+du
+QT
+Aw
+Bf
+nJ
+Bf
+Bf
+Bf
+Aw
+Bf
+Aw
+LZ
+GA
+mx
+mx
+mx
+kx
+wx
+ae
+ae
+uO
+uO
+uO
+LE
+LE
+LE
+bq
+bq
+bq
+xP
+bq
+bq
+bq
+bq
+xP
+iB
+uO
+uO
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(48,1,1) = {"
+XM
+rV
+rV
+rV
+rV
+tE
+rV
+XM
+NB
+XM
+rV
+rV
+rV
+XM
+RF
+RF
+CN
+yd
+yd
+RF
+QT
+du
+du
+QT
+Aw
+FJ
+dL
+QO
+QO
+QO
+HS
+FJ
+Wi
+ae
+zt
+LF
+iT
+Fa
+kp
+ae
+ae
+wY
+wY
+VK
+ja
+bq
+LE
+LE
+LE
+bq
+XY
+xP
+xP
+NW
+xP
+xP
+uO
+uO
+uO
+uO
+Yy
+Yy
+Yy
+Yy
+Yy
+Yy
+Ke
+"}
+(49,1,1) = {"
+XM
+rV
+rV
+rV
+rV
+rV
+rV
+PL
+Ep
+XM
+rV
+rV
+NB
+NB
+RF
+yd
+yd
+RF
+CN
+tb
+ae
+yF
+yF
+ae
+TW
+Aw
+nJ
+Aw
+Aw
+Aw
+nJ
+Wi
+Aw
+ae
+MP
+ae
+ae
+ae
+ae
+ae
+ae
+wY
+VK
+ja
+yj
+LE
+LE
+LE
+bq
+LE
+bq
+xP
+xP
+bq
+uO
+uO
+uO
+uO
+uO
+uO
+XY
+XY
+XY
+XY
+pT
+Yy
+Ke
+"}
+(50,1,1) = {"
+XM
+rV
+rV
+rV
+rV
+rV
+rV
+PL
+PL
+rV
+lN
+lN
+ba
+ba
+ba
+Do
+yd
+vG
+yd
+RF
+ae
+ae
+ae
+ae
+ae
+ae
+vj
+Ns
+yu
+ae
+kc
+di
+ae
+ae
+ae
+ae
+ae
+ae
+ae
+ae
+ae
+wY
+ja
+VK
+pG
+bq
+bq
+bq
+uO
+LE
+bq
+bq
+bq
+uO
+uO
+uO
+uO
+uO
+bq
+Iz
+XY
+bq
+XY
+XY
+pT
+Yy
+Ke
+"}
+(51,1,1) = {"
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+ba
+ba
+ba
+zw
+IQ
+XO
+RF
+Bu
+mx
+Tx
+QT
+QT
+ae
+uN
+MI
+du
+jQ
+du
+Fi
+LZ
+GM
+mz
+ae
+ae
+wY
+wY
+wY
+wY
+wY
+wY
+wY
+wY
+NJ
+KB
+pG
+LE
+bq
+uO
+uO
+LE
+LE
+xP
+uO
+uO
+uO
+uO
+uO
+iB
+xP
+Yy
+Yy
+Yy
+XY
+XY
+XY
+Yy
+Ke
+"}
+(52,1,1) = {"
+rV
+rV
+Yx
+CT
+kV
+rV
+rV
+rV
+rV
+rV
+ba
+ba
+EM
+QZ
+mx
+mx
+On
+QZ
+Do
+Bf
+du
+tN
+ae
+uN
+FJ
+uN
+Tb
+uN
+FJ
+LZ
+qC
+mx
+ae
+ae
+wY
+wY
+wY
+VK
+VK
+VO
+ja
+VO
+kP
+iQ
+pG
+Tr
+LE
+bq
+bq
+LE
+LE
+uO
+uO
+uO
+uO
+iB
+bq
+iB
+xP
+xP
+Yy
+Yy
+XY
+XY
+ij
+Yy
+Ke
+"}
+(53,1,1) = {"
+rV
+rV
+Yx
+vU
+kV
+rV
+rV
+rV
+rV
+rV
+ba
+ba
+KN
+mx
+On
+mx
+On
+QZ
+Do
+Bf
+du
+Bf
+ae
+uN
+FJ
+uN
+PM
+uN
+FJ
+ZY
+GM
+mx
+ae
+ae
+wY
+wY
+ja
+VO
+ja
+ja
+ja
+VO
+br
+LB
+Ar
+LE
+LE
+LE
+bq
+bq
+LE
+uO
+uO
+uO
+iB
+iB
+bq
+Yy
+xP
+xP
+Yy
+Yy
+XY
+XY
+pT
+Yy
+Ke
+"}
+(54,1,1) = {"
+rV
+rV
+Yx
+CT
+kV
+XM
+XM
+XM
+NB
+rV
+nl
+nl
+QZ
+Bu
+Kw
+zw
+QZ
+eo
+ae
+QT
+QT
+QT
+ae
+uN
+Bf
+du
+Bf
+du
+Aa
+ae
+GM
+ei
+ae
+ae
+xe
+id
+Vi
+lf
+VO
+VO
+bE
+iQ
+iQ
+LB
+Ar
+LE
+bq
+bq
+LE
+LE
+uO
+uO
+uO
+iB
+xP
+xP
+bq
+Yy
+xP
+xP
+Yy
+Yy
+XY
+XY
+Yy
+Yy
+Ke
+"}
+(55,1,1) = {"
+rV
+rV
+Yx
+vU
+kV
+XM
+NB
+XM
+XM
+XM
+nl
+ot
+YJ
+vM
+ae
+ae
+ff
+ae
+ae
+Bf
+du
+Bf
+ae
+ae
+iw
+LZ
+LZ
+ae
+ae
+ae
+TJ
+Xa
+ae
+ae
+wY
+VO
+iQ
+Hg
+ja
+VO
+VO
+VO
+pG
+WY
+pG
+bq
+QU
+QU
+QU
+uO
+uO
+uO
+Yy
+iB
+xP
+xP
+XY
+bq
+xP
+xP
+Yy
+Yy
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(56,1,1) = {"
+rV
+rV
+Yx
+CT
+wI
+XM
+NB
+NB
+XM
+XM
+nl
+QY
+Zu
+IS
+LZ
+mx
+mx
+mx
+mx
+mx
+mx
+mx
+TY
+Bf
+mx
+mx
+mx
+ae
+ae
+CI
+GM
+mx
+ae
+ae
+wY
+jj
+VO
+VO
+VO
+VO
+iQ
+VO
+pG
+DC
+pG
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+Yy
+iB
+xP
+iB
+iB
+bq
+xP
+Yy
+Yy
+Yy
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(57,1,1) = {"
+rV
+rV
+ZH
+Dl
+OD
+XM
+XM
+XM
+NB
+XM
+nl
+EK
+Ln
+vM
+LZ
+mx
+mx
+mx
+mx
+dU
+mx
+mx
+BG
+Bf
+Bf
+Bf
+mx
+ae
+ae
+HP
+GM
+mx
+ae
+ae
+RZ
+VO
+uB
+lf
+pG
+pG
+iQ
+pG
+pG
+NJ
+WC
+uO
+Yy
+er
+Yy
+Yy
+Yy
+Yy
+Yy
+iB
+xP
+iB
+iB
+bq
+xP
+Yy
+Yy
+Yy
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(58,1,1) = {"
+PL
+XM
+XM
+XM
+NB
+XM
+NB
+XM
+XM
+NB
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+mx
+mx
+mx
+dU
+Lw
+ae
+NV
+ae
+Bf
+mx
+ae
+ae
+PA
+sL
+wn
+Kq
+Kq
+ed
+vD
+wk
+mu
+DJ
+DJ
+wk
+DJ
+DJ
+XB
+XB
+XB
+aE
+Mi
+XY
+XY
+XY
+XY
+XY
+iB
+xP
+bq
+XY
+bq
+er
+Yy
+Yy
+Yy
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(59,1,1) = {"
+XM
+NB
+NB
+XM
+XM
+af
+XM
+NB
+NB
+XM
+nl
+Ts
+Oa
+Oa
+Oa
+aK
+nl
+ua
+TD
+dc
+SD
+TD
+TD
+Yp
+TY
+Bf
+mx
+CI
+ae
+ae
+Xa
+Xa
+ae
+ae
+ja
+VO
+VO
+VO
+VO
+pG
+Ar
+Ar
+VO
+VK
+uO
+uO
+Yy
+ij
+XY
+XY
+XY
+XY
+XY
+XY
+bq
+bq
+xP
+iB
+bq
+Rc
+bq
+XY
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(60,1,1) = {"
+XM
+XM
+NB
+bL
+NB
+RH
+XM
+XM
+XM
+XM
+nl
+qJ
+UH
+ZE
+UH
+Hn
+nl
+wX
+Dg
+Gi
+Pc
+GZ
+Bf
+lx
+TY
+Bf
+mx
+uC
+ae
+ae
+mx
+mx
+ae
+ae
+VO
+VO
+VO
+iQ
+iQ
+pG
+Ar
+eZ
+KB
+VK
+uO
+uO
+Yy
+Bj
+XY
+XY
+Yy
+Yy
+er
+bq
+XY
+xP
+xP
+bq
+XY
+Iz
+XY
+bq
+XY
+XY
+Yy
+Ke
+Ke
+"}
+(61,1,1) = {"
+LI
+XM
+xc
+XM
+XM
+XM
+WM
+af
+XM
+XM
+nl
+qJ
+ZE
+ZE
+ZE
+Cb
+sT
+QT
+vJ
+mx
+Dk
+mx
+Bf
+lx
+TY
+Bf
+Bf
+ae
+ae
+Eu
+mx
+mx
+nH
+LZ
+VO
+mO
+VO
+iQ
+iQ
+qg
+Ar
+lw
+ja
+VK
+uO
+uO
+Yy
+Yy
+XY
+XY
+Yy
+uO
+iB
+bq
+xP
+xP
+xP
+iB
+bq
+er
+er
+Yy
+Yy
+Yy
+Yy
+Ke
+Ke
+"}
+(62,1,1) = {"
+LI
+LI
+XM
+ew
+rz
+Wr
+Hi
+XM
+XM
+XM
+nl
+NG
+ZE
+UH
+ZE
+ZE
+mx
+QY
+OS
+Dk
+Dk
+Dk
+Bf
+lU
+ae
+ae
+iw
+ae
+ae
+mx
+mx
+hu
+Sc
+LZ
+VO
+VO
+iQ
+pG
+Ar
+Ar
+Ar
+NN
+ja
+ja
+VK
+uO
+uO
+Yy
+XY
+XY
+Yy
+uO
+bq
+xP
+bq
+bq
+bq
+iB
+bq
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(63,1,1) = {"
+LI
+Nj
+LI
+sv
+iO
+Or
+xA
+XM
+NB
+XM
+nl
+Kf
+ZE
+UH
+ZE
+ZE
+mx
+QY
+OS
+Dk
+Dk
+II
+Pc
+lx
+mx
+mx
+mx
+Sf
+Xa
+mx
+mx
+mx
+TL
+LZ
+VO
+VO
+iQ
+pG
+Ar
+Ar
+Ar
+Ar
+ja
+ja
+VK
+uO
+uO
+Yy
+UV
+XY
+Yy
+iB
+iB
+bq
+bq
+bq
+bq
+bq
+bq
+Yy
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(64,1,1) = {"
+LI
+LI
+XM
+sv
+yL
+vy
+NB
+XM
+XM
+XM
+nl
+qJ
+ZE
+ZE
+ZE
+ZE
+mx
+QT
+OS
+PY
+Dk
+mx
+Bf
+lx
+mx
+mx
+mx
+vN
+Xa
+mx
+mx
+mx
+mx
+LZ
+VO
+VO
+pG
+Ar
+pG
+Aq
+HC
+rZ
+ja
+ja
+uO
+uO
+uO
+Yy
+XY
+XY
+Yy
+iB
+iB
+xP
+bq
+uO
+bq
+bq
+xP
+iB
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(65,1,1) = {"
+LI
+XM
+NB
+sv
+yL
+QM
+NB
+XM
+XM
+XM
+nl
+qJ
+UH
+ZE
+UH
+ne
+nl
+bM
+rI
+TF
+Bf
+Bf
+Bf
+lx
+mx
+mx
+mx
+ae
+ae
+mx
+mx
+Mp
+Mp
+LZ
+VO
+VO
+Ar
+pG
+iQ
+VO
+Ar
+Ar
+ja
+uO
+uO
+uO
+uO
+Yy
+XY
+XY
+Yy
+er
+bq
+xP
+bq
+uO
+bq
+bq
+xP
+iB
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(66,1,1) = {"
+LI
+XM
+NB
+sv
+yL
+FW
+NB
+NB
+XM
+XM
+nl
+td
+TC
+TC
+TC
+cO
+nl
+Mh
+vC
+Jk
+uL
+Bf
+Bf
+lx
+mx
+mx
+mx
+LZ
+Nd
+mx
+hu
+Hs
+wZ
+LZ
+IV
+KP
+KP
+VK
+pG
+VK
+ja
+ja
+uO
+uO
+uO
+uO
+uO
+Yy
+XY
+XY
+iB
+iB
+xP
+xP
+uO
+uO
+bq
+bq
+iB
+iB
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(67,1,1) = {"
+LI
+XM
+xc
+au
+Nm
+hE
+NB
+NB
+XM
+XM
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+Pp
+Bf
+XZ
+MW
+Dk
+Dk
+lx
+mx
+mx
+mx
+LZ
+Nd
+mx
+hu
+xp
+xx
+nl
+wY
+wY
+wY
+KP
+KP
+IV
+IV
+uO
+uO
+uO
+uO
+uO
+uO
+Yy
+XY
+XY
+iB
+iB
+bq
+bq
+uO
+uO
+uO
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(68,1,1) = {"
+LI
+LI
+XM
+bD
+AF
+fL
+XM
+XM
+NB
+XM
+rV
+rV
+rV
+rV
+rV
+rV
+nl
+nl
+nl
+Ou
+fR
+Dk
+Dk
+LX
+mx
+nl
+nl
+nl
+nl
+iw
+nl
+nl
+nl
+nl
+wY
+wY
+wY
+wY
+wY
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+Yy
+Yy
+Yy
+bq
+XY
+xP
+bq
+bq
+uO
+uO
+bq
+xP
+iB
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(69,1,1) = {"
+LI
+LI
+LI
+XM
+LI
+LI
+PL
+XM
+af
+NB
+XM
+bj
+Ux
+ew
+Wr
+rV
+gy
+nl
+nl
+nl
+wA
+Sk
+jR
+tz
+nl
+nl
+nl
+wf
+Dk
+Dk
+Dk
+nl
+Od
+MB
+VK
+IV
+wY
+wY
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+XY
+bq
+bq
+xP
+bq
+bq
+bq
+xP
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(70,1,1) = {"
+RV
+LI
+LI
+LI
+LI
+LI
+LI
+LI
+XM
+XM
+XM
+bj
+NB
+au
+Nm
+rV
+rV
+nl
+XS
+MU
+Dk
+Xa
+Xa
+Jo
+cb
+HV
+nl
+Nz
+wJ
+bH
+zE
+nl
+qd
+VO
+VO
+VK
+VK
+wY
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+xP
+bq
+xP
+xP
+xP
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(71,1,1) = {"
+LI
+LI
+LI
+lB
+LI
+LI
+LI
+LI
+LI
+XM
+XM
+IX
+XM
+uS
+NB
+rV
+rV
+nl
+XS
+MU
+Jo
+Xa
+Xa
+Jo
+cb
+HV
+nl
+wE
+Xp
+xB
+xB
+nl
+Ze
+Ze
+VO
+Ze
+Ze
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+xP
+xP
+xP
+xP
+xP
+xP
+xP
+xP
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(72,1,1) = {"
+LI
+LI
+lB
+XM
+PL
+LI
+LI
+LI
+LI
+LI
+LI
+bj
+DD
+DD
+DD
+rV
+rV
+nl
+nl
+nl
+PV
+ut
+sJ
+tP
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+nl
+ck
+ck
+Ui
+DS
+Ui
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+iB
+xP
+xP
+xP
+xP
+bq
+bq
+bq
+xP
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(73,1,1) = {"
+LI
+LI
+LI
+XM
+xY
+af
+LI
+LI
+LI
+LI
+XM
+XM
+XM
+XM
+XM
+XM
+rV
+rV
+eA
+tD
+ck
+ck
+Hc
+lT
+ku
+eA
+LM
+DS
+ck
+ck
+vc
+vc
+ck
+Ui
+Hc
+DS
+Ui
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+xP
+bq
+bq
+uO
+bq
+bq
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(74,1,1) = {"
+LI
+LI
+LI
+lB
+xY
+XM
+LI
+LI
+XM
+XM
+XM
+XM
+NB
+NB
+XM
+XM
+YZ
+ck
+mw
+cw
+tn
+oZ
+oZ
+oZ
+oZ
+KV
+oZ
+KV
+cw
+wo
+wo
+wo
+cw
+oZ
+KV
+KV
+mw
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+bq
+xP
+bq
+uO
+uO
+bq
+bq
+bq
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(75,1,1) = {"
+LI
+LI
+lB
+lB
+xY
+fs
+fs
+fs
+PL
+XM
+XM
+XM
+NB
+NB
+XM
+XM
+ck
+ck
+ck
+ck
+ck
+Hc
+Hc
+lT
+Hc
+DS
+Hc
+DS
+DS
+ck
+vc
+vc
+ck
+DS
+ck
+YZ
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+bq
+bq
+iB
+bq
+bq
+uO
+uO
+bq
+bq
+iB
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(76,1,1) = {"
+LI
+LI
+hX
+EI
+rV
+rV
+rV
+rV
+LJ
+FU
+WT
+XM
+XM
+NB
+NB
+XM
+ck
+ck
+DS
+DS
+Hc
+Hc
+Hc
+DS
+Hc
+DS
+DS
+vc
+DS
+DS
+vc
+vc
+ck
+DS
+Ui
+aW
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+bq
+uO
+bq
+bq
+bq
+Pg
+uO
+uO
+bq
+bq
+iB
+bq
+bq
+uO
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(77,1,1) = {"
+PL
+XM
+XM
+ew
+Wr
+rV
+rV
+rV
+ew
+Wr
+xj
+XM
+XM
+NB
+XM
+MO
+ck
+ck
+qo
+qo
+XN
+DS
+Hc
+Hc
+DS
+Hc
+Hc
+Hc
+DS
+DS
+ck
+vc
+vc
+Ui
+ck
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+bq
+bq
+bq
+bq
+iB
+iB
+bq
+bq
+bq
+vh
+uO
+bq
+bq
+xP
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(78,1,1) = {"
+lB
+lB
+rV
+au
+Nm
+rV
+rV
+rV
+au
+Nm
+dB
+NB
+XM
+XM
+NB
+NB
+ck
+ck
+Hc
+Hc
+DS
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+ck
+DS
+vc
+vc
+Ui
+ck
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+uO
+bq
+uO
+bq
+bq
+bq
+iB
+iB
+bq
+xP
+bq
+bq
+uO
+xP
+xP
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}
+(79,1,1) = {"
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+rV
+Sq
+KL
+XM
+XM
+aS
+Dd
+XM
+Bw
+ck
+Cc
+Hc
+hV
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+Hc
+DS
+DS
+ck
+ck
+Ui
+YZ
+uO
+uO
+uO
+uO
+uO
+uO
+DS
+YZ
+YZ
+ck
+ck
+bq
+bq
+bq
+bq
+xP
+Gd
+bq
+iB
+xP
+xP
+bq
+bq
+bq
+bq
+Ke
+Ke
+Ke
+Ke
+Ke
+Ke
+"}

@@ -1,0 +1,741 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aP" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 8
+	},
+/area/golden_arrow/hangar)
+"bj" = (
+/obj/structure/closet/secure_closet/freezer/meat,
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"bD" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/reagentgrinder{
+	pixel_y = 10
+	},
+/obj/item/reagent_container/food/condiment/coldsauce{
+	pixel_y = 6;
+	pixel_x = 15
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"cL" = (
+/obj/structure/closet/secure_closet/freezer/fridge/groceries,
+/obj/structure/barricade/handrail{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"dP" = (
+/obj/structure/machinery/gibber,
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"dT" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/strata_decals/grime/grime2,
+/obj/structure/barricade/handrail/strata,
+/turf/open/floor/almayer/edge/smooth,
+/area/golden_arrow/hangar)
+"eQ" = (
+/turf/open/floor/almayer/uscm{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"eW" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3;
+	pixel_x = -1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/bed/chair/comfy/alpha{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"fT" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/edge/smooth/corner,
+/area/golden_arrow/hangar)
+"fU" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 6
+	},
+/area/golden_arrow/hangar)
+"fX" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 4
+	},
+/area/golden_arrow/hangar)
+"ga" = (
+/turf/open/floor/almayer/edge/smooth{
+	dir = 4
+	},
+/area/golden_arrow/hangar)
+"gn" = (
+/obj/item/weapon/shield/riot/yautja{
+	anchored = 1
+	},
+/turf/closed/wall/wood,
+/area/golden_arrow/hangar)
+"gG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"hK" = (
+/obj/structure/closet/secure_closet/freezer/meat,
+/obj/structure/barricade/handrail{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"hY" = (
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/turf/open/floor/almayer/edge/smooth{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"io" = (
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"iI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/golden_arrow/hangar)
+"iY" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"jX" = (
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"kd" = (
+/obj/structure/curtain/red,
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/golden_arrow/hangar)
+"kI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/almayer/edge/smooth{
+	dir = 4
+	},
+/area/golden_arrow/hangar)
+"kN" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/barricade/handrail/strata,
+/turf/open/floor/almayer/edge/smooth,
+/area/golden_arrow/hangar)
+"nG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3;
+	pixel_x = -1
+	},
+/obj/structure/bed/chair/comfy/alpha{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"oh" = (
+/obj/structure/closet/secure_closet/freezer/fridge/groceries,
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"ol" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/golden_arrow/hangar)
+"oO" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer/edge/smooth{
+	dir = 8
+	},
+/area/golden_arrow/hangar)
+"qi" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/reagentgrinder{
+	pixel_y = 10
+	},
+/obj/item/reagent_container/food/condiment/hotsauce/tabasco{
+	pixel_y = 7;
+	pixel_x = 16
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"sm" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_x = 1;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 8
+	},
+/area/golden_arrow/hangar)
+"sE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/bed/chair/comfy/delta{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"sQ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/barricade/handrail/strata{
+	dir = 1
+	},
+/turf/open/floor/almayer/edge/smooth{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"th" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3;
+	pixel_x = -1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-8"
+	},
+/obj/structure/bed/chair/comfy/alpha{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"wj" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1"
+	},
+/area/golden_arrow/hangar)
+"wW" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 9
+	},
+/area/golden_arrow/hangar)
+"xq" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"yQ" = (
+/obj/structure/kitchenspike,
+/obj/item/clothing/suit/chef/classic,
+/obj/item/tool/kitchen/knife/butcher,
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"zm" = (
+/obj/structure/barricade/handrail{
+	dir = 8
+	},
+/obj/structure/sink{
+	dir = 8;
+	pixel_x = -8;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"BS" = (
+/obj/structure/machinery/vending/dinnerware,
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"EO" = (
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/obj/structure/sink{
+	dir = 4;
+	pixel_x = 8;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"Fd" = (
+/obj/structure/prop/brazier,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/hangar)
+"Fz" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/turf/open/floor/almayer/edge/smooth{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"Gf" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	pixel_x = -1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"Gt" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1;
+	pixel_x = 1
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 4
+	},
+/area/golden_arrow/hangar)
+"Hl" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 5
+	},
+/area/golden_arrow/hangar)
+"Ht" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "1-4"
+	},
+/obj/structure/bed/chair/comfy/delta{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"Id" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/microwave{
+	density = 0;
+	pixel_y = 9
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"IH" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 4
+	},
+/area/golden_arrow/hangar)
+"II" = (
+/obj/item/reagent_container/food/condiment/enzyme,
+/obj/item/reagent_container/food/condiment/sugar,
+/obj/structure/closet/secure_closet/freezer/fridge/full,
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"IN" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/condiment/peppermill{
+	pixel_x = 4
+	},
+/obj/item/reagent_container/food/condiment/saltshaker{
+	pixel_x = -4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"Jq" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"Kl" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/kitchen/utensil/fork,
+/obj/item/tool/kitchen/utensil/fork,
+/obj/item/tool/kitchen/utensil/fork,
+/obj/item/tool/kitchen/utensil/spoon,
+/obj/item/tool/kitchen/utensil/spoon,
+/obj/item/tool/kitchen/utensil/spoon,
+/obj/item/storage/box/drinkingglasses,
+/obj/structure/machinery/chem_dispenser/soda{
+	density = 0;
+	pixel_x = 1;
+	pixel_y = 14;
+	wrenchable = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"NO" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/kitchen/knife,
+/obj/item/tool/kitchen/rollingpin,
+/obj/item/reagent_container/food/condiment/saltshaker{
+	pixel_x = -4
+	},
+/obj/item/reagent_container/food/condiment/peppermill{
+	pixel_x = 4
+	},
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"OE" = (
+/obj/structure/machinery/processor,
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"PZ" = (
+/obj/structure/surface/rack{
+	color = "#6b675e";
+	layer = 2.79
+	},
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/weapon/yautja/knife,
+/turf/open/floor/almayer{
+	allow_construction = 0;
+	icon_state = "plate"
+	},
+/area/golden_arrow/hangar)
+"QA" = (
+/turf/open/floor/almayer/uscm{
+	icon_state = "logo_directional1";
+	dir = 10
+	},
+/area/golden_arrow/hangar)
+"QD" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 8
+	},
+/area/golden_arrow/hangar)
+"QI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/obj/structure/bed/chair/comfy/delta{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"QZ" = (
+/obj/item/book/manual/chef_recipes{
+	pixel_y = 2;
+	pixel_x = -3
+	},
+/obj/item/toy/plush/yautja{
+	pixel_x = 8
+	},
+/obj/structure/curtain/red,
+/turf/open/floor/almayer{
+	icon_state = "mono"
+	},
+/area/golden_arrow/hangar)
+"Ua" = (
+/turf/open/floor/almayer/edge/smooth{
+	dir = 8
+	},
+/area/golden_arrow/hangar)
+"Us" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+"UX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	pixel_x = -1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer/edge/smooth/corner,
+/area/golden_arrow/hangar)
+"Xn" = (
+/obj/structure/surface/table/almayer,
+/obj/item/trash/plate{
+	pixel_x = 1;
+	pixel_y = 6
+	},
+/obj/item/trash/plate{
+	pixel_x = 4;
+	pixel_y = 21
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/hangar)
+"Yp" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer/edge/smooth/corner{
+	dir = 1
+	},
+/area/golden_arrow/hangar)
+
+(1,1,1) = {"
+Fz
+Gf
+eW
+th
+nG
+UX
+oO
+"}
+(2,1,1) = {"
+sm
+io
+Kl
+IN
+Xn
+BS
+xq
+"}
+(3,1,1) = {"
+IH
+ga
+ga
+ga
+ga
+ga
+Yp
+"}
+(4,1,1) = {"
+dT
+Fd
+PZ
+jX
+II
+Fd
+sQ
+"}
+(5,1,1) = {"
+kN
+yQ
+QA
+wj
+fU
+qi
+sQ
+"}
+(6,1,1) = {"
+kN
+dP
+aP
+eQ
+fX
+NO
+sQ
+"}
+(7,1,1) = {"
+kN
+Id
+wW
+Jq
+Hl
+OE
+sQ
+"}
+(8,1,1) = {"
+kN
+Fd
+EO
+oh
+bj
+Fd
+sQ
+"}
+(9,1,1) = {"
+ol
+gn
+kd
+QZ
+kd
+gn
+iI
+"}
+(10,1,1) = {"
+dT
+Fd
+zm
+cL
+hK
+Fd
+sQ
+"}
+(11,1,1) = {"
+kN
+yQ
+QA
+wj
+fU
+bD
+sQ
+"}
+(12,1,1) = {"
+kN
+dP
+aP
+eQ
+fX
+NO
+sQ
+"}
+(13,1,1) = {"
+kN
+Id
+wW
+Jq
+Hl
+OE
+sQ
+"}
+(14,1,1) = {"
+kN
+Fd
+PZ
+jX
+II
+Fd
+sQ
+"}
+(15,1,1) = {"
+fT
+Ua
+Ua
+Ua
+Ua
+Ua
+QD
+"}
+(16,1,1) = {"
+Us
+io
+Kl
+IN
+Xn
+BS
+gG
+"}
+(17,1,1) = {"
+hY
+iY
+sE
+Ht
+QI
+Gt
+kI
+"}

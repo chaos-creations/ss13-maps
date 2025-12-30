@@ -1,0 +1,75 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"f" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 64;
+	vector_y = 49
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/prep_hallway)
+"j" = (
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/prep_hallway)
+"l" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/prep_hallway)
+"n" = (
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/medical)
+"N" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/structure/machinery/light/double/blue{
+	dir = 4;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/prep_hallway)
+"U" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/structure/machinery/light/double/blue{
+	dir = 8;
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/corsat,
+/area/golden_arrow/prep_hallway)
+
+(1,1,1) = {"
+a
+a
+a
+a
+a
+"}
+(2,1,1) = {"
+j
+l
+U
+f
+a
+"}
+(3,1,1) = {"
+j
+l
+N
+f
+a
+"}
+(4,1,1) = {"
+n
+a
+a
+a
+a
+"}

@@ -1,0 +1,13258 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/turf/open/shuttle/escapepod{
+	dir = 1
+	},
+/area/space)
+"ag" = (
+/obj/structure/flora/grass/tallgrass/desert/corner{
+	dir = 5
+	},
+/mob/living/carbon/human/neaera,
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"aj" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/handset{
+	pixel_y = 8;
+	pixel_x = -5
+	},
+/obj/structure/machinery/computer/cameras/almayer{
+	dir = 8
+	},
+/turf/open/floor/prison/red/northeast,
+/area/space)
+"ak" = (
+/turf/open/floor/prison/redcorner/north,
+/area/space)
+"aq" = (
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall/computer{
+	light_color = "#00ff9f";
+	light_on = 1;
+	light_power = 2;
+	light_range = 3;
+	pixel_y = 6
+	},
+/obj/structure/prop/hybrisa/misc/redmeter{
+	pixel_y = 32
+	},
+/turf/open/floor/prison/cell_stripe,
+/area/space)
+"az" = (
+/turf/closed/wall/strata_ice/jungle,
+/area/space)
+"aD" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/item/prop/helmetgarb/spent_buckshot{
+	pixel_x = -9;
+	pixel_y = -4
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"aF" = (
+/obj/structure/machinery/cm_vending/sorted/tech/comp_storage,
+/turf/open/floor/corsat/squares,
+/area/space)
+"aH" = (
+/obj/structure/platform/metal/strata/west,
+/obj/structure/showcase{
+	breakable = 1;
+	density = 0;
+	desc = null;
+	icon_state = "igniter0";
+	name = "floor panel"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/obj/effect/decal/strata_decals/catwalk/prison,
+/turf/open/floor/shiva/radiator_tile2,
+/area/space)
+"aL" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Lockdown Shutters";
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"aO" = (
+/obj/structure/machinery/door/airlock/almayer/security/glass/colony{
+	dir = 4;
+	req_one_access = list(104,203);
+	autoname = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"aP" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/fancy/cigar/matchbook{
+	pixel_x = -5;
+	pixel_y = 2
+	},
+/obj/item/storage/fancy/cigarettes/spirit{
+	pixel_x = 9;
+	pixel_y = 9
+	},
+/obj/item/reagent_container/food/drinks/cup{
+	pixel_x = -6;
+	pixel_y = 14
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"aV" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_x = -3
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = -6;
+	layer = 5
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"aY" = (
+/obj/structure/machinery/mech_bay_recharge_port,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"aZ" = (
+/obj/structure/platform/kutjevo/rock{
+	dir = 1
+	},
+/turf/open/auto_turf/sand/layer2,
+/area/space)
+"bb" = (
+/obj/structure/bed/chair/comfy{
+	dir = 2
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"be" = (
+/turf/closed/shuttle/ert{
+	icon_state = "rightengine_3";
+	opacity = 0
+	},
+/area/space)
+"bn" = (
+/obj/structure/disposalpipe/segment,
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A";
+	dir = 5
+	},
+/turf/open/floor/plating,
+/area/space)
+"bp" = (
+/obj/structure/bed/sofa/vert/grey/top{
+	pixel_x = -15
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"bq" = (
+/obj/structure/stairs,
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"bs" = (
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"bu" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#8e98a0"
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"bx" = (
+/obj/structure/machinery/photocopier,
+/turf/open/floor/prison/red/southwest,
+/area/space)
+"bz" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/corsat,
+/area/space)
+"bE" = (
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/plating,
+/area/space)
+"bG" = (
+/turf/open/floor/corsat/yellow/west,
+/area/space)
+"bH" = (
+/obj/structure/machinery/door/morgue{
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"bN" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan9"
+	},
+/area/space)
+"bR" = (
+/obj/structure/platform/metal/strata/east,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"bW" = (
+/obj/structure/machinery/door/airlock/multi_tile/hybrisa/generic_solid/autoname{
+	dir = 1
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"cj" = (
+/obj/structure/machinery/door/morgue{
+	name = "hull";
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"cq" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"cv" = (
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "trambridge_exit2";
+	name = "trambridge_exit2right"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"cx" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"cz" = (
+/obj/structure/machinery/door/airlock/almayer/secure/autoname{
+	req_access = null
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"cA" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/item/paper_bin/uscm{
+	pixel_x = -5;
+	pixel_y = 5
+	},
+/obj/item/tool/pen{
+	pixel_x = -6;
+	pixel_y = 14
+	},
+/obj/item/storage/fancy/cigarettes/kpack{
+	pixel_x = 0;
+	pixel_y = 3
+	},
+/obj/item/folder/black{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"cH" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8;
+	pixel_y = 9;
+	pixel_x = -4
+	},
+/obj/item/clothing/head/helmet/marine/veteran/mercenary{
+	pixel_x = -3;
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mgibbl4";
+	pixel_y = 2
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"cP" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -13;
+	pixel_y = 11
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/hybrisa/WY/WY1{
+	pixel_y = 16
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"cT" = (
+/obj/structure/bed/chair/office/light{
+	dir = 2
+	},
+/turf/open/floor/prison/red/north,
+/area/space)
+"cU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/cigbutt{
+	pixel_x = 0;
+	pixel_y = 14
+	},
+/obj/item/trash/cigbutt{
+	pixel_x = -12;
+	pixel_y = 24
+	},
+/obj/item/trash/cigbutt{
+	pixel_x = -12;
+	pixel_y = 3
+	},
+/obj/item/trash/cigbutt{
+	icon_state = "ucigbutt";
+	pixel_x = 10;
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/ash,
+/turf/open/floor/plating/prison,
+/area/space)
+"cZ" = (
+/turf/open/floor/corsat/yellowcorner/east,
+/area/space)
+"db" = (
+/obj/structure/machinery/light/spot/blue,
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"dc" = (
+/obj/structure/pipes/standard/manifold/hidden/dark,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"de" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/almayer/computers/sensor_computer3{
+	pixel_y = 16;
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"df" = (
+/turf/closed/wall/r_wall/prison_unmeltable,
+/area/space)
+"dg" = (
+/obj/item/device/flashlight{
+	pixel_x = -8;
+	pixel_y = -9
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = -13;
+	color = "#FFA726";
+	dir = 6
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 9;
+	color = "#FFA726";
+	dir = 9
+	},
+/turf/open/floor/plating,
+/area/space)
+"dn" = (
+/turf/open/floor/prison/green/northwest,
+/area/space)
+"do" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"ds" = (
+/obj/structure/surface/table/woodentable,
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"dw" = (
+/turf/closed/wall/prison,
+/area/space)
+"dy" = (
+/obj/structure/platform,
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = -13;
+	color = "#FFA726"
+	},
+/turf/open/floor/plating,
+/area/space)
+"dD" = (
+/obj/item/frame/table,
+/obj/structure/sign/safety/hazard{
+	pixel_x = -18;
+	pixel_y = 0
+	},
+/obj/item/frame/fire_alarm{
+	pixel_x = 8;
+	pixel_y = 3
+	},
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"dE" = (
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/plating/prison,
+/area/space)
+"dG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/machinery/light/small/blue{
+	dir = 8
+	},
+/turf/open/floor/prison/cell_stripe/north,
+/area/space)
+"dJ" = (
+/obj/structure/machinery/cm_vending/sorted/tech/tool_storage,
+/turf/open/floor/corsat/plate,
+/area/space)
+"dN" = (
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = -9;
+	pixel_y = 9
+	},
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = 6;
+	pixel_y = 8
+	},
+/obj/item/tool/wet_sign,
+/obj/item/reagent_container/glass/bucket{
+	pixel_x = -11;
+	pixel_y = 1
+	},
+/turf/open/floor/corsat,
+/area/space)
+"dO" = (
+/obj/structure/platform/kutjevo/rock{
+	dir = 1
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"dT" = (
+/obj/structure/surface/rack{
+	pixel_y = 0
+	},
+/obj/item/storage/pill_bottle/paracetamol{
+	pixel_x = -5
+	},
+/obj/item/stack/medical/ointment{
+	pixel_y = 15;
+	pixel_x = 3
+	},
+/turf/open/floor/corsat/whitebluefull/southwest,
+/area/space)
+"dU" = (
+/obj/structure/machinery/vending/sovietsoda{
+	pixel_y = 23
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"dZ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_y = 3
+	},
+/obj/item/trash/cheesie,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/plating/prison,
+/area/space)
+"eb" = (
+/obj/structure/machinery/disposal,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"ef" = (
+/obj/structure/largecrate/random/barrel/black,
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 10
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"eq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/almayer/computers/sensor_computer1{
+	pixel_y = 16;
+	density = 0
+	},
+/obj/item/trash/hotdog{
+	pixel_x = -17;
+	pixel_y = -20
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"et" = (
+/turf/open/floor/almayer_hull/outerhull_dir{
+	color = "#424242"
+	},
+/area/space)
+"ew" = (
+/obj/structure/stairs{
+	dir = 8
+	},
+/obj/structure/prop/invuln/darkness,
+/obj/structure/prop/invuln/darkness,
+/obj/structure/prop/invuln/darkness,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"ex" = (
+/obj/structure/platform/metal/strata/east,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"ey" = (
+/turf/open/floor/prison/redcorner/west,
+/area/space)
+"eA" = (
+/obj/structure/platform/metal/strata/north,
+/turf/open/floor/strata/blue3,
+/area/space)
+"eC" = (
+/obj/structure/machinery/cm_vending/sorted/tech/electronics_storage,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"eE" = (
+/obj/structure/flora/jungle/vines/light_2,
+/turf/open/gm/grass/grass1,
+/area/space)
+"eF" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/drinks/cans/classcola{
+	pixel_x = -5;
+	pixel_y = 5
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"eG" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12"
+	},
+/turf/open/space/basic,
+/area/space)
+"eI" = (
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 4
+	},
+/obj/structure/platform/metal/stair_cut/strata_left,
+/turf/open/floor/plating,
+/area/space)
+"eL" = (
+/turf/open/floor/hybrisa/carpet/carpetgreendeco,
+/area/space)
+"eN" = (
+/obj/structure/powerloader_wreckage,
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"eP" = (
+/obj/structure/window/framed/prison/reinforced/hull,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"eT" = (
+/obj/structure/platform/metal/strata/north,
+/obj/item/tool/warning_cone{
+	pixel_x = -21;
+	pixel_y = 3
+	},
+/turf/open/floor/strata/blue3,
+/area/space)
+"eV" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan8"
+	},
+/area/space)
+"fd" = (
+/obj/structure/platform/metal/strata/west,
+/turf/open/floor/strata/blue3,
+/area/space)
+"fe" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"ff" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4;
+	pixel_y = 9;
+	pixel_x = 3
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/item/explosive/grenade/tear/marine{
+	pixel_x = -5;
+	pixel_y = -6
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"fg" = (
+/obj/item/device/flashlight/lamp/tripod{
+	on = 0
+	},
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"fi" = (
+/turf/open/mars_cave/mars_cave_10,
+/area/space)
+"fj" = (
+/obj/structure/surface/table/reinforced,
+/obj/structure/machinery/microwave{
+	pixel_x = 0;
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/snacks/microwavable/packaged_hdogs{
+	pixel_x = -2;
+	pixel_y = 15
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"fm" = (
+/obj/structure/platform/metal/strata/east,
+/turf/open/floor/strata/blue1,
+/area/space)
+"fz" = (
+/turf/open/floor/prison/darkyellow2/west,
+/area/space)
+"fC" = (
+/turf/open/floor/prison/darkyellow2/northeast,
+/area/space)
+"fD" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/prop/invuln/joey{
+	pixel_y = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"fJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"fL" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/prison/red,
+/area/space)
+"fN" = (
+/obj/item/fuel_cell/used{
+	pixel_x = 10;
+	pixel_y = 4
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"fP" = (
+/obj/effect/projector{
+	vector_x = -18
+	},
+/turf/open/shuttle/plating,
+/area/space)
+"fX" = (
+/obj/structure/machinery/vending/snack/packaged{
+	pixel_y = 23;
+	wrenchable = 0
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"gh" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	dir = 1
+	},
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"gj" = (
+/obj/structure/disposalpipe/segment,
+/turf/open/shuttle/plating,
+/area/space)
+"gn" = (
+/obj/structure/prop/invuln/overhead/flammable_pipe/fly{
+	icon_state = "flammable_pipe_2";
+	layer = 2
+	},
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/platform,
+/obj/structure/platform_decoration/metal/almayer/southeast,
+/turf/open/floor/plating,
+/area/space)
+"gp" = (
+/obj/structure/machinery/mecha_part_fabricator,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"gq" = (
+/obj/structure/flora/jungle/vines/light_3,
+/turf/open/gm/grass/grass1,
+/area/space)
+"gu" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#8e98a0"
+	},
+/obj/item/paper_bin{
+	pixel_x = -7;
+	pixel_y = 10
+	},
+/obj/item/tool/pen{
+	pixel_x = 5;
+	pixel_y = -1
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"gx" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/structure/machinery/door/window/brigdoor/eastleft,
+/obj/item/device/radio/headset{
+	pixel_x = 5;
+	pixel_y = 15
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -8;
+	pixel_y = 2
+	},
+/obj/item/paper_bin{
+	pixel_x = 5;
+	pixel_y = 18
+	},
+/obj/item/tool/pen{
+	pixel_x = -10;
+	pixel_y = 18
+	},
+/obj/item/paper/crumpled{
+	pixel_x = 5;
+	pixel_y = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"gB" = (
+/obj/structure/platform_decoration/metal/strata,
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"gE" = (
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 8
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"gF" = (
+/obj/structure/machinery/power/port_gen/pacman/super,
+/obj/structure/largecrate/random/mini{
+	pixel_x = 6;
+	pixel_y = 18
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"gG" = (
+/obj/structure/window/reinforced{
+	dir = 1;
+	health = 80
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"gH" = (
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"gQ" = (
+/turf/open/floor/hybrisa/misc/wysmallleft,
+/area/space)
+"gS" = (
+/obj/item/trash/cigbutt{
+	pixel_x = 1;
+	pixel_y = 8
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"gV" = (
+/obj/structure/cargo_container/wy/right{
+	pixel_y = -17;
+	opacity = 0;
+	layer = 2.9
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"gY" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_y = 17;
+	pixel_x = 0
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"gZ" = (
+/turf/open/floor/prison/floor_plate,
+/area/space)
+"hd" = (
+/obj/structure/surface/rack{
+	color = "#8B7B5B"
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"hj" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/shuttle/dropship/light_grey_bottom_right,
+/area/space)
+"hk" = (
+/obj/effect/decal/cleanable/blood/oil/streak,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"hl" = (
+/obj/structure/platform/metal/strata/west,
+/turf/open/floor/strata/blue1,
+/area/space)
+"hm" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan23"
+	},
+/area/space)
+"ho" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spider/stickyweb{
+	icon_state = "stickyweb2"
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"hp" = (
+/obj/structure/machinery/computer/arcade{
+	pixel_y = 16;
+	density = 0
+	},
+/obj/item/stool{
+	pixel_x = 4;
+	pixel_y = -8
+	},
+/turf/open/floor/plating/wood_broken3,
+/area/space)
+"hu" = (
+/obj/structure/machinery/light/spot/blue{
+	dir = 4;
+	pixel_x = 8
+	},
+/obj/structure/bed/chair/comfy/hybrisa/brown{
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"hw" = (
+/turf/open/floor/prison/darkyellowcorners2/west,
+/area/space)
+"hx" = (
+/obj/structure/bed/sofa/vert/white/top{
+	pixel_x = 15
+	},
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"hD" = (
+/obj/structure/machinery/power/terminal{
+	dir = 4
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"hF" = (
+/turf/closed/void,
+/area/space)
+"hG" = (
+/turf/open/shuttle/black,
+/area/space)
+"hH" = (
+/turf/open/floor/prison/darkred2/west,
+/area/space)
+"hI" = (
+/turf/open/floor/plating/wood_broken5,
+/area/space)
+"hK" = (
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"hL" = (
+/obj/structure/flora/jungle/vines/light_1,
+/turf/open/gm/grass/grass1,
+/area/space)
+"hR" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"hU" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"hX" = (
+/turf/open/floor/prison/darkyellow2/southwest,
+/area/space)
+"hY" = (
+/obj/structure/surface/rack{
+	color = "#98a3ab"
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"ia" = (
+/obj/structure/powerloader_wreckage,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"ie" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/device/flashlight/lamp/candelabra{
+	layer = 3.2;
+	pixel_x = -5;
+	pixel_y = 18
+	},
+/obj/item/storage/bible{
+	pixel_x = 8;
+	pixel_y = 3
+	},
+/obj/item/prop/helmetgarb/chaplain_patch{
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"ig" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/machinery/light/small/blue{
+	dir = 4
+	},
+/turf/open/floor/prison/cell_stripe/north,
+/area/space)
+"ik" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/safety/hvac_old{
+	pixel_x = 35
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"ip" = (
+/obj/structure/platform{
+	density = 0;
+	icon_state = "platform_deco"
+	},
+/turf/open/floor/prison/green/northwest,
+/area/space)
+"ix" = (
+/obj/structure/machinery/door/airlock/almayer/generic/glass,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"iz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"iB" = (
+/turf/open/floor/prison/greencorner/west,
+/area/space)
+"iI" = (
+/turf/open/floor/corsat/arrow_south,
+/area/space)
+"iM" = (
+/obj/structure/stairs{
+	dir = 8
+	},
+/obj/structure/prop/invuln/darkness,
+/obj/structure/prop/invuln/darkness,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"iR" = (
+/obj/structure/surface/rack{
+	color = "#8B7B5B"
+	},
+/obj/item/ammo_box/magazine/nailgun,
+/obj/item/ammo_box/magazine/nailgun{
+	pixel_x = 2;
+	pixel_y = 9
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"iY" = (
+/obj/structure/barricade/metal{
+	dir = 8;
+	pixel_x = -1
+	},
+/obj/structure/barricade/metal{
+	dir = 8;
+	pixel_y = 8;
+	pixel_x = -1
+	},
+/obj/structure/barricade/metal{
+	dir = 4;
+	pixel_x = 1
+	},
+/obj/structure/barricade/metal{
+	dir = 4;
+	pixel_y = 8;
+	pixel_x = 1
+	},
+/obj/structure/toilet{
+	dir = 2;
+	pixel_y = 14
+	},
+/obj/structure/curtain/red{
+	pixel_y = 0
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"jb" = (
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 4
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"jc" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/item/stack/rods{
+	pixel_x = 11;
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"jo" = (
+/obj/effect/decal/space_decals/space_objects/ihs_frigate{
+	dir = 4;
+	pixel_x = 6;
+	pixel_y = -8
+	},
+/turf/open/space/basic,
+/area/space)
+"jp" = (
+/obj/item/tool/warning_cone{
+	pixel_x = 2;
+	pixel_y = 9
+	},
+/obj/effect/decal/medical_decals{
+	dir = 4;
+	icon_state = "triagedecaldir";
+	color = "#d3d3d3"
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"jq" = (
+/obj/structure/machinery/door/morgue{
+	dir = 2;
+	req_access_txt = "31"
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"jx" = (
+/obj/structure/bed/chair/comfy/black{
+	pixel_x = -7;
+	pixel_y = 0;
+	dir = 1
+	},
+/obj/structure/bed/chair/comfy/black{
+	pixel_x = 8;
+	pixel_y = 0;
+	dir = 1
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"jG" = (
+/obj/item/stool{
+	icon_state = "stool_alt";
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/turf/open/floor/wood,
+/area/space)
+"jL" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "triagedecalleft";
+	color = "#d3d3d3"
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"jM" = (
+/obj/structure/filingcabinet/filingcabinet,
+/turf/open/floor/prison/red/northwest,
+/area/space)
+"jR" = (
+/turf/open/floor/prison/greencorner/east,
+/area/space)
+"jW" = (
+/obj/structure/sign/poster/safety{
+	pixel_x = -4;
+	pixel_y = 34;
+	layer = 2.9
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"jZ" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"kb" = (
+/turf/open/floor/prison/green/west,
+/area/space)
+"kc" = (
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"kg" = (
+/turf/open/floor/almayer_hull/outerhull_dir/northwest{
+	color = "#141414"
+	},
+/area/space)
+"km" = (
+/obj/structure/surface/table/woodentable,
+/obj/structure/machinery/chem_dispenser/soda{
+	dir = 8
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"kp" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/drinks/cans/pepsi{
+	pixel_x = 4;
+	pixel_y = 6;
+	name = "\improper Brepsi"
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"kr" = (
+/obj/structure/surface/rack{
+	color = "#8B7B5B"
+	},
+/obj/item/weapon/gun/smg/nailgun,
+/obj/item/weapon/gun/smg/nailgun{
+	pixel_y = 6
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"ky" = (
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"kD" = (
+/obj/effect/decal/space_decals/space_objects/serb_cruiser{
+	dir = 4;
+	pixel_x = -13;
+	pixel_y = 12
+	},
+/turf/open/space/basic,
+/area/space)
+"kF" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 6
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"kK" = (
+/obj/effect/decal/cleanable/hybrisa/trash{
+	icon_state = "trash_2"
+	},
+/turf/open/floor/prison/darkred2,
+/area/space)
+"kO" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	layer = 3.33;
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"kY" = (
+/obj/structure/bed/chair/dropship/pilot{
+	dir = 1;
+	layer = 3.1
+	},
+/obj/structure/machinery/filtration/console{
+	pixel_y = 22;
+	name = "Shuttle control deck"
+	},
+/obj/structure/machinery/firealarm{
+	dir = 4;
+	pixel_x = 19;
+	pixel_y = 2
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"kZ" = (
+/obj/structure/surface/table/woodentable,
+/turf/open/floor/wood,
+/area/space)
+"ld" = (
+/obj/structure/surface/table/woodentable,
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	icon_state = "whiterussianglass";
+	pixel_x = 2;
+	pixel_y = 11;
+	anchored = 1
+	},
+/turf/open/floor/wood,
+/area/space)
+"lg" = (
+/turf/open/floor/corsat/arrow_north,
+/area/space)
+"lj" = (
+/obj/item/tool/wet_sign,
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"lm" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment,
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 9;
+	color = "#FFA726"
+	},
+/turf/open/floor/plating,
+/area/space)
+"lv" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"lx" = (
+/turf/open/floor/strata/orange_edge/southwest,
+/area/space)
+"lz" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -1;
+	pixel_y = 2
+	},
+/turf/open/floor/prison/green/west,
+/area/space)
+"lA" = (
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/item/device/binoculars/civ{
+	pixel_x = -5;
+	pixel_y = 5
+	},
+/obj/item/device/binoculars/civ{
+	pixel_y = 11;
+	pixel_x = 2
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"lB" = (
+/obj/structure/bed/sofa/vert/grey/bot{
+	pixel_y = 0;
+	pixel_x = -15
+	},
+/turf/open/floor/prison,
+/area/space)
+"lG" = (
+/obj/structure/monorail{
+	dir = 1;
+	layer = 5.2
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"lH" = (
+/obj/effect/decal/space_decals/space_objects/htu_cruiser{
+	dir = 8
+	},
+/turf/open/space/basic,
+/area/space)
+"lJ" = (
+/turf/closed/shuttle{
+	dir = 1;
+	icon_state = "pwall"
+	},
+/area/space)
+"lK" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 9
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"lM" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/machinery/computer/communications/simple{
+	dir = 8;
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/structure/noticeboard{
+	pixel_y = 33;
+	icon_state = "notices_5";
+	desc = null;
+	name = "sticky notes"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"lN" = (
+/obj/structure/sign/poster{
+	desc = "YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE.";
+	icon_state = "poster11";
+	name = "YOU ALWAYS KNOW A WORKING JOE.";
+	pixel_x = -28;
+	pixel_y = 3;
+	serial_number = 11
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	layer = 3.33;
+	pixel_y = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"lO" = (
+/obj/structure/platform_decoration/kutjevo/rock{
+	dir = 4
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"lP" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/cash_register/broken,
+/turf/open/floor/plating/prison,
+/area/space)
+"lT" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	locked = 1
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"lU" = (
+/obj/effect/decal/space_decals/space_objects/moe_destroyer{
+	dir = 4;
+	pixel_x = 21;
+	pixel_y = -10
+	},
+/turf/open/space/basic,
+/area/space)
+"lZ" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"mc" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 4;
+	color = "#5C6BC0"
+	},
+/turf/open/floor/plating,
+/area/space)
+"ml" = (
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/sunnybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"mm" = (
+/obj/structure/sign/safety/hvac_old{
+	pixel_x = 8;
+	pixel_y = 32
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"mn" = (
+/obj/structure/reagent_dispensers/water_cooler/walk_past{
+	pixel_x = -7;
+	pixel_y = 18
+	},
+/turf/open/floor/corsat/box,
+/area/space)
+"mu" = (
+/obj/structure/shuttle/window,
+/turf/open/shuttle/plating,
+/area/space)
+"mv" = (
+/obj/structure/surface/table/almayer{
+	color = "#848484"
+	},
+/obj/item/reagent_container/food/snacks/microwavable/packaged_burger{
+	pixel_x = -5;
+	pixel_y = 6
+	},
+/obj/item/reagent_container/food/drinks/cans/classcola{
+	pixel_x = 8;
+	pixel_y = 8
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"mz" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.8
+	},
+/turf/open/floor/prison/green/east,
+/area/space)
+"mB" = (
+/obj/structure/machinery/floodlight/landing{
+	name = "bolted floodlight"
+	},
+/turf/open/gm/grass/grass1,
+/area/space)
+"mC" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/cargo_arrow,
+/area/space)
+"mK" = (
+/obj/structure/filingcabinet/filingcabinet{
+	pixel_y = 5;
+	pixel_x = 8
+	},
+/obj/structure/filingcabinet/filingcabinet{
+	pixel_y = 5;
+	pixel_x = -8
+	},
+/turf/open/floor/prison/red/northeast,
+/area/space)
+"mR" = (
+/turf/open/mars_cave/mars_cave_8,
+/area/space)
+"mT" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 9;
+	pixel_x = -4;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"mU" = (
+/obj/structure/prop/void_marines/holoposter/on/ironhammer{
+	pixel_y = 32;
+	pixel_x = 16
+	},
+/turf/open/floor/prison/red/north,
+/area/space)
+"mX" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"na" = (
+/obj/effect/decal/cleanable/molten_item{
+	pixel_x = -8;
+	pixel_y = 10
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"nb" = (
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 8
+	},
+/obj/structure/platform/metal/stair_cut/strata_right,
+/turf/open/floor/plating,
+/area/space)
+"nf" = (
+/turf/open/floor/prison/green/southeast,
+/area/space)
+"ng" = (
+/turf/open/floor/prison/darkred2/east,
+/area/space)
+"nh" = (
+/obj/item/tool/warning_cone{
+	pixel_x = 4;
+	pixel_y = 14
+	},
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/strata/floor3,
+/area/space)
+"nm" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = 4;
+	pixel_y = 10;
+	layer = 5;
+	dir = 4
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = -10;
+	pixel_y = 10;
+	layer = 5;
+	dir = 4
+	},
+/obj/structure/surface/rack,
+/obj/item/storage/box/lights/mixed,
+/obj/item/storage/box/lights/mixed{
+	pixel_x = -4;
+	pixel_y = 9
+	},
+/turf/open/floor/corsat,
+/area/space)
+"nq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/prop/almayer/box{
+	pixel_x = 8;
+	pixel_y = 14
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"nv" = (
+/obj/structure/window/framed/hybrisa/spaceport/reinforced,
+/turf/open/floor/hybrisa/metal/yellow_warning_floor,
+/area/space)
+"nA" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"nC" = (
+/obj/structure/machinery/power/monitor{
+	name = "Main Power Grid Monitoring"
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"nE" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -3;
+	pixel_y = 18
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/prints,
+/turf/open/floor/plating/prison,
+/area/space)
+"nJ" = (
+/obj/structure/largecrate/empty,
+/obj/structure/largecrate/random/mini/ammo{
+	pixel_y = 12
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"nS" = (
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/mechanical,
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 9
+	},
+/turf/open/floor/plating/wood_broken2,
+/area/space)
+"nW" = (
+/turf/open/floor/plating/wood,
+/area/space)
+"oa" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4;
+	layer = 3.25;
+	pixel_x = 4;
+	pixel_y = 12
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"ob" = (
+/turf/open/floor/prison/green/northeast,
+/area/space)
+"oe" = (
+/obj/structure/mirror{
+	pixel_y = 30;
+	pixel_x = -1
+	},
+/obj/item/stool{
+	pixel_x = -4;
+	pixel_y = 15
+	},
+/turf/open/floor/hybrisa/carpet/carpetgreendeco,
+/area/space)
+"of" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"og" = (
+/obj/structure/prop/void_marines/holoposter/on/tehnomancers{
+	pixel_x = -32
+	},
+/turf/open/floor/prison/darkyellow2/west,
+/area/space)
+"oj" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	autoname = 1
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"on" = (
+/obj/structure/machinery/door/airlock/almayer/generic/autoname,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"oo" = (
+/obj/structure/platform{
+	density = 0;
+	dir = 8;
+	icon_state = "platform_deco"
+	},
+/turf/open/floor/prison/green/southwest,
+/area/space)
+"oq" = (
+/obj/structure/cargo_container/wy/left{
+	pixel_y = -17;
+	opacity = 0;
+	layer = 2.9
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/plating/prison,
+/area/space)
+"or" = (
+/obj/structure/window/reinforced,
+/obj/structure/platform,
+/turf/open/floor/prison/green/north,
+/area/space)
+"os" = (
+/obj/structure/reagent_dispensers/beerkeg,
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"ow" = (
+/obj/structure/prop/void_marines/holoposter/on/attention{
+	pixel_y = -32;
+	pixel_x = 16
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"oz" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 14
+	},
+/obj/item/prop/magazine/dirty/torn{
+	pixel_x = 5;
+	pixel_y = -7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"oC" = (
+/mob/living/carbon/human/farwa,
+/turf/open/gm/grass/grass1,
+/area/space)
+"oG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"oI" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/clipboard,
+/obj/item/paper,
+/obj/item/tool/pen/blue,
+/turf/open/floor/prison/red/southeast,
+/area/space)
+"oJ" = (
+/obj/structure/machinery/light/spot{
+	dir = 1;
+	pixel_y = 24
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/orange/north,
+/area/space)
+"oP" = (
+/obj/structure/bed/sofa/vert/grey/bot{
+	pixel_y = 0;
+	pixel_x = -15
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"oQ" = (
+/obj/structure/machinery/squeezer,
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"oT" = (
+/turf/open/floor/prison/blue/southwest,
+/area/space)
+"oU" = (
+/obj/structure/showcase{
+	breakable = 1;
+	density = 0;
+	desc = null;
+	icon_state = "igniter0";
+	name = "floor panel"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/obj/effect/decal/strata_decals/catwalk/prison,
+/obj/structure/reagent_dispensers/fueltank/spacecraft,
+/obj/structure/platform/metal/strata/west,
+/turf/open/floor/shiva/radiator_tile2,
+/area/space)
+"pb" = (
+/obj/structure/platform_decoration/metal/strata/west,
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"pc" = (
+/obj/structure/sign/safety/terminal{
+	pixel_x = -17
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -7;
+	pixel_y = 6
+	},
+/obj/item/folder/yellow{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/item/clothing/glasses/welding{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"pd" = (
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "trambridge_exit1";
+	name = "trambridge_exit1left"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"pe" = (
+/obj/structure/largecrate/random/case/double,
+/obj/structure/sign/poster/blacklight{
+	pixel_x = -2;
+	pixel_y = -25
+	},
+/turf/open/floor/plating/wood_broken4,
+/area/space)
+"pi" = (
+/turf/open/floor/almayer_hull/outerhull_dir/west{
+	color = "#424242"
+	},
+/area/space)
+"pk" = (
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"pm" = (
+/obj/structure/sign/safety/two{
+	pixel_x = -22
+	},
+/turf/open/floor/prison/blue/southwest,
+/area/space)
+"po" = (
+/obj/effect/decal/space_decals/space_objects/serb_frigate{
+	dir = 1;
+	pixel_x = -17;
+	pixel_y = 20
+	},
+/turf/open/space/basic,
+/area/space)
+"pu" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 4;
+	pixel_x = 6;
+	pixel_y = -2
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"px" = (
+/obj/structure/largecrate/machine/sleeper,
+/obj/structure/largecrate/random/mini/chest{
+	pixel_x = 0;
+	pixel_y = 14
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"py" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_y = 4
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"pB" = (
+/obj/item/card/id/visa{
+	desc = "A United Americas entry visa. A rare commodity out here on the rim.";
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/structure/roof/hybrisa/billboardsandsigns/billboardsmedium/billboard4{
+	dir = 4;
+	pixel_y = 32;
+	lazy_nodes = 0
+	},
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"pD" = (
+/obj/structure/largecrate/empty/case/double{
+	pixel_x = 1;
+	pixel_y = 11
+	},
+/obj/structure/largecrate/random/mini/small_case/c{
+	pixel_y = 0;
+	layer = 3.2;
+	pixel_x = -9
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"pI" = (
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/closed/wall/hybrisa/spaceport/unmeltable,
+/area/space)
+"pL" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#8e98a0"
+	},
+/obj/structure/machinery/computer/pod/old{
+	name = "Register";
+	pixel_x = 0;
+	pixel_y = 15
+	},
+/obj/item/spacecash/c20{
+	pixel_x = -3;
+	pixel_y = -1
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"pN" = (
+/obj/structure/platform/metal/strata/east,
+/turf/open/floor/strata/blue3,
+/area/space)
+"pO" = (
+/obj/item/tool/wet_sign{
+	pixel_x = -2;
+	pixel_y = -16
+	},
+/turf/open/floor/prison,
+/area/space)
+"pU" = (
+/obj/structure/closet/secure_closet/bar,
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"pW" = (
+/turf/open/floor/prison/darkyellow2,
+/area/space)
+"pZ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/surface/rack,
+/obj/item/storage/backpack/marine/satchel{
+	desc = "It's the heavy-duty black polymer kind. Time to take out the trash!";
+	icon = 'icons/obj/janitor.dmi';
+	icon_state = "trashbag3";
+	name = "trash bag";
+	pixel_x = 0;
+	pixel_y = 19
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"qb" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan5"
+	},
+/area/space)
+"qf" = (
+/turf/open/floor/plating/prison,
+/area/space)
+"qj" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/window/reinforced{
+	layer = 3.8
+	},
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"qp" = (
+/turf/closed/wall/hybrisa/spaceport,
+/area/space)
+"qq" = (
+/obj/structure/shuttle/diagonal{
+	dir = 6;
+	icon_state = "wall";
+	layer = 3
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"qs" = (
+/turf/open/floor/almayer_hull{
+	color = "#141414"
+	},
+/area/space)
+"qy" = (
+/obj/structure/largecrate/random/case/double{
+	pixel_y = -3
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/prop/server_equipment/laptop{
+	pixel_x = 1;
+	pixel_y = 10
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"qz" = (
+/turf/open/floor/prison/darkred2/southwest,
+/area/space)
+"qB" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 2
+	},
+/obj/structure/prop/void_marines/holoposter/on/neotheology{
+	pixel_x = 32
+	},
+/turf/open/floor/wood,
+/area/space)
+"qD" = (
+/obj/structure/window/framed/prison/reinforced/hull,
+/turf/open/floor/corsat/marked,
+/area/space)
+"qH" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8;
+	pixel_y = 9;
+	pixel_x = -4
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"qI" = (
+/turf/open/floor/prison/blue/northwest,
+/area/space)
+"qL" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/flashlight/lamp/green{
+	pixel_x = -1;
+	pixel_y = 8
+	},
+/obj/item/toy/dice{
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = -10;
+	pixel_y = 0
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"qO" = (
+/turf/open/floor/prison/blue/north,
+/area/space)
+"qP" = (
+/obj/structure/reagent_dispensers/winekeg{
+	pixel_x = -9;
+	pixel_y = 15
+	},
+/obj/structure/reagent_dispensers/winekeg{
+	pixel_x = 8;
+	pixel_y = 7
+	},
+/obj/structure/reagent_dispensers/winekeg{
+	pixel_x = -6;
+	pixel_y = -4
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"qQ" = (
+/obj/structure/platform/metal/strata/west,
+/obj/structure/machinery/light/spot/blue{
+	dir = 4;
+	pixel_x = 8
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"qT" = (
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"qU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/tool/match,
+/turf/open/floor/plating/prison,
+/area/space)
+"qZ" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 2
+	},
+/turf/open/floor/wood,
+/area/space)
+"ra" = (
+/turf/open/floor/strata/orange_edge/west,
+/area/space)
+"rf" = (
+/obj/structure/machinery/door/airlock/almayer/maint/reinforced/colony{
+	autoname = 1;
+	name = "autoname reinforced";
+	locked = 1;
+	req_one_access = null
+	},
+/turf/open/floor/plating,
+/area/space)
+"rg" = (
+/obj/structure/machinery/power/reactor{
+	pixel_y = -2;
+	pixel_x = -1
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"rl" = (
+/obj/effect/decal/space_decals/asteroids/meteors2{
+	pixel_x = 4;
+	pixel_y = -14
+	},
+/turf/open/space/basic,
+/area/space)
+"rq" = (
+/obj/structure/bed{
+	icon_state = "psychbed"
+	},
+/obj/item/bedsheet/orange,
+/turf/open/floor/wood/ship,
+/area/space)
+"rs" = (
+/obj/structure/flora/jungle/vines/heavy,
+/turf/open/gm/grass/grass1,
+/area/space)
+"ru" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/prison/red,
+/area/space)
+"ry" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 1
+	},
+/obj/item/tool/warning_cone{
+	pixel_y = 3;
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"rA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/turf/open/floor/prison/ramptop/north,
+/area/space)
+"rG" = (
+/obj/structure/platform/metal/strata/west,
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/dirt{
+	layer = 4
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"rH" = (
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 4
+	},
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 8
+	},
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"rI" = (
+/turf/open/floor/almayer/cargo_arrow,
+/area/space)
+"rR" = (
+/obj/structure/largecrate/random/barrel/brown,
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"rX" = (
+/obj/structure/largecrate/random/mini/small_case{
+	pixel_x = -10;
+	pixel_y = 7
+	},
+/obj/structure/largecrate/random/mini/small_case/c{
+	pixel_x = 11;
+	pixel_y = -1
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"rZ" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_2";
+	pixel_x = 6;
+	pixel_y = -1;
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"sb" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/item/reagent_container/food/snacks/candy{
+	pixel_x = 7;
+	pixel_y = 2
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"se" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -4;
+	pixel_y = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 4
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"st" = (
+/obj/structure/machinery/photocopier,
+/obj/item/tape/random{
+	pixel_y = 9;
+	pixel_x = -3
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"sw" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/plating/prison,
+/area/space)
+"sz" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	req_access = list(104,203)
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"sI" = (
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"sN" = (
+/obj/structure/bed/chair{
+	dir = 2;
+	pixel_y = 19;
+	pixel_x = -6
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"sO" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2
+	},
+/obj/structure/bed/chair/comfy/lime,
+/turf/open/floor/prison/green/west,
+/area/space)
+"sQ" = (
+/turf/open/floor/prison/bluecorner/east,
+/area/space)
+"sR" = (
+/obj/structure/platform{
+	density = 0;
+	dir = 1;
+	icon_state = "platform_deco"
+	},
+/turf/open/floor/prison/green/northeast,
+/area/space)
+"sU" = (
+/obj/structure/prop/invuln{
+	icon = 'icons/obj/structures/machinery/cryogenics.dmi';
+	icon_state = "body_scanner_open";
+	name = "broken hypersleep chamber";
+	desc = "The console on this reads the pod was opened from the inside."
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"sV" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = 4;
+	pixel_y = 10;
+	layer = 5
+	},
+/obj/structure/surface/rack,
+/obj/item/storage/bag/trash{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/obj/item/storage/bag/trash,
+/turf/open/floor/corsat,
+/area/space)
+"sW" = (
+/obj/structure/shuttle/diagonal{
+	dir = 9;
+	icon_state = "wall";
+	layer = 3
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"th" = (
+/turf/closed/shuttle/ert,
+/area/space)
+"ti" = (
+/obj/structure/surface/table/woodentable,
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	pixel_x = 4;
+	pixel_y = 7
+	},
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	pixel_x = -9;
+	pixel_y = 2
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"tj" = (
+/obj/structure/machinery/shower{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"tl" = (
+/turf/open/floor/prison/bluecorner,
+/area/space)
+"tm" = (
+/turf/open/floor/prison/red,
+/area/space)
+"tn" = (
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"tq" = (
+/obj/structure/machinery/light/spot,
+/obj/structure/surface/rack,
+/obj/item/clothing/suit/storage/hazardvest,
+/obj/item/clothing/suit/storage/hazardvest,
+/obj/item/clothing/suit/storage/hazardvest,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"tt" = (
+/turf/open/floor/prison/darkyellowcorners2/southwest,
+/area/space)
+"tC" = (
+/obj/structure/bed/sofa/vert/grey/top{
+	pixel_x = -15
+	},
+/turf/open/floor/prison/greencorner/north,
+/area/space)
+"tJ" = (
+/obj/structure/largecrate/supply/generator,
+/obj/structure/largecrate/random/mini/ammo{
+	pixel_x = -1;
+	pixel_y = 14
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/plating/prison,
+/area/space)
+"tS" = (
+/obj/structure/machinery/telecomms/relay/preset/tower{
+	pixel_y = 7;
+	color = "#757575"
+	},
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy1{
+	dir = 2;
+	color = "#5E201F"
+	},
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"tY" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/shuttle/dropship/light_grey_top_right,
+/area/space)
+"ub" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/machinery/computer/emails{
+	dir = 1;
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"uk" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -13;
+	pixel_y = 11
+	},
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"ut" = (
+/turf/open/floor/plating/kutjevo,
+/area/space)
+"ux" = (
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"uI" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"uN" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"uP" = (
+/obj/structure/pipes/standard/manifold/hidden/dark{
+	dir = 1
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"uQ" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 2
+	},
+/obj/effect/decal/cleanable/hybrisa/trash{
+	icon_state = "trash_3";
+	pixel_x = 14;
+	pixel_y = 2
+	},
+/turf/open/floor/prison/darkred2,
+/area/space)
+"uS" = (
+/obj/effect/decal/space_decals/space_objects/ihs_frigate{
+	dir = 4;
+	pixel_x = -9;
+	pixel_y = 2
+	},
+/turf/open/space/basic,
+/area/space)
+"vc" = (
+/obj/structure/machinery/space_heater,
+/turf/open/floor/plating/wood,
+/area/space)
+"vh" = (
+/turf/open/floor/prison/chapel_carpet/doubleside/north,
+/area/space)
+"vi" = (
+/turf/open/floor/interior/wood,
+/area/space)
+"vl" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	layer = 5.2
+	},
+/obj/effect/step_trigger/teleporter_vector/damage{
+	vector_x = 18
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"vt" = (
+/obj/effect/projector{
+	vector_x = -18
+	},
+/obj/structure/sign/safety/maint{
+	pixel_x = -20
+	},
+/turf/open/shuttle/plating,
+/area/space)
+"vv" = (
+/obj/structure/machinery/computer/atmos_alert,
+/obj/structure/surface/table/reinforced,
+/turf/open/floor/prison/red/north,
+/area/space)
+"vA" = (
+/turf/open/floor/prison/red/east,
+/area/space)
+"vF" = (
+/obj/structure/machinery/r_n_d/circuit_imprinter,
+/turf/open/floor/corsat/squares,
+/area/space)
+"vG" = (
+/obj/structure/platform_decoration/metal/strata/east,
+/turf/open/floor/strata/blue3,
+/area/space)
+"vM" = (
+/obj/structure/sign/safety/opens_up{
+	pixel_x = -22
+	},
+/turf/open/floor/prison/blue/west,
+/area/space)
+"vO" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"vP" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"vU" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/machinery/door/poddoor{
+	explo_proof = 1;
+	needs_power = 0;
+	unacidable = 1;
+	name = "\improper Lockdown";
+	emp_proof = 1
+	},
+/turf/closed/wall/hybrisa/spaceport/unmeltable,
+/area/space)
+"vV" = (
+/turf/open/floor/strata/orange_edge,
+/area/space)
+"vW" = (
+/obj/structure/machinery/power/smes/buildable,
+/obj/item/clothing/head/hardhat/dblue{
+	pixel_x = 1;
+	pixel_y = 8
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"wb" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"wc" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 2
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"wd" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = 7;
+	pixel_y = 5
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = -6;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = 0;
+	pixel_y = 6
+	},
+/obj/item/trash/cigbutt{
+	pixel_x = 5;
+	pixel_y = 2
+	},
+/obj/item/book/manual/security_space_law{
+	pixel_x = -9;
+	pixel_y = -3
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"wp" = (
+/obj/effect/decal/space_decals/asteroids/meteors0{
+	pixel_x = -10;
+	pixel_y = 12
+	},
+/turf/open/space/basic,
+/area/space)
+"wq" = (
+/obj/structure/surface/table/woodentable,
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	pixel_x = -15;
+	pixel_y = 4
+	},
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	pixel_x = 10;
+	pixel_y = 9
+	},
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = -3;
+	pixel_y = 2;
+	layer = 3.2
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"wt" = (
+/turf/open/floor/almayer_hull/outerhull_dir{
+	color = "#757575"
+	},
+/area/space)
+"wz" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_21";
+	pixel_y = 13;
+	pixel_x = -1
+	},
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"wE" = (
+/obj/structure/surface/table/woodentable,
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.8
+	},
+/turf/open/floor/prison/green/east,
+/area/space)
+"wF" = (
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 4
+	},
+/obj/item/storage/toolbox{
+	pixel_x = -11;
+	pixel_y = 10
+	},
+/obj/structure/sign/safety/electronics{
+	pixel_y = 32
+	},
+/obj/structure/sign/safety/high_voltage{
+	pixel_x = 13;
+	pixel_y = 32
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"wI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/prison/cell_stripe/north,
+/area/space)
+"xb" = (
+/obj/structure/machinery/computer/station_alert,
+/obj/structure/surface/table/reinforced,
+/turf/open/floor/prison/red/north,
+/area/space)
+"xc" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"xf" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/floor/plating/prison,
+/area/space)
+"xi" = (
+/obj/item/clothing/head/welding{
+	pixel_x = -15;
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"xj" = (
+/obj/structure/machinery/fuelcell_recycler/full,
+/turf/open/floor/corsat/plate,
+/area/space)
+"xn" = (
+/turf/open/floor/corsat/yellow,
+/area/space)
+"xo" = (
+/obj/structure/pipes/standard/manifold/hidden/dark{
+	dir = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	layer = 2.5
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"xp" = (
+/turf/closed/wall/r_wall/prison,
+/area/space)
+"xr" = (
+/obj/structure/platform{
+	density = 0;
+	dir = 4;
+	icon_state = "platform_deco"
+	},
+/turf/open/floor/prison/green/southeast,
+/area/space)
+"xu" = (
+/obj/structure/sign/nosmoking_1,
+/turf/closed/wall/hybrisa/spaceport/reinforced,
+/area/space)
+"xv" = (
+/obj/structure/platform_decoration/metal/strata/west,
+/obj/item/tool/warning_cone{
+	pixel_x = -21;
+	pixel_y = 3
+	},
+/turf/open/floor/strata/blue3,
+/area/space)
+"xw" = (
+/obj/structure/machinery/cell_charger,
+/obj/item/cell{
+	pixel_x = 6;
+	pixel_y = 8
+	},
+/obj/item/cell{
+	pixel_x = -9;
+	pixel_y = 14
+	},
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"xA" = (
+/obj/structure/closet/secure_closet/engineering_welding,
+/turf/open/floor/corsat/squares,
+/area/space)
+"xC" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	dir = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"xD" = (
+/obj/structure/bed/sofa/vert/white{
+	pixel_x = 15
+	},
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"xH" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/obj/structure/janitorialcart,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"xI" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_2";
+	pixel_x = 6;
+	pixel_y = -1;
+	dir = 8
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_2";
+	pixel_x = -10;
+	pixel_y = -1;
+	dir = 8
+	},
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"xT" = (
+/obj/structure/platform/metal/strata/east,
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"xY" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/item/tool/warning_cone{
+	pixel_x = -9;
+	pixel_y = 20
+	},
+/turf/open/floor/prison/ramptop/north,
+/area/space)
+"ya" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"yb" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/orange,
+/area/space)
+"yf" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/surface/table/almayer,
+/obj/item/toy/deck{
+	pixel_y = 6;
+	pixel_x = 7
+	},
+/obj/item/trash/cigbutt/ucigbutt{
+	layer = 3.7;
+	pixel_x = -9;
+	pixel_y = 6
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"yk" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Lockdown Shutters"
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"yr" = (
+/turf/open/floor/prison/green/southwest,
+/area/space)
+"yt" = (
+/turf/closed/shuttle,
+/area/space)
+"yw" = (
+/obj/structure/window/framed/prison/reinforced,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"yB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/obj/structure/sign/safety/three{
+	pixel_y = -30
+	},
+/obj/structure/sign/safety/storage{
+	pixel_x = 14;
+	pixel_y = -30
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_y = 4
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"yE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12;
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"yH" = (
+/obj/structure/stairs,
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 11;
+	vector_y = 7
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"yL" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"yM" = (
+/obj/item/frame/toolbox_tiles_sensor{
+	pixel_x = -7;
+	pixel_y = -10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"yQ" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = 4;
+	pixel_y = 10;
+	layer = 5
+	},
+/obj/structure/bed/chair{
+	dir = 8;
+	icon_state = "chair_alt"
+	},
+/turf/open/floor/corsat,
+/area/space)
+"yV" = (
+/turf/open/floor/prison/darkred2/northeast,
+/area/space)
+"yZ" = (
+/turf/open/floor/strata/orange_edge/north,
+/area/space)
+"ze" = (
+/turf/open/floor/prison/blue/southeast,
+/area/space)
+"zf" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/structure/machinery/hybrisa/coffee_machine{
+	pixel_x = -4;
+	pixel_y = 12
+	},
+/obj/item/reagent_container/food/drinks/coffeecup{
+	pixel_x = 10;
+	layer = 4;
+	pixel_y = 10
+	},
+/obj/item/tool/lighter/random{
+	pixel_x = -7;
+	pixel_y = 3
+	},
+/obj/item/ashtray/bronze{
+	icon_state = "ashtray_full_bl";
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"zi" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.8
+	},
+/obj/structure/bed/chair/comfy/lime{
+	dir = 1
+	},
+/turf/open/floor/prison/green/east,
+/area/space)
+"zp" = (
+/obj/effect/decal/space_decals/planets/penumbra{
+	pixel_x = -11;
+	pixel_y = 15
+	},
+/turf/open/space/basic,
+/area/space)
+"zt" = (
+/turf/open/floor/corsat/yellowcorner/west,
+/area/space)
+"zu" = (
+/obj/structure/machinery/vending/cola,
+/turf/open/floor/wood,
+/area/space)
+"zy" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan20"
+	},
+/area/space)
+"zC" = (
+/obj/structure/surface/rack,
+/obj/item/tool/weldingtool,
+/turf/open/floor/plating/prison,
+/area/space)
+"zF" = (
+/turf/open/floor/strata/orange_icorner/west,
+/area/space)
+"zI" = (
+/obj/structure/bed/chair/comfy/hybrisa/brown{
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"zL" = (
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"zN" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"zO" = (
+/obj/structure/machinery/mech_bay_recharge_port,
+/turf/open/floor/plating/prison,
+/area/space)
+"zW" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/obj/structure/sign/safety/synth_storage{
+	pixel_x = -20;
+	pixel_y = 7
+	},
+/obj/structure/sign/safety/storage{
+	pixel_y = -7;
+	pixel_x = -20
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"zY" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A";
+	dir = 10
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = -13;
+	color = "#FFA726"
+	},
+/turf/open/floor/plating,
+/area/space)
+"Ac" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/fernybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"Ae" = (
+/turf/open/floor/prison/greenfull/east,
+/area/space)
+"Ai" = (
+/obj/structure/platform/metal/strata,
+/obj/structure/platform/metal/strata/west,
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"Ak" = (
+/obj/structure/platform/metal/strata/west,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/prison/ramptop,
+/area/space)
+"Al" = (
+/turf/open/floor/prison/redcorner/east,
+/area/space)
+"Av" = (
+/obj/structure/window/framed/prison/reinforced,
+/obj/structure/machinery/door/poddoor/hybrisa/open_shutters,
+/turf/open/shuttle/plating,
+/area/space)
+"Ax" = (
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 8
+	},
+/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark2{
+	dir = 4
+	},
+/obj/structure/machinery/light,
+/turf/open/floor/corsat/plate,
+/area/space)
+"AC" = (
+/obj/item/clothing/under/marine/veteran/pmc/corporate/hybrisa,
+/obj/item/clothing/suit/storage/marine/veteran/pmc/light/corporate/lead,
+/obj/item/clothing/head/helmet/marine/veteran/pmc/corporate/hybrisa,
+/obj/item/storage/belt/gun/m4a3,
+/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
+/obj/item/ammo_magazine/rifle/ap,
+/obj/item/ammo_magazine/rifle/ap,
+/obj/item/ammo_magazine/rifle/ap,
+/obj/item/storage/belt/marine,
+/obj/structure/closet/secure_closet/security,
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"AD" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/weapon/baseballbat,
+/turf/open/floor/plating/prison,
+/area/space)
+"AE" = (
+/obj/structure/stairs/perspective{
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"AF" = (
+/turf/closed/shuttle/ert{
+	icon_state = "leftengine_3";
+	opacity = 0
+	},
+/area/space)
+"AJ" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/engidoor/glass/colony{
+	dir = 2;
+	autoname = 1
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"AK" = (
+/obj/structure/machinery/computer/mecha,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"AL" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"AM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spider/stickyweb,
+/turf/open/floor/plating/prison,
+/area/space)
+"AN" = (
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 5
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"AO" = (
+/obj/effect/decal/space_decals/planets/frozen{
+	pixel_x = -8;
+	pixel_y = 13
+	},
+/turf/open/space/basic,
+/area/space)
+"AS" = (
+/turf/open/floor/prison/darkredcorners2/north,
+/area/space)
+"Bh" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/tool/kitchen/tray{
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/obj/item/trash/plate{
+	pixel_x = -5;
+	pixel_y = 3
+	},
+/obj/item/trash/plate{
+	pixel_x = -3;
+	pixel_y = 5
+	},
+/obj/item/trash/plate{
+	pixel_x = -4;
+	pixel_y = 7
+	},
+/obj/item/tool/kitchen/utensil/fork{
+	pixel_x = 8;
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/fork{
+	pixel_x = 8;
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/fork{
+	pixel_x = 8;
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/fork{
+	pixel_x = 8;
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/spoon{
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/spoon{
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/spoon{
+	pixel_y = 5
+	},
+/obj/item/tool/kitchen/utensil/spoon{
+	pixel_y = 5
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Bl" = (
+/obj/item/storage/box/matches,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Bm" = (
+/obj/structure/surface/table/woodentable,
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	icon_state = "singulo";
+	pixel_x = 3;
+	pixel_y = 15;
+	anchored = 1
+	},
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	icon_state = "vodkatonicglass";
+	pixel_x = -8;
+	pixel_y = 6;
+	anchored = 1
+	},
+/turf/open/floor/wood,
+/area/space)
+"Bn" = (
+/obj/structure/largecrate/empty,
+/obj/structure/largecrate/random/mini/small_case/b{
+	pixel_x = 3;
+	pixel_y = 15
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"Bz" = (
+/obj/structure/surface/table/woodentable,
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.8
+	},
+/turf/open/floor/prison/green/west,
+/area/space)
+"BB" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/turf/open/floor/prison/darkbrown2/north,
+/area/space)
+"BC" = (
+/turf/open/floor/prison/red/west,
+/area/space)
+"BE" = (
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"BF" = (
+/obj/item/device/flashlight/lantern{
+	pixel_x = -6;
+	pixel_y = 14
+	},
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/item/device/flashlight/lantern{
+	pixel_x = 6;
+	pixel_y = 16
+	},
+/obj/item/device/flashlight/lantern{
+	pixel_x = 6;
+	pixel_y = 4
+	},
+/obj/item/device/flashlight/lantern{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"BG" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"BU" = (
+/turf/open/floor/wood/ship,
+/area/space)
+"Cb" = (
+/obj/structure/bed/sofa/vert/grey/top,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"Cc" = (
+/turf/open/floor/strata/orange_edge/southeast,
+/area/space)
+"Cg" = (
+/obj/structure/prop/ice_colony/ground_wire,
+/obj/item/tool/warning_cone{
+	pixel_x = -3;
+	pixel_y = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Ck" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"Cn" = (
+/obj/structure/bed/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"Co" = (
+/turf/open/floor/prison/darkyellowcorners2/east,
+/area/space)
+"Cs" = (
+/obj/structure/bed/chair{
+	dir = 2;
+	pixel_x = -3;
+	pixel_y = 2
+	},
+/obj/structure/sign/nosmoking_1{
+	pixel_y = 32;
+	layer = 2.8
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Ct" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Cu" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan27";
+	opacity = 0
+	},
+/area/space)
+"Cx" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/prop/hybrisa/airport/refuelinghose{
+	layer = 1;
+	pixel_x = -12;
+	pixel_y = -12
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"CA" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = 1;
+	pixel_y = 10
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"CB" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/ob_ammo/ob_fuel{
+	desc = "leaked a bit of fuel, but its still functional, right?";
+	name = "slightly punctured solid fuel"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/plating/prison,
+/area/space)
+"CE" = (
+/turf/closed/wall/kutjevo/rock,
+/area/space)
+"CF" = (
+/obj/structure/window/reinforced{
+	layer = 3.8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"CI" = (
+/turf/open/floor/hybrisa/metal/yellow_warning_floor,
+/area/space)
+"CP" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 4
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"CR" = (
+/turf/open/floor/corsat/plate,
+/area/space)
+"CV" = (
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"CZ" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = 4;
+	pixel_y = 10;
+	layer = 5;
+	dir = 4
+	},
+/obj/structure/machinery/light/small,
+/obj/structure/surface/table/almayer,
+/obj/item/fuel_cell{
+	pixel_x = -7;
+	pixel_y = 5
+	},
+/obj/item/fuel_cell{
+	pixel_x = 7;
+	pixel_y = 12
+	},
+/turf/open/floor/plating/kutjevo,
+/area/space)
+"Db" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_29";
+	pixel_y = 3;
+	pixel_x = 4
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"Dc" = (
+/turf/open/floor/strata/orange_edge/east,
+/area/space)
+"Dg" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"Di" = (
+/obj/structure/largecrate/random/barrel/white,
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Dj" = (
+/turf/open/floor/almayer_hull/outerhull_dir/west{
+	color = "#141414"
+	},
+/area/space)
+"Dm" = (
+/turf/open/floor/prison/red/north,
+/area/space)
+"Dn" = (
+/obj/item/clothing/head/beret/cm/red{
+	pixel_x = -17;
+	pixel_y = 11
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = -13;
+	color = "#FFA726"
+	},
+/turf/open/floor/plating,
+/area/space)
+"Du" = (
+/obj/structure/closet/crate/trashcart{
+	opened = 1;
+	pixel_y = 4;
+	pixel_x = 0
+	},
+/obj/item/hybrisa/misc/trash_bag_full_prop{
+	pixel_x = 0;
+	pixel_y = 15
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"Dx" = (
+/obj/structure/shuttle/diagonal{
+	dir = 5;
+	layer = 3
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"DD" = (
+/obj/structure/flora/jungle/alienplant1,
+/turf/open/gm/grass/grass1,
+/area/space)
+"DH" = (
+/obj/effect/decal/space_decals/asteroids/meteors3,
+/turf/open/space/basic,
+/area/space)
+"DM" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan_leftengine"
+	},
+/area/space)
+"DQ" = (
+/obj/structure/machinery/door/window/brigdoor/southright{
+	req_access = null
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"Ea" = (
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"Eh" = (
+/obj/structure/closet/emcloset,
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Eo" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1
+	},
+/obj/item/pamphlet/skill/powerloader{
+	pixel_x = 5;
+	pixel_y = 30
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Et" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/window/reinforced{
+	layer = 3.8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"Ew" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_10";
+	pixel_x = -2;
+	pixel_y = 1
+	},
+/turf/open/floor/strata/orange_cover,
+/area/space)
+"Ex" = (
+/obj/structure/pipes/standard/simple/visible/green{
+	pixel_x = -9;
+	pixel_y = 1;
+	color = "#006b00";
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/visible/green{
+	pixel_y = 1;
+	color = "#006b00";
+	dir = 4
+	},
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"Ey" = (
+/obj/structure/window/framed/prison/reinforced,
+/turf/open/floor/corsat/marked,
+/area/space)
+"Ez" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/cigbutt{
+	pixel_x = -8;
+	pixel_y = 2
+	},
+/obj/item/trash/cigbutt{
+	pixel_x = 5;
+	pixel_y = 12
+	},
+/obj/item/trash/cigbutt{
+	icon_state = "ucigbutt";
+	pixel_x = 3;
+	pixel_y = -1
+	},
+/obj/item/tool/match,
+/turf/open/floor/plating/prison,
+/area/space)
+"EE" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/corsat/squares,
+/area/space)
+"EG" = (
+/obj/structure/bed/chair/wood/normal{
+	dir = 1;
+	pixel_x = -6
+	},
+/obj/structure/bed/chair/wood/normal{
+	dir = 1;
+	pixel_x = 15
+	},
+/turf/open/floor/prison/floor_plate,
+/area/space)
+"EH" = (
+/turf/open/floor/wood,
+/area/space)
+"EI" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"EP" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/obj/item/stack/sheet/metal/large_stack{
+	pixel_x = -3;
+	pixel_y = 12
+	},
+/obj/item/tool/weldingtool{
+	pixel_x = -7;
+	pixel_y = -7
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"EV" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "docstripingdir";
+	color = "#d3d3d3"
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"EX" = (
+/obj/structure/machinery/door/airlock/almayer/maint/colony/autoname,
+/turf/open/floor/corsat,
+/area/space)
+"EZ" = (
+/turf/open/floor/corsat/whitebluefull/southwest,
+/area/space)
+"Ff" = (
+/turf/open/floor/prison/redcorner,
+/area/space)
+"Fg" = (
+/turf/closed/wall/hybrisa/spaceport/unmeltable,
+/area/space)
+"Fj" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"Fo" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 1
+	},
+/turf/open/shuttle/black,
+/area/space)
+"Fp" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12;
+	dir = 9
+	},
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/mechanical,
+/turf/open/floor/plating/prison,
+/area/space)
+"Fr" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12
+	},
+/obj/item/device/flashlight/lamp/tripod/grey{
+	pixel_x = -16;
+	pixel_y = 17
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Ft" = (
+/obj/item/trash/cigbutt{
+	pixel_x = -16;
+	pixel_y = 10
+	},
+/turf/open/floor/prison/darkredcorners2/east,
+/area/space)
+"Fw" = (
+/turf/open/floor/prison/blue/east,
+/area/space)
+"Fz" = (
+/turf/open/mars_cave/mars_cave_12,
+/area/space)
+"FA" = (
+/obj/structure/sign/safety/bulkhead_door,
+/obj/structure/sign/safety/airlock{
+	pixel_x = 11
+	},
+/turf/closed/wall/hybrisa/spaceport/reinforced,
+/area/space)
+"FB" = (
+/obj/structure/platform/metal/strata,
+/obj/structure/platform/metal/strata/east,
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"FD" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/corsat/box,
+/area/space)
+"FF" = (
+/obj/structure/machinery/power/apc/almayer/south,
+/obj/structure/prop/invuln/fusion_reactor{
+	pixel_x = -1;
+	pixel_y = -3;
+	name = "\improper L-12 smallcraft fusion reactor";
+	desc = "A fusion reactor designed for small-capacity civilian shuttles. Takes fuel cells and converts them into electrical energy. This model produces much less heat than its older brothers, but still maintains efficiency."
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"FI" = (
+/obj/structure/bed/chair{
+	pixel_x = -5;
+	pixel_y = 12
+	},
+/obj/item/newspaper{
+	pixel_x = 11;
+	pixel_y = 8
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"FJ" = (
+/obj/structure/machinery/photocopier{
+	anchored = 0
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"FK" = (
+/turf/open/floor/almayer_hull{
+	color = "#424242"
+	},
+/area/space)
+"FQ" = (
+/turf/open/floor/prison/blue,
+/area/space)
+"FV" = (
+/obj/structure/machinery/atm{
+	icon = 'icons/obj/structures/props/atm.dmi';
+	pixel_x = 9;
+	pixel_y = 11
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"FW" = (
+/turf/open/floor/almayer_hull/outerhull_dir/north{
+	color = "#757575"
+	},
+/area/space)
+"FY" = (
+/obj/item/trash/cigbutt{
+	pixel_x = -3;
+	pixel_y = 9
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"Ga" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Ge" = (
+/obj/structure/bed/sofa/vert/grey/bot{
+	pixel_y = 0;
+	pixel_x = -15
+	},
+/turf/open/floor/prison/greencorner,
+/area/space)
+"Gg" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A"
+	},
+/turf/open/floor/plating,
+/area/space)
+"Gh" = (
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"Gj" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 4
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/safety/hvac_old{
+	pixel_x = 8;
+	pixel_y = 32
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Gl" = (
+/turf/open/floor/prison/greencorner/north,
+/area/space)
+"Gm" = (
+/turf/open/floor/corsat/box,
+/area/space)
+"Gq" = (
+/obj/structure/bed/sofa/vert/grey/top{
+	pixel_x = -15
+	},
+/obj/structure/prop/void_marines/holoposter/on/asters{
+	pixel_y = 32;
+	pixel_x = 16
+	},
+/turf/open/floor/prison,
+/area/space)
+"Gu" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice5";
+	pixel_y = 14
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Gw" = (
+/obj/item/stack/sheet/metal,
+/turf/open/floor/plating/prison,
+/area/space)
+"Gx" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_x = -3
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/obj/structure/prop/invuln{
+	desc = "harmless exhaust discharge from a broken pipeline";
+	icon = 'icons/effects/effects.dmi';
+	icon_state = "smoke";
+	name = "exhaust";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Gz" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = 0;
+	pixel_y = 10
+	},
+/turf/open/floor/prison/chapel_carpet/doubleside/north,
+/area/space)
+"GA" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 5;
+	color = "#66BB6A"
+	},
+/turf/open/floor/plating,
+/area/space)
+"GB" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"GK" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/reagent_container/food/snacks/meatpie,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"GN" = (
+/obj/structure/machinery/light/spot/blue{
+	dir = 4;
+	pixel_x = 8
+	},
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"GR" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/obj/structure/sign/poster/safety{
+	pixel_x = -16;
+	pixel_y = 32
+	},
+/obj/structure/surface/rack,
+/obj/item/tool/wirecutters,
+/obj/item/tool/shovel/snow,
+/turf/open/floor/plating/prison,
+/area/space)
+"GW" = (
+/obj/structure/platform,
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/plating,
+/area/space)
+"GX" = (
+/turf/open/floor/prison,
+/area/space)
+"GY" = (
+/obj/structure/bed/chair{
+	dir = 4;
+	pixel_y = 10;
+	pixel_x = 3
+	},
+/turf/open/floor/plating/wood_broken6,
+/area/space)
+"Hb" = (
+/turf/open/floor/plating,
+/area/space)
+"He" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"Hi" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Hl" = (
+/obj/structure/platform/metal/strata/east,
+/obj/structure/largecrate/empty/secure,
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"Hn" = (
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"Hp" = (
+/obj/item/clothing/accessory/armband/medgreen{
+	pixel_x = -7
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Hw" = (
+/obj/structure/platform/metal/strata,
+/obj/item/tool/warning_cone{
+	pixel_x = -9;
+	pixel_y = 20
+	},
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"HI" = (
+/turf/open/floor/prison/darkyellow2/east,
+/area/space)
+"HL" = (
+/obj/structure/prop/void_marines/holoposter/on/ironhammer{
+	pixel_y = 32;
+	pixel_x = 15
+	},
+/turf/open/floor/strata/orange_edge/north,
+/area/space)
+"HN" = (
+/obj/structure/prop/hybrisa/misc/fake/heavydutywire/heavy2{
+	color = "#5E201F"
+	},
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"HP" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1
+	},
+/obj/structure/prop/invuln{
+	icon = 'icons/obj/structures/machinery/cryogenics.dmi';
+	icon_state = "body_scanner_closed";
+	name = "broken hypersleep chamber";
+	desc = "You just can make out the shape of a man inside this. The pod reads no lifesigns.";
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/reagent_container/food/drinks/cans/beer{
+	layer = 4.1;
+	pixel_x = 8;
+	pixel_y = 10
+	},
+/obj/item/trash/candle{
+	layer = 4.1;
+	pixel_x = 2;
+	pixel_y = 3
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"HR" = (
+/obj/structure/platform/kutjevo/rock{
+	dir = 1
+	},
+/obj/structure/platform/kutjevo/rock{
+	dir = 8
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"Ib" = (
+/obj/structure/disposalpipe/segment,
+/obj/structure/prop/invuln/overhead_pipe{
+	layer = 2;
+	pixel_x = 9;
+	color = "#FFA726"
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 4;
+	color = "#5C6BC0"
+	},
+/turf/open/floor/plating,
+/area/space)
+"Ii" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan25"
+	},
+/area/space)
+"Il" = (
+/turf/open/floor/almayer_hull/outerhull_dir/northwest{
+	color = "#424242"
+	},
+/area/space)
+"In" = (
+/turf/closed/shuttle/ert{
+	icon_state = "leftengine_1";
+	opacity = 0
+	},
+/area/space)
+"Io" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Hangar Bay Two";
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Ip" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/storage/fancy/candle_box{
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/obj/item/tool/lighter/random{
+	pixel_x = -5;
+	pixel_y = 8
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"Iq" = (
+/turf/open/shuttle/plating,
+/area/space)
+"Is" = (
+/turf/open/floor/prison/darkyellow2/north,
+/area/space)
+"It" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Iu" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_y = 14
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_y = -18
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Ix" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Iz" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/structure/machinery/faxmachine{
+	pixel_x = 2;
+	pixel_y = 5
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"IA" = (
+/obj/structure/platform/metal/strata/east,
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"IO" = (
+/obj/item/storage/firstaid/regular{
+	pixel_y = 28;
+	pixel_x = 1;
+	anchored = 1;
+	name = "wall first-aid kit"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"IP" = (
+/obj/structure/surface/table/reinforced,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"IQ" = (
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"IS" = (
+/obj/structure/pipes/standard/simple/hidden/dark,
+/obj/item/fuel_cell/used,
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"IV" = (
+/obj/structure/bed/bedroll,
+/turf/open/floor/plating/wood,
+/area/space)
+"Jb" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 8
+	},
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/turf/open/floor/plating/catwalk,
+/area/space)
+"Jd" = (
+/obj/effect/decal/space_decals/carps/carps_school1{
+	pixel_x = 11;
+	pixel_y = 11
+	},
+/turf/open/space/basic,
+/area/space)
+"Jj" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/item/reagent_container/food/drinks/cans/classcola{
+	pixel_y = 6;
+	pixel_x = 10
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Jq" = (
+/turf/open/floor/almayer_hull/outerhull_dir/southwest{
+	color = "#424242"
+	},
+/area/space)
+"Ju" = (
+/obj/structure/mirror{
+	pixel_y = 30;
+	pixel_x = -1
+	},
+/obj/item/stool{
+	pixel_x = 6;
+	pixel_y = 7
+	},
+/turf/open/floor/hybrisa/carpet/carpetgreendeco,
+/area/space)
+"Jx" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"JB" = (
+/obj/structure/surface/table/almayer,
+/obj/item/circuitboard/computer/mecha_control{
+	pixel_x = 4;
+	pixel_y = 6
+	},
+/obj/structure/prop/mech/hydralic_clamp{
+	pixel_x = 2;
+	pixel_y = -12
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"JD" = (
+/obj/structure/sign/poster/wylogo{
+	pixel_y = 32
+	},
+/turf/open/floor/prison/blue/north,
+/area/space)
+"JE" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Hangar Bay Seven";
+	dir = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"JF" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	dir = 1
+	},
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "trambridge_exit1"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"JG" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"JJ" = (
+/turf/open/shuttle/plating{
+	color = "#616161"
+	},
+/area/space)
+"JN" = (
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"JP" = (
+/obj/structure/blocker/invisible_wall,
+/turf/closed/wall/hybrisa/spaceport/unmeltable,
+/area/space)
+"JS" = (
+/obj/structure/sink{
+	pixel_y = 24;
+	layer = 3.1
+	},
+/obj/structure/mirror{
+	pixel_y = 35;
+	pixel_x = -1
+	},
+/turf/open/floor/corsat/whitebluefull/southwest,
+/area/space)
+"JT" = (
+/obj/structure/machinery/vending/snack{
+	density = 0;
+	pixel_y = 16
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"JX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"JZ" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/prop/mech/parts/ripley_left_arm{
+	pixel_x = -9;
+	pixel_y = 4
+	},
+/obj/item/storage/toolbox/electrical{
+	pixel_x = 5;
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Kk" = (
+/obj/structure/machinery/power/smes/buildable,
+/turf/open/floor/corsat/marked,
+/area/space)
+"Kl" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/corsat/arrow_north,
+/area/space)
+"Kp" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic/autoname{
+	dir = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Kq" = (
+/turf/open/floor/corsat/marked,
+/area/space)
+"Kr" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 8
+	},
+/turf/open/gm/grass/grass1,
+/area/space)
+"Ks" = (
+/turf/open/floor/prison/blue/northeast,
+/area/space)
+"KD" = (
+/turf/open/shuttle/escapepod,
+/area/space)
+"KF" = (
+/obj/structure/platform/metal/strata/west,
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"KG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/cigbutt{
+	pixel_x = 5;
+	pixel_y = -1
+	},
+/obj/item/trash/cigbutt{
+	pixel_x = -8;
+	pixel_y = 23
+	},
+/obj/item/trash/cigbutt{
+	icon_state = "ucigbutt";
+	pixel_x = -5;
+	pixel_y = 5
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"KJ" = (
+/obj/structure/roof/hybrisa/billboardsandsigns/billboardsmedium/billboard3{
+	pixel_y = 34;
+	dir = 8;
+	lazy_nodes = 0;
+	layer = 3
+	},
+/turf/open/floor/prison/darkyellow2/north,
+/area/space)
+"KR" = (
+/obj/structure/sign/poster/wylogo{
+	pixel_y = 32
+	},
+/turf/open/floor/prison/green/north,
+/area/space)
+"KS" = (
+/obj/item/bananapeel,
+/turf/open/gm/grass/grass1,
+/area/space)
+"KT" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan_rightengine"
+	},
+/area/space)
+"KV" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/prison/red/northwest,
+/area/space)
+"Lb" = (
+/obj/item/stool{
+	icon_state = "stool_alt";
+	pixel_x = -3;
+	pixel_y = 8
+	},
+/turf/open/floor/wood,
+/area/space)
+"Lf" = (
+/obj/structure/cargo_container/wy/mid{
+	pixel_y = -17;
+	opacity = 0;
+	layer = 2.9
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Lj" = (
+/obj/item/stool{
+	icon_state = "stool_alt";
+	pixel_x = -2;
+	pixel_y = 12
+	},
+/turf/open/floor/wood,
+/area/space)
+"Lm" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_x = -3
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = -6;
+	layer = 5
+	},
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/plating/prison,
+/area/space)
+"Lq" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"Lr" = (
+/turf/open/floor/corsat/yellowcorner,
+/area/space)
+"Ls" = (
+/turf/open/gm/grass/grass1,
+/area/space)
+"Lv" = (
+/obj/structure/barricade/handrail,
+/turf/open/floor/prison/greenfull/east,
+/area/space)
+"Lz" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#8e98a0"
+	},
+/obj/structure/prop/server_equipment/laptop{
+	pixel_x = -8;
+	pixel_y = 7;
+	icon_state = "laptop_on"
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = 8;
+	pixel_y = 9
+	},
+/turf/open/floor/hybrisa/carpet/carpetgreendeco,
+/area/space)
+"LC" = (
+/obj/structure/flora/grass/tallgrass/desert/corner{
+	dir = 6
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"LJ" = (
+/obj/structure/curtain/red,
+/turf/open/floor/hybrisa/carpet/carpetgreendeco,
+/area/space)
+"LM" = (
+/turf/closed/shuttle/ert{
+	icon_state = "rightengine_1";
+	opacity = 0
+	},
+/area/space)
+"LO" = (
+/obj/structure/surface/table/woodentable,
+/obj/structure/machinery/chem_dispenser/soda/beer{
+	dir = 8
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"LP" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 14
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"LS" = (
+/obj/structure/machinery/door/window/brigdoor/northright,
+/turf/open/floor/corsat/yellowcorner/west,
+/area/space)
+"LT" = (
+/turf/open/floor/prison/bluecorner/west,
+/area/space)
+"LW" = (
+/obj/structure/machinery/power/port_gen/pacman,
+/turf/open/floor/corsat,
+/area/space)
+"LZ" = (
+/turf/open/auto_turf/sand/layer2,
+/area/space)
+"Mc" = (
+/obj/structure/platform_decoration/metal/strata/north,
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 5
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"Md" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/obj/structure/barricade/handrail{
+	pixel_y = 5
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Mo" = (
+/obj/structure/platform/metal/strata,
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"Mp" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	damage_cap = 50000;
+	name = "\improper Chief Engineer's Bunk";
+	no_panel = 1
+	},
+/turf/open/floor/corsat/marked,
+/area/space)
+"Mw" = (
+/turf/open/floor/prison/darkred2/northwest,
+/area/space)
+"Mx" = (
+/obj/structure/machinery/big_computers/messaging_server/black,
+/obj/structure/prop/hybrisa/misc/machinery/screens/multimonitormedium_off{
+	pixel_x = 3;
+	pixel_y = 32
+	},
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_25";
+	pixel_x = 1;
+	pixel_y = 19
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"MC" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/prison/green/southeast,
+/area/space)
+"MD" = (
+/obj/structure/surface/rack{
+	color = "#8B7B5B"
+	},
+/obj/item/fishing_pole,
+/obj/item/fishing_pole{
+	pixel_x = -6
+	},
+/obj/item/fishing_pole{
+	pixel_x = 8;
+	pixel_y = 2
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"ME" = (
+/turf/open/floor/corsat/yellowcorner/north,
+/area/space)
+"MF" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/grille{
+	icon_state = "brokengrille";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"MH" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#b7b8b2"
+	},
+/obj/item/prop/almayer/handheld1{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/structure/phone_base/rotary{
+	pixel_x = 9;
+	pixel_y = 8;
+	phone_category = "Zenith";
+	phone_id = "Security"
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"MI" = (
+/obj/structure/largecrate/random/mini/small_case{
+	pixel_x = -19;
+	pixel_y = 0
+	},
+/turf/open/floor/hybrisa/misc/spaceport1,
+/area/space)
+"MJ" = (
+/obj/structure/pipes/standard/simple/visible/green{
+	pixel_x = -9;
+	pixel_y = 1;
+	color = "#006b00";
+	dir = 6
+	},
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"MK" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/wood,
+/area/space)
+"MP" = (
+/obj/structure/machinery/door/window/northleft{
+	req_access_txt = "31"
+	},
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"MU" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Lockdown Shutters"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"MW" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"MX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 14
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Nd" = (
+/obj/item/storage/briefcase{
+	pixel_y = 18;
+	pixel_x = 15
+	},
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"Nf" = (
+/turf/open/space/basic,
+/area/space)
+"Ng" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1
+	},
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_y = 28
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Nh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/storage/box/matches{
+	pixel_x = -14;
+	pixel_y = 7
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Nk" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_x = -4;
+	pixel_y = 17
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"No" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Np" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/folder/black_random,
+/turf/open/floor/prison/red,
+/area/space)
+"Nr" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/obj/effect/decal/strata_decals/grime/grime3,
+/turf/open/floor/plating/prison,
+/area/space)
+"NA" = (
+/obj/structure/flora/bush/desert{
+	icon_state = "tree_4"
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"NC" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/obj/structure/sign/safety/stairs{
+	pixel_x = 8;
+	pixel_y = -30
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/invuln/lattice_prop{
+	dir = 1;
+	icon_state = "lattice-simple";
+	pixel_x = -16;
+	pixel_y = -1
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice2";
+	pixel_x = -16;
+	pixel_y = 27
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"NF" = (
+/obj/item/clothing/suit/poncho/green,
+/obj/item/clothing/suit/poncho/red,
+/obj/item/clothing/suit/suspenders,
+/obj/item/clothing/head/pirate,
+/obj/structure/closet,
+/turf/open/floor/plating/wood,
+/area/space)
+"NH" = (
+/obj/item/device/radio{
+	pixel_y = 9;
+	pixel_x = 3
+	},
+/obj/item/tank/emergency_oxygen/engi{
+	pixel_x = -10;
+	pixel_y = 6
+	},
+/obj/structure/machinery/light,
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"NI" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	indestructible = 1;
+	name = "Lockdown Shutters"
+	},
+/turf/open/floor/hybrisa/metal/yellow_warning_floor,
+/area/space)
+"NS" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/item/fuel_cell,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"NT" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_y = 12;
+	pixel_x = 1
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"NV" = (
+/obj/structure/stairs,
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Oe" = (
+/obj/structure/machinery/big_computers/messaging_server/brown{
+	dir = 1
+	},
+/obj/item/device/toner{
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Oi" = (
+/obj/structure/largecrate/random/barrel/red,
+/obj/structure/largecrate/random/barrel/green{
+	pixel_x = 5;
+	pixel_y = -18
+	},
+/obj/structure/largecrate/random/barrel/blue{
+	pixel_x = -23;
+	pixel_y = 7
+	},
+/obj/structure/largecrate/random/barrel/black{
+	pixel_x = -19;
+	pixel_y = -18
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Oq" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/multi_tiles,
+/area/space)
+"Or" = (
+/obj/structure/surface/table/almayer,
+/obj/item/toy/deck/uno{
+	pixel_x = -8;
+	pixel_y = 7
+	},
+/obj/item/storage/fancy/cigarettes/balaji{
+	pixel_x = 5;
+	pixel_y = 13
+	},
+/obj/item/storage/fancy/cigar/matchbook/koorlander{
+	pixel_x = 5;
+	pixel_y = -1
+	},
+/turf/open/floor/plating/wood_broken5,
+/area/space)
+"Ou" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice10";
+	pixel_y = 14
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Ox" = (
+/obj/structure/platform/metal/strata/east,
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"Oz" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/reagent_container/food/snacks/meatballsoup{
+	pixel_x = 0;
+	pixel_y = 7
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"OA" = (
+/obj/structure/platform/metal/strata/east,
+/obj/item/fuel_cell,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"OI" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/prison/darkyellow2/northeast,
+/area/space)
+"OJ" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/structure/machinery/computer/emails{
+	dir = 8;
+	pixel_y = 6
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"OK" = (
+/turf/open/floor/prison/green,
+/area/space)
+"OP" = (
+/obj/structure/sign/safety/six{
+	pixel_y = 30;
+	pixel_x = 8
+	},
+/turf/open/floor/prison/blue/north,
+/area/space)
+"OW" = (
+/obj/structure/largecrate/empty/case/double,
+/turf/open/floor/hybrisa/tile/tilebeige,
+/area/space)
+"Pc" = (
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"Pd" = (
+/turf/open/floor/almayer_hull/outerhull_dir/north,
+/area/space)
+"Pf" = (
+/obj/structure/sign/safety/hvac_old{
+	pixel_x = 8;
+	pixel_y = -32
+	},
+/obj/structure/grille{
+	icon_state = "brokengrille";
+	density = 0
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Ph" = (
+/obj/structure/machinery/vending/cigarette/wy/free,
+/turf/open/floor/plating/wood,
+/area/space)
+"Pk" = (
+/obj/structure/closet/wardrobe/chaplain_black,
+/turf/open/floor/interior/wood,
+/area/space)
+"Po" = (
+/obj/structure/sign/poster/safety{
+	pixel_y = 32
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Pp" = (
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"Pq" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4;
+	pixel_y = 9;
+	pixel_x = 3
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Pz" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"PC" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.8
+	},
+/obj/structure/bed/chair/comfy/lime,
+/turf/open/floor/prison/green/east,
+/area/space)
+"PE" = (
+/obj/structure/platform/metal/strata/west,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"PJ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/spider/stickyweb,
+/turf/open/floor/plating/prison,
+/area/space)
+"PM" = (
+/obj/vehicle/powerloader{
+	layer = 5
+	},
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/space)
+"PN" = (
+/turf/open/floor/prison/darkyellow2/northwest,
+/area/space)
+"PP" = (
+/obj/structure/machinery/door/morgue{
+	name = "hull";
+	dir = 2
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"PR" = (
+/obj/structure/machinery/floodlight/landing{
+	name = "bolted floodlight"
+	},
+/turf/open/mars_cave/mars_cave_11,
+/area/space)
+"PV" = (
+/obj/structure/platform_decoration/metal/strata/north,
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"PW" = (
+/obj/structure/prop/void_marines/holoposter/on/med{
+	pixel_y = -32;
+	pixel_x = 15
+	},
+/turf/open/floor/strata/orange_edge,
+/area/space)
+"Qe" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Qi" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = 6;
+	pixel_y = 12;
+	dir = 4
+	},
+/turf/closed/wall/r_wall/prison,
+/area/space)
+"Qk" = (
+/turf/open/floor/prison/darkbrown2,
+/area/space)
+"Qm" = (
+/turf/open/floor/almayer_hull/outerhull_dir/northwest{
+	color = "#757575"
+	},
+/area/space)
+"Qr" = (
+/obj/effect/decal/cleanable/ash{
+	pixel_x = 2;
+	pixel_y = 16
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Qt" = (
+/turf/open/floor/corsat/yellow/north,
+/area/space)
+"Qw" = (
+/obj/effect/decal/cleanable/blood/oil/streak,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"QA" = (
+/obj/effect/decal/space_decals/space_objects/oberth_frigate{
+	dir = 4;
+	pixel_x = 18;
+	pixel_y = 9
+	},
+/turf/open/space/basic,
+/area/space)
+"QB" = (
+/obj/item/tool/warning_cone{
+	pixel_x = 5;
+	pixel_y = 13
+	},
+/obj/structure/machinery/light/spot/blue{
+	dir = 8;
+	pixel_x = -8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"QC" = (
+/turf/open/floor/prison/darkred2/southeast,
+/area/space)
+"QH" = (
+/obj/structure/platform/metal/strata/west,
+/obj/structure/machinery/light/spot/blue{
+	dir = 4;
+	pixel_x = 8
+	},
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"QP" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 14
+	},
+/obj/structure/closet/emcloset,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"QV" = (
+/obj/structure/toilet{
+	pixel_y = 16
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"QX" = (
+/obj/structure/machinery/vending/coffee{
+	pixel_y = 18;
+	density = 0
+	},
+/turf/open/floor/prison/green/north,
+/area/space)
+"QY" = (
+/obj/structure/stairs{
+	dir = 8
+	},
+/obj/structure/prop/invuln/darkness,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Ra" = (
+/obj/structure/sign/safety/opens_up{
+	pixel_x = 7;
+	pixel_y = 32
+	},
+/turf/open/floor/prison/blue/north,
+/area/space)
+"Rd" = (
+/obj/structure/largecrate/empty/case/double,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"Re" = (
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"Ri" = (
+/obj/structure/barricade/handrail{
+	dir = 1
+	},
+/turf/open/floor/prison/greenfull/east,
+/area/space)
+"Rm" = (
+/obj/structure/bed/chair,
+/obj/item/prop/helmetgarb/rosary,
+/turf/open/floor/prison/chapel_carpet,
+/area/space)
+"Rt" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/obj/item/reagent_container/glass/bucket/janibucket{
+	pixel_x = 2;
+	pixel_y = 11
+	},
+/obj/item/tool/mop{
+	pixel_x = -3;
+	pixel_y = 4
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Ru" = (
+/obj/structure/sign/nosmoking_1{
+	pixel_y = 0;
+	pixel_x = -30
+	},
+/turf/open/floor/plating/wood_broken3,
+/area/space)
+"Rw" = (
+/mob/living/carbon/human/neaera,
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"Rx" = (
+/obj/structure/prop/dam/wide_boulder/boulder1{
+	pixel_x = -1;
+	pixel_y = 19
+	},
+/turf/open/auto_turf/sand/layer1,
+/area/space)
+"Ry" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/structure/reagent_dispensers/fueltank/spacecraft,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"RB" = (
+/obj/structure/prop/invuln/joey{
+	pixel_y = 6
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"RE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/safety/bathunisex{
+	pixel_x = 32
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"RI" = (
+/turf/open/floor/prison/red/southeast,
+/area/space)
+"RN" = (
+/obj/structure/roof/hybrisa/billboardsandsigns/billboardsmedium/billboard2{
+	pixel_y = 34;
+	pixel_x = 5
+	},
+/turf/open/floor/prison/blue/northwest,
+/area/space)
+"RO" = (
+/turf/open/floor/prison/darkyellowcorners2/north,
+/area/space)
+"RV" = (
+/turf/open/floor/hybrisa/misc/spaceport2,
+/area/space)
+"RW" = (
+/obj/structure/machinery/door/airlock/almayer/security/reinforced{
+	req_access = null;
+	autoname = 1;
+	no_panel = 1;
+	req_one_access = list(104,203)
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"RX" = (
+/turf/open/floor/strata/orange_icorner/east,
+/area/space)
+"RZ" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 4
+	},
+/turf/open/space/basic,
+/area/space)
+"Sd" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/item/clothing/ears/earmuffs{
+	pixel_x = -3;
+	pixel_y = 5
+	},
+/obj/item/clothing/accessory/black{
+	pixel_x = 10;
+	pixel_y = 2
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"Sh" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice4"
+	},
+/turf/open/space/basic,
+/area/space)
+"Si" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -2;
+	pixel_y = -10
+	},
+/turf/open/floor/prison,
+/area/space)
+"Sj" = (
+/obj/structure/platform/metal/strata/west,
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/obj/effect/decal/strata_decals/catwalk/prison,
+/obj/structure/showcase{
+	breakable = 1;
+	density = 0;
+	desc = null;
+	icon_state = "igniter0";
+	name = "floor panel"
+	},
+/turf/open/floor/shiva/radiator_tile2,
+/area/space)
+"Sp" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/prison/green/northwest,
+/area/space)
+"Sq" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"St" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"Sw" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/fernybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"SB" = (
+/obj/structure/closet/toolcloset,
+/turf/open/floor/plating/kutjevo,
+/area/space)
+"SC" = (
+/turf/open/floor/hybrisa/misc/spaceport1,
+/area/space)
+"SE" = (
+/obj/structure/machinery/firealarm{
+	pixel_x = 6;
+	pixel_y = 28
+	},
+/obj/structure/phone_base{
+	name = "CE Office Telephone";
+	phone_category = "Offices";
+	phone_id = "CE Office";
+	pixel_x = -8;
+	pixel_y = 29
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/corsat/plate,
+/area/space)
+"SH" = (
+/obj/structure/platform/metal/strata/north,
+/obj/vehicle/powerloader{
+	dir = 8;
+	layer = 5;
+	level = 4
+	},
+/turf/open/floor/strata/blue3,
+/area/space)
+"SQ" = (
+/obj/structure/closet/secure_closet/personal/cabinet{
+	req_access = null
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"ST" = (
+/obj/structure/largecrate/random/mini/wooden{
+	pixel_x = 4;
+	pixel_y = -4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"SV" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	layer = 3.33;
+	pixel_y = 1
+	},
+/obj/structure/barricade/handrail{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"SY" = (
+/obj/structure/largecrate/random/secure,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"Te" = (
+/obj/structure/foamed_metal,
+/turf/open/shuttle/plating,
+/area/space)
+"Tg" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan2"
+	},
+/area/space)
+"Th" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "triagedecaltopright";
+	color = "#d3d3d3"
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"To" = (
+/obj/structure/disposalpipe/broken,
+/obj/structure/disposalpipe/broken{
+	dir = 1
+	},
+/obj/item/storage/bag/plasticbag{
+	pixel_x = 1;
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/greenglow,
+/obj/item/trash/hotdog{
+	pixel_x = -5;
+	pixel_y = 13
+	},
+/turf/open/shuttle/plating,
+/area/space)
+"Tq" = (
+/obj/structure/bed/chair/comfy/black{
+	pixel_x = -7;
+	pixel_y = 0
+	},
+/obj/structure/bed/chair/comfy/black{
+	pixel_x = 8;
+	pixel_y = 0
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Ts" = (
+/obj/structure/platform_decoration/metal/strata/east,
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"Ty" = (
+/turf/open/floor/almayer_hull/outerhull_dir/north{
+	color = "#141414"
+	},
+/area/space)
+"Tz" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/item/tool/warning_cone,
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+"TE" = (
+/obj/structure/pipes/standard/simple/visible/green{
+	pixel_x = -9;
+	pixel_y = 1;
+	color = "#006b00"
+	},
+/turf/open/floor/almayer_hull{
+	color = "#757575"
+	},
+/area/space)
+"TI" = (
+/turf/open/floor/prison/greencorner,
+/area/space)
+"TK" = (
+/obj/structure/machinery/vending/coffee{
+	pixel_y = 23;
+	wrenchable = 0
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"TL" = (
+/obj/structure/platform/metal/strata/east,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"TQ" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 1
+	},
+/obj/item/tool/warning_cone{
+	layer = 3.6;
+	pixel_x = -3;
+	pixel_y = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"TV" = (
+/turf/open/floor/corsat/squares,
+/area/space)
+"TW" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 4
+	},
+/turf/open/floor/prison/ramptop,
+/area/space)
+"TY" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/pipes/standard/manifold/hidden/dark{
+	dir = 8
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"TZ" = (
+/turf/closed/shuttle/ert{
+	icon_state = "stan22"
+	},
+/area/space)
+"Ua" = (
+/obj/structure/platform/metal/hybrisa/metalplatform6/west,
+/obj/structure/platform/metal/hybrisa/metalplatform6/east,
+/obj/vehicle/powerloader/ft{
+	layer = 5
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/space)
+"Ud" = (
+/obj/item/tool/warning_cone{
+	pixel_x = -3;
+	pixel_y = 6
+	},
+/turf/open/floor/prison/green/east,
+/area/space)
+"Ue" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/prison/darkbrown2/north,
+/area/space)
+"Ug" = (
+/turf/open/floor/prison/redfull,
+/area/space)
+"Uj" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4;
+	pixel_x = 2;
+	pixel_y = 12
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Um" = (
+/obj/structure/bed/sofa/vert/white/bot{
+	pixel_x = 15
+	},
+/turf/open/floor/hybrisa/carpet/carpetdarkerblue,
+/area/space)
+"UA" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/extinguisher/mini{
+	pixel_x = -4;
+	pixel_y = 5
+	},
+/obj/item/tool/weldpack{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"UB" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/space)
+"UD" = (
+/turf/open/floor/almayer_hull/outerhull_dir/west{
+	color = "#757575"
+	},
+/area/space)
+"UE" = (
+/obj/item/device/radio/intercom{
+	freerange = 1;
+	name = "General Listening Channel";
+	pixel_x = 28
+	},
+/obj/item/trash/ceramic_plate{
+	pixel_x = 4;
+	pixel_y = -12
+	},
+/obj/item/reagent_container/food/snacks/cheesewedge{
+	pixel_x = 5;
+	pixel_y = -6
+	},
+/turf/open/floor/plating/wood,
+/area/space)
+"UG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 0
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spider/stickyweb,
+/turf/open/floor/plating/prison,
+/area/space)
+"UK" = (
+/obj/structure/shuttle/diagonal{
+	dir = 5;
+	icon_state = "wall";
+	layer = 3
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"UL" = (
+/obj/structure/machinery/cm_vending/sorted/boozeomat{
+	density = 0;
+	pixel_y = 23
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"UR" = (
+/obj/structure/reagent_dispensers/beerkeg/alt_dark{
+	anchored = 1;
+	chemical = null;
+	density = 0;
+	pixel_x = -7;
+	pixel_y = 10
+	},
+/obj/item/storage/beer_pack{
+	pixel_x = 2;
+	pixel_y = -14
+	},
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"US" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 9
+	},
+/turf/open/gm/grass/grass1,
+/area/space)
+"UV" = (
+/obj/structure/bed/sofa/vert/grey/top{
+	pixel_x = -15
+	},
+/turf/open/floor/prison,
+/area/space)
+"UW" = (
+/obj/item/tool/wet_sign{
+	pixel_y = 18
+	},
+/obj/item/tool/wet_sign{
+	layer = 4;
+	pixel_x = -9;
+	pixel_y = 17
+	},
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/strata/floor3,
+/area/space)
+"Ve" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	dir = 1;
+	name = "Bathroom"
+	},
+/turf/open/floor/corsat/whitebluefull/southwest,
+/area/space)
+"Vh" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/obj/structure/closet/firecloset,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Vj" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = 4;
+	pixel_y = 9
+	},
+/obj/item/toy/blink{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"Vn" = (
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Vw" = (
+/obj/effect/decal/space_decals/planets/volcanic{
+	pixel_x = 6;
+	pixel_y = -9
+	},
+/turf/open/space/basic,
+/area/space)
+"VD" = (
+/turf/closed/wall/hybrisa/spaceport/reinforced,
+/area/space)
+"VI" = (
+/obj/effect/decal/space_decals/asteroids/meteors1,
+/turf/open/space/basic,
+/area/space)
+"VJ" = (
+/obj/structure/surface/table/reinforced,
+/obj/item/reagent_container/food/snacks/microwavable/donkpocket,
+/obj/item/reagent_container/food/snacks/microwavable/packaged_burger{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/turf/open/shuttle/black,
+/area/space)
+"VN" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"VS" = (
+/obj/item/trash/candy,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/plating/prison,
+/area/space)
+"VV" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = -1;
+	pixel_y = 13
+	},
+/turf/open/floor/corsat/box,
+/area/space)
+"VW" = (
+/obj/structure/platform/metal/strata/east,
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/strata/blue1,
+/area/space)
+"VZ" = (
+/obj/effect/decal/space_decals/asteroids/meteors0{
+	pixel_x = -5;
+	pixel_y = 3
+	},
+/turf/open/space/basic,
+/area/space)
+"Wg" = (
+/obj/structure/flora/bush/ausbushes/var3/ywflowers,
+/turf/open/gm/grass/grass1,
+/area/space)
+"Wl" = (
+/obj/structure/sink{
+	dir = 4;
+	pixel_x = 11
+	},
+/obj/structure/mirror{
+	desc = "Do you remember who you are?";
+	icon_state = "mirror_broke";
+	name = "broken mirror";
+	pixel_y = 0;
+	pixel_x = 28
+	},
+/obj/effect/decal/strata_decals/grime/grime4,
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"Wm" = (
+/obj/structure/bed/sofa/vert/grey/bot,
+/turf/open/floor/plating/plating_catwalk/prison,
+/area/space)
+"Wn" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "triagedecaltopleft";
+	color = "#d3d3d3"
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 4
+	},
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"Wu" = (
+/obj/structure/machinery/atm{
+	name = "Automatic Teller Machine";
+	pixel_y = 30
+	},
+/turf/open/floor/hybrisa/misc/spaceport2,
+/area/space)
+"Wx" = (
+/obj/structure/machinery/door/poddoor/two_tile/vertical/secure{
+	id = "trambridge_exit2"
+	},
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic{
+	dir = 1
+	},
+/turf/open/shuttle/black,
+/area/space)
+"Wy" = (
+/obj/structure/platform_decoration/metal/strata,
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 9
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"WB" = (
+/turf/open/floor/prison/darkyellow2/southeast,
+/area/space)
+"WC" = (
+/obj/structure/window/framed/prison/reinforced,
+/turf/open/shuttle/plating,
+/area/space)
+"WD" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "docstripingdir";
+	color = "#d3d3d3"
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 10
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"WE" = (
+/obj/item/trash/ceramic_plate{
+	pixel_x = -16;
+	pixel_y = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"WG" = (
+/turf/open/floor/hybrisa/misc/wysmallright,
+/area/space)
+"WH" = (
+/obj/structure/largecrate/random/case/small,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"WK" = (
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"WL" = (
+/turf/open/floor/corsat,
+/area/space)
+"WO" = (
+/obj/item/trash/cigbutt/bcigbutt{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/turf/open/floor/prison/darkred2/northeast,
+/area/space)
+"WQ" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"WU" = (
+/obj/effect/decal/space_decals/carps/carps_school0,
+/turf/open/space/basic,
+/area/space)
+"WW" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2
+	},
+/obj/structure/bed/chair/comfy/lime{
+	dir = 1
+	},
+/turf/open/floor/prison/green/west,
+/area/space)
+"Xc" = (
+/obj/structure/prop/invuln/pipe_water{
+	pixel_x = -9;
+	pixel_y = 15
+	},
+/turf/open/floor/plating/prison{
+	wet = 1
+	},
+/area/space)
+"Xe" = (
+/obj/structure/machinery/door/morgue{
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Xm" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	icon_state = "intact";
+	color = "#a6aeab";
+	pixel_x = 4;
+	pixel_y = 10;
+	layer = 5;
+	dir = 9
+	},
+/obj/structure/closet/cabinet/hybrisa/metal,
+/turf/open/floor/plating/kutjevo,
+/area/space)
+"Xn" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/obj/structure/flora/bush/ausbushes/var3/sunnybush,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"Xo" = (
+/obj/structure/machinery/light/spot/blue{
+	dir = 4;
+	pixel_x = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"Xq" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_x = -3
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = -6;
+	layer = 5
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Xu" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/prison/green/west,
+/area/space)
+"Xx" = (
+/obj/structure/closet/crate,
+/obj/item/stack/sheet/mineral/phoron{
+	amount = 25
+	},
+/obj/item/stack/sheet/plasteel{
+	amount = 30;
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/stack/sheet/metal{
+	amount = 50
+	},
+/obj/item/storage/briefcase/inflatable,
+/turf/open/floor/corsat,
+/area/space)
+"XD" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice8"
+	},
+/turf/open/space/basic,
+/area/space)
+"XE" = (
+/obj/structure/machinery/floodlight{
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"XF" = (
+/turf/open/floor/strata/blue3/west,
+/area/space)
+"XG" = (
+/obj/effect/decal/medical_decals{
+	icon_state = "docstripingdir";
+	color = "#d3d3d3"
+	},
+/obj/structure/pipes/standard/simple/hidden/dark{
+	dir = 6
+	},
+/turf/open/floor/strata/floor3,
+/area/space)
+"XK" = (
+/obj/structure/flora/bush/ausbushes/var3/brflowers,
+/turf/open/gm/grass/grass1/weedable,
+/area/space)
+"XP" = (
+/obj/structure/window/framed/prison/reinforced/hull,
+/obj/structure/machinery/door/poddoor/hybrisa/open_shutters,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"XS" = (
+/obj/item/stock_parts/subspace/analyzer{
+	pixel_x = -16;
+	pixel_y = -4
+	},
+/obj/item/tool/screwdriver{
+	pixel_x = 2;
+	pixel_y = 0
+	},
+/turf/open/floor/corsat/squares,
+/area/space)
+"XV" = (
+/turf/open/floor/prison/green/east,
+/area/space)
+"XW" = (
+/turf/open/floor/prison/floor_plate/southwest,
+/area/space)
+"XX" = (
+/turf/open/floor/almayer_hull/outerhull_dir/north{
+	color = "#424242"
+	},
+/area/space)
+"Yd" = (
+/obj/structure/platform/metal/strata,
+/obj/effect/decal/medical_decals{
+	dir = 1;
+	icon_state = "triagedecaldir";
+	pixel_x = 1
+	},
+/turf/open/floor/strata/blue3/north,
+/area/space)
+"Ye" = (
+/obj/structure/machinery/photocopier/wyphotocopier{
+	pixel_y = 7
+	},
+/obj/structure/sign/poster/propaganda{
+	pixel_y = 32
+	},
+/turf/open/floor/prison/darkredfull2,
+/area/space)
+"Yn" = (
+/obj/structure/platform{
+	dir = 1;
+	layer = 2.7
+	},
+/turf/open/floor/prison/green,
+/area/space)
+"Ys" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/prop/invuln/overhead/flammable_pipe/fly{
+	icon_state = "flammable_pipe_2";
+	layer = 2
+	},
+/turf/open/floor/plating,
+/area/space)
+"Yu" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 1
+	},
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/space)
+"Yw" = (
+/obj/item/tool/wrench{
+	pixel_x = -8;
+	pixel_y = 10
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"Yy" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/prison,
+/area/space)
+"YA" = (
+/turf/open/floor/almayer_hull/outerhull_dir/southwest{
+	color = "#757575"
+	},
+/area/space)
+"YD" = (
+/turf/open/floor/prison/green/north,
+/area/space)
+"YG" = (
+/turf/open/floor/corsat/yellow/east,
+/area/space)
+"YH" = (
+/obj/structure/surface/table/woodentable,
+/obj/item/reagent_container/food/drinks/drinkingglass{
+	pixel_x = 5;
+	pixel_y = 13
+	},
+/obj/item/alienjar{
+	pixel_x = -7;
+	pixel_y = 6;
+	name = "tips jar";
+	desc = "Jar for your money";
+	anchored = 1
+	},
+/turf/open/floor/corsat/squareswood/north,
+/area/space)
+"YL" = (
+/obj/docking_port/stationary/marine_dropship/zenith_lz,
+/turf/open/floor/plating,
+/area/space)
+"YM" = (
+/turf/open/floor/prison/blue/west,
+/area/space)
+"YP" = (
+/obj/structure/platform/metal/strata,
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/space)
+"YS" = (
+/mob/living/simple_animal/mouse/rat/brown/Old_Timmy,
+/turf/open/floor/plating/wood,
+/area/space)
+"YY" = (
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/plating,
+/area/space)
+"Za" = (
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/item/clothing/accessory/storage/droppouch{
+	pixel_y = -5
+	},
+/obj/item/clothing/accessory/storage/droppouch{
+	pixel_y = 5
+	},
+/turf/open/floor/interior/wood,
+/area/space)
+"Zj" = (
+/obj/effect/decal/space_decals/asteroids/asteroid0{
+	pixel_x = -13;
+	pixel_y = 5
+	},
+/turf/open/space/basic,
+/area/space)
+"Zu" = (
+/obj/structure/sign/safety/opens_up,
+/turf/closed/wall/hybrisa/spaceport/reinforced,
+/area/space)
+"Zw" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_x = -3
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	pixel_x = -6;
+	layer = 5
+	},
+/obj/structure/surface/rack,
+/obj/item/tool/shovel/etool,
+/obj/item/tool/shovel/etool{
+	pixel_x = 6
+	},
+/turf/open/floor/plating/prison,
+/area/space)
+"Zz" = (
+/obj/structure/machinery/door/airlock/prison_hatch/autoname{
+	dir = 1
+	},
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"ZA" = (
+/obj/structure/machinery/autolathe,
+/turf/open/floor/corsat/plate,
+/area/space)
+"ZB" = (
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 6
+	},
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"ZD" = (
+/obj/structure/stairs/perspective,
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -11;
+	vector_y = -7
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"ZE" = (
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/item/fuel_cell/used,
+/turf/open/floor/strata/blue3/east,
+/area/space)
+"ZJ" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/space)
+"ZN" = (
+/obj/item/reagent_container/food/snacks/grown/banana,
+/turf/open/gm/grass/grass1,
+/area/space)
+"ZT" = (
+/obj/structure/machinery/door/airlock/hybrisa/generic_solid/autoname{
+	dir = 1
+	},
+/turf/open/floor/corsat,
+/area/space)
+"ZV" = (
+/turf/open/floor/prison/red/southwest,
+/area/space)
+"ZX" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/prop/hybrisa/airport/refuelinghose2{
+	layer = 1;
+	pixel_x = -12;
+	pixel_y = -12
+	},
+/obj/structure/pipes/standard/simple/hidden/dark,
+/turf/open/floor/strata/multi_tiles/west,
+/area/space)
+
+(1,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(2,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(3,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+lJ
+lJ
+lJ
+"}
+(4,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+VD
+VD
+VD
+VD
+VD
+VD
+oU
+aH
+Sj
+oU
+aH
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(5,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+xu
+XF
+kF
+sI
+Hn
+uk
+Tz
+IS
+Dg
+Dg
+ZX
+fg
+QB
+He
+Hn
+sI
+sI
+Hn
+Hn
+Hn
+AN
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(6,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+Zu
+nh
+dc
+JN
+GN
+JN
+JN
+JN
+NS
+JN
+hR
+lZ
+lZ
+Cx
+JN
+fe
+JN
+GN
+JN
+JN
+yL
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(7,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+Fg
+FA
+jp
+Th
+Pc
+qp
+zL
+zL
+Pc
+Pc
+Yw
+ZB
+zL
+St
+Sq
+Pc
+Ry
+ZE
+qp
+Pc
+Pc
+yL
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(8,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+JP
+dG
+XG
+Wy
+ex
+IA
+pb
+gB
+pN
+ex
+ex
+Ox
+pb
+gB
+VW
+OA
+TL
+fm
+xT
+ex
+xv
+yL
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(9,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+JP
+wI
+EV
+Yd
+bE
+Hb
+nb
+YP
+Hb
+Hb
+Hb
+bE
+nb
+YP
+Hb
+Hb
+Hb
+Hb
+Hb
+bE
+eA
+db
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(10,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+vU
+wI
+EV
+FB
+Hb
+Hb
+CI
+CI
+Hb
+Hb
+Hb
+Hb
+CI
+CI
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+eA
+db
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(11,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+vU
+wI
+EV
+rA
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+eA
+AL
+Fg
+Fg
+Fg
+Fg
+lJ
+"}
+(12,1,1) = {"
+lJ
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+vU
+wI
+EV
+xY
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Ak
+rG
+nA
+NI
+CI
+NI
+Fg
+lJ
+"}
+(13,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+rA
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+YL
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+TW
+cP
+Lq
+NI
+CI
+NI
+Fg
+lJ
+"}
+(14,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Sh
+Nf
+Sh
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+rA
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+TW
+se
+VN
+NI
+CI
+NI
+Fg
+lJ
+"}
+(15,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+zy
+th
+lT
+th
+DM
+AF
+In
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+rA
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+bR
+Hl
+nA
+NI
+CI
+NI
+Fg
+lJ
+"}
+(16,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+zy
+th
+TZ
+ff
+Jj
+Pq
+eV
+th
+DM
+In
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+rA
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+SH
+xo
+pI
+Fg
+Fg
+Fg
+lJ
+"}
+(17,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Cu
+kY
+Zz
+pu
+Pz
+aD
+fN
+FF
+Tg
+RZ
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+Ai
+Hb
+Hb
+CI
+CI
+Hb
+Hb
+Hb
+Hb
+CI
+CI
+Hb
+Hb
+Hb
+Hb
+Hb
+Hb
+eT
+db
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(18,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ii
+qb
+hm
+cH
+mT
+qH
+bN
+qb
+KT
+LM
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+wI
+EV
+Hw
+bE
+Hb
+eI
+Mo
+Hb
+Hb
+Hb
+bE
+eI
+Mo
+Hb
+Hb
+Hb
+Hb
+Hb
+bE
+eA
+db
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(19,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ii
+qb
+lT
+qb
+KT
+be
+LM
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+vU
+ig
+WD
+Mc
+PE
+qQ
+Ts
+PV
+fd
+PE
+PE
+KF
+Ts
+PV
+hl
+PE
+PE
+hl
+QH
+PE
+vG
+yL
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(20,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Il
+pi
+pi
+pi
+pi
+pi
+pi
+pi
+pi
+Jq
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+XD
+Nf
+XD
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+FA
+jL
+Wn
+XF
+qp
+zL
+zL
+XF
+XF
+XF
+XF
+zL
+zL
+XF
+XF
+XF
+XF
+qp
+XF
+XF
+yL
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(21,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+XX
+FK
+FK
+FK
+FK
+FK
+FK
+FK
+FK
+et
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+Zu
+UW
+dc
+JN
+bs
+JN
+JN
+JN
+fe
+fe
+JN
+JN
+JN
+JN
+JN
+JN
+JN
+GB
+JN
+JN
+uP
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(22,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+XX
+FK
+df
+df
+eP
+df
+df
+FK
+FK
+et
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+Rd
+ef
+rR
+Xo
+tn
+TY
+tn
+tn
+zI
+zI
+hu
+Xo
+zI
+zI
+zI
+Oq
+tn
+tn
+tn
+lK
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(23,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+XX
+FK
+df
+ew
+ew
+ew
+df
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+UD
+YA
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+nv
+nv
+nv
+VD
+nv
+do
+bW
+nv
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+rf
+VD
+VD
+VD
+VD
+VD
+Fg
+lJ
+lJ
+lJ
+"}
+(24,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+XX
+FK
+eP
+iM
+iM
+iM
+eP
+Re
+Re
+Re
+df
+df
+df
+df
+Re
+Re
+Re
+Re
+Re
+Re
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+kp
+eF
+Ew
+ux
+ux
+JN
+JN
+vV
+Bn
+VD
+Fg
+VD
+VD
+VD
+jW
+CV
+lv
+VD
+VD
+Fg
+Fg
+Fg
+lJ
+lJ
+lJ
+"}
+(25,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+kg
+Dj
+XX
+FK
+eP
+QY
+QY
+QY
+eP
+Re
+Re
+Re
+df
+Vn
+Vn
+df
+df
+eP
+eP
+eP
+df
+Re
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+Wu
+RV
+RV
+RV
+ux
+JN
+JN
+lx
+RX
+VD
+Fg
+VD
+PM
+mC
+It
+Qw
+lv
+gF
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(26,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+XX
+FK
+df
+qI
+YM
+oT
+df
+df
+df
+df
+df
+Io
+Io
+df
+df
+XW
+XW
+XW
+df
+df
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+hx
+xD
+Um
+Nd
+ux
+JN
+JN
+gQ
+PW
+VD
+Fg
+VD
+oJ
+yb
+jc
+CV
+CV
+tq
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(27,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+df
+df
+df
+Ra
+GX
+FQ
+df
+RN
+YM
+YM
+vM
+YM
+YM
+pm
+Vn
+qI
+YM
+oT
+XW
+df
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+pB
+kc
+kc
+kc
+ux
+JN
+JN
+WG
+vV
+VD
+Fg
+VD
+Ua
+rI
+No
+CV
+lv
+eN
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(28,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+df
+Vn
+JE
+qO
+GX
+FQ
+df
+qO
+GX
+GX
+GX
+GX
+GX
+FQ
+Vn
+qO
+GX
+FQ
+XW
+eP
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+SC
+MI
+SC
+SC
+ux
+JN
+JN
+Cc
+zF
+VD
+Fg
+VD
+VD
+VD
+vP
+lv
+xi
+VD
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(29,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+df
+Vn
+JE
+qO
+GX
+FQ
+df
+qO
+GX
+tl
+Fw
+Fw
+Fw
+ze
+Vn
+qO
+GX
+FQ
+XW
+eP
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+Db
+Ck
+Ck
+jZ
+ux
+JN
+JN
+vV
+pD
+VD
+Fg
+Fg
+Fg
+VD
+Di
+EP
+UA
+VD
+Fg
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(30,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+df
+Vn
+JE
+qO
+GX
+LT
+YM
+sQ
+GX
+FQ
+df
+df
+df
+df
+df
+JD
+GX
+FQ
+XW
+eP
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+nv
+nv
+nv
+VD
+nv
+XW
+bW
+nv
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(31,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+df
+df
+df
+OP
+GX
+GX
+GX
+GX
+GX
+FQ
+df
+Mw
+hH
+hH
+qz
+qO
+GX
+FQ
+XW
+eP
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+ux
+ra
+ra
+ra
+ra
+JN
+JN
+vV
+VD
+SB
+dN
+nm
+VD
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(32,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+qs
+qs
+df
+Ks
+Fw
+Fw
+Fw
+Fw
+Fw
+ze
+df
+yV
+ng
+ng
+QC
+Ks
+Fw
+ze
+XW
+df
+Re
+wt
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+hF
+Fg
+VD
+HL
+JN
+JN
+JN
+JN
+JN
+JN
+JN
+ZT
+WL
+ut
+CZ
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(33,1,1) = {"
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Ty
+qs
+qs
+qs
+df
+df
+df
+df
+df
+df
+df
+df
+df
+RW
+df
+df
+df
+Vn
+Vn
+Vn
+df
+df
+Re
+wt
+pi
+pi
+pi
+pi
+pi
+Jq
+Nf
+hF
+Fg
+VD
+yZ
+JN
+JN
+JN
+JN
+JN
+JN
+vV
+VD
+sV
+yQ
+Xm
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(34,1,1) = {"
+lJ
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+hF
+df
+df
+df
+AC
+AC
+AC
+df
+Ye
+Mw
+qz
+MH
+df
+qI
+YM
+oT
+BG
+df
+Re
+wt
+FK
+FK
+FK
+FK
+FK
+et
+Nf
+hF
+Fg
+VD
+yZ
+JN
+JN
+ux
+Dc
+JN
+Dc
+jZ
+VD
+VD
+VD
+VD
+VD
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(35,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+df
+Vn
+MU
+hH
+hH
+hH
+sz
+Mw
+Ft
+kK
+wd
+XP
+qO
+GX
+FQ
+ow
+df
+df
+df
+df
+eP
+df
+df
+FK
+et
+Nf
+hF
+Fg
+Fg
+AE
+AE
+AE
+Fg
+VD
+EX
+VD
+VD
+VD
+Fg
+Fg
+Fg
+Fg
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(36,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+DH
+Nf
+Nf
+Nf
+Nf
+wp
+Nf
+df
+Vn
+MU
+ng
+ng
+ng
+Vn
+yV
+AS
+uQ
+ub
+XP
+qO
+GX
+FQ
+BG
+df
+xp
+oe
+LJ
+vi
+bu
+df
+FK
+et
+Nf
+hF
+Fg
+Fg
+AE
+AE
+AE
+Fg
+WL
+WL
+WL
+VD
+Fg
+Fg
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(37,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Vw
+Nf
+Nf
+QA
+Qm
+df
+df
+df
+uN
+mv
+Cn
+df
+Mx
+WO
+QC
+Iz
+df
+Ks
+Fw
+ze
+BG
+df
+xp
+xp
+xp
+vi
+hY
+df
+FK
+et
+Nf
+hF
+Fg
+Fg
+AE
+AE
+AE
+Fg
+VD
+VD
+VD
+VD
+Fg
+lJ
+lJ
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(38,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+FW
+Re
+Re
+df
+df
+df
+df
+df
+df
+RW
+df
+df
+df
+Vn
+Vn
+Vn
+df
+df
+xp
+Ju
+LJ
+vi
+hY
+df
+FK
+et
+Nf
+hF
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+Fg
+lJ
+df
+df
+pc
+nC
+xj
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(39,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Jd
+Nf
+FW
+Re
+Re
+Pd
+df
+wb
+Pp
+Pp
+XW
+GX
+iB
+yr
+Ae
+dn
+kb
+yr
+xp
+xp
+xp
+xp
+xp
+on
+xp
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+hD
+FI
+Qr
+TV
+hD
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(40,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+FW
+Re
+Re
+Pd
+eP
+XW
+bp
+oP
+XW
+GX
+XW
+OK
+Ae
+YD
+Pp
+OK
+xp
+kr
+iR
+lA
+BF
+vi
+pL
+vi
+MP
+pk
+pk
+df
+df
+df
+df
+df
+lJ
+df
+df
+df
+df
+lJ
+lJ
+lJ
+df
+vW
+TV
+TV
+XS
+Kk
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(41,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+VI
+Nf
+Nf
+Nf
+Nf
+FW
+tS
+HN
+Pd
+eP
+GX
+GX
+GX
+GX
+Cb
+Wm
+OK
+Ae
+YD
+Pp
+OK
+yw
+vi
+eL
+eL
+eL
+eL
+Lz
+gu
+dw
+bb
+FY
+xp
+hd
+pk
+hd
+df
+lJ
+df
+Iq
+Iq
+df
+lJ
+df
+df
+df
+df
+wF
+TV
+jb
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(42,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+lH
+Nf
+po
+FW
+Re
+Re
+Pd
+eP
+XW
+Pp
+Pp
+XW
+GX
+XW
+OK
+Ae
+YD
+GX
+OK
+yw
+JT
+eL
+eL
+eL
+eL
+eL
+vi
+WC
+zf
+gS
+xp
+hd
+pk
+hd
+df
+lJ
+df
+Iq
+Iq
+df
+lJ
+df
+aa
+qD
+rg
+lg
+TV
+iI
+rg
+qD
+aa
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(43,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+FW
+MJ
+TE
+Pd
+df
+XW
+bp
+oP
+XW
+GX
+TI
+nf
+Ae
+YD
+GX
+OK
+yw
+vi
+eL
+eL
+eL
+eL
+eL
+vi
+dw
+st
+pk
+xp
+hd
+pk
+hd
+df
+lJ
+df
+Iq
+Iq
+df
+lJ
+df
+KD
+qD
+rg
+Kl
+TV
+iI
+rg
+qD
+KD
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(44,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+Nf
+FW
+Ex
+df
+df
+df
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+YD
+GX
+OK
+xp
+FV
+vi
+MD
+Za
+vi
+vi
+vi
+jq
+pk
+pk
+Vn
+pk
+pk
+pk
+df
+lJ
+df
+df
+df
+df
+lJ
+df
+df
+df
+df
+rH
+TV
+Ax
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(45,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+df
+df
+df
+df
+df
+df
+df
+Sp
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+jR
+Pp
+OK
+xp
+xp
+ix
+xp
+xp
+yw
+yw
+yw
+xp
+xp
+xp
+xp
+nJ
+OW
+Du
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+aa
+qD
+rg
+lg
+TV
+iI
+rg
+qD
+aa
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(46,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+hF
+hF
+df
+df
+CE
+CE
+CE
+CE
+xp
+xp
+KR
+Pp
+Pp
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+Pp
+Pp
+iB
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+yr
+xp
+xp
+xp
+xp
+df
+df
+df
+df
+df
+lJ
+lJ
+df
+KD
+qD
+rg
+lg
+TV
+iI
+rg
+qD
+KD
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(47,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+CE
+mR
+dO
+LZ
+CE
+xp
+YD
+Pp
+Ff
+vA
+vA
+vA
+vA
+vA
+vA
+vA
+ak
+Pp
+Pp
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+Pp
+Pp
+OK
+xp
+az
+az
+az
+az
+hL
+rs
+az
+df
+df
+df
+df
+df
+df
+df
+gE
+TV
+gE
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(48,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+fi
+PR
+dO
+LZ
+Rw
+yw
+YD
+GX
+tm
+yw
+yw
+xp
+aO
+xp
+yw
+yw
+Dm
+Pp
+TI
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+Gl
+Pp
+OK
+xp
+az
+az
+Kr
+US
+ZN
+az
+az
+xp
+aq
+lN
+oa
+wz
+xp
+dJ
+cZ
+TV
+Lr
+dD
+xp
+bz
+Xx
+XE
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(49,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+Fz
+HR
+lO
+Rx
+NA
+yw
+YD
+GX
+tm
+yw
+KV
+ZV
+Ug
+jM
+bx
+yw
+Dm
+GX
+OK
+ip
+Xu
+sO
+Bz
+Bz
+WW
+Xu
+oo
+YD
+GX
+OK
+xp
+rs
+eE
+Ls
+mB
+oC
+az
+az
+xp
+SE
+iz
+OJ
+cA
+xp
+eC
+Qt
+TV
+xn
+NH
+xp
+aF
+WL
+LW
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(50,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+CE
+aZ
+gH
+gH
+LZ
+yw
+YD
+GX
+tm
+xp
+xb
+tm
+Ug
+Dm
+ru
+xp
+mU
+GX
+OK
+or
+Sw
+vO
+JG
+vO
+vO
+qj
+Yn
+YD
+GX
+OK
+xp
+az
+oC
+DD
+KS
+Wg
+az
+az
+xp
+CR
+CR
+CR
+Nk
+xp
+xw
+ME
+TV
+zt
+ZA
+xp
+xA
+TV
+XE
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(51,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+CE
+CE
+LC
+ag
+gH
+yw
+YD
+GX
+tm
+xp
+vv
+fL
+Ug
+cT
+Np
+xp
+Dm
+GX
+OK
+or
+XK
+hK
+XK
+ml
+hK
+CF
+Yn
+YD
+GX
+OK
+xp
+az
+ZN
+Ls
+Ls
+gq
+rs
+az
+xp
+CR
+xp
+Kq
+xp
+xp
+xp
+CR
+TV
+CR
+xp
+xp
+xp
+oj
+xp
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(52,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+CE
+CE
+CE
+CE
+CE
+CE
+xp
+QX
+GX
+tm
+yw
+mK
+RI
+Ug
+aj
+oI
+yw
+Dm
+GX
+OK
+or
+Xn
+Ac
+uI
+uI
+Ac
+Et
+Yn
+YD
+GX
+OK
+xp
+xp
+Ey
+Ey
+Ey
+xp
+xp
+xp
+xp
+Mp
+xp
+bG
+ME
+Oe
+xp
+xp
+oj
+xp
+xp
+EE
+zt
+bG
+ME
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(53,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+xp
+xp
+xp
+xp
+YD
+GX
+tm
+yw
+yw
+xp
+aO
+xp
+yw
+yw
+Dm
+GX
+OK
+sR
+mz
+PC
+wE
+wE
+zi
+mz
+xr
+YD
+GX
+OK
+PN
+fz
+fz
+fz
+fz
+hX
+xp
+SQ
+BU
+BU
+xp
+Po
+TV
+TV
+TV
+LS
+bG
+ME
+TV
+TV
+TV
+TV
+TV
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(54,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+MU
+lz
+kb
+kb
+kb
+jR
+Pp
+ey
+BC
+BC
+BC
+BC
+BC
+BC
+BC
+Al
+Pp
+iB
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+kb
+jR
+Pp
+OK
+Is
+GX
+GX
+GX
+GX
+pW
+xp
+rq
+BU
+Sd
+xp
+FJ
+vF
+TV
+Uj
+gG
+Lr
+YG
+YG
+cZ
+TV
+TV
+TV
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(55,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+MU
+Si
+pO
+GX
+GX
+Pp
+Pp
+Pp
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+Pp
+Pp
+Pp
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+Pp
+Pp
+OK
+fC
+HI
+HI
+RO
+GX
+pW
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+lM
+gx
+xp
+xp
+Kq
+AJ
+xp
+mn
+TV
+Gm
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(56,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+MU
+Ud
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+Gl
+TI
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+Gl
+TI
+XV
+XV
+XV
+XV
+XV
+MC
+xp
+Xe
+xp
+Is
+GX
+hw
+fz
+fz
+fz
+fz
+og
+fz
+fz
+fz
+fz
+fz
+fz
+Co
+pW
+xp
+Cs
+sb
+CA
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(57,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+xp
+cz
+xp
+xp
+xp
+xp
+xp
+xp
+yw
+yw
+Vn
+Kp
+yw
+yw
+xp
+xp
+xp
+yw
+yw
+YD
+OK
+yw
+yw
+xp
+xp
+xp
+xp
+xp
+vh
+xp
+KJ
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+GX
+pW
+xp
+FD
+Vj
+VV
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(58,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+os
+Gh
+ds
+ds
+xp
+km
+LO
+YH
+jG
+MK
+EH
+EH
+qZ
+kZ
+xp
+GX
+iB
+yr
+yw
+YD
+OK
+yw
+dn
+jR
+GX
+xp
+Rm
+Av
+Gz
+xp
+fC
+HI
+HI
+HI
+HI
+HI
+HI
+HI
+HI
+HI
+RO
+GX
+tt
+HI
+HI
+WB
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(59,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+os
+Gh
+Gh
+ds
+xp
+UL
+Gh
+wq
+Lb
+EH
+EH
+EH
+EH
+ZJ
+xp
+Gq
+lB
+OK
+Lv
+YD
+OK
+Ri
+YD
+UV
+lB
+xp
+bH
+xp
+xp
+xp
+xp
+WQ
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+Is
+GX
+pW
+df
+df
+df
+df
+Te
+Te
+Te
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(60,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+pU
+Gh
+Gh
+Gh
+Fj
+Gh
+Gh
+ti
+Lj
+EH
+EH
+EH
+EH
+UB
+xp
+GX
+GX
+OK
+Ae
+YD
+OK
+Ae
+YD
+GX
+GX
+xp
+vi
+ie
+BB
+EG
+EG
+Qk
+xp
+qP
+vi
+Pk
+xp
+Te
+Te
+xp
+Is
+GX
+hw
+xC
+qf
+qf
+df
+df
+Te
+Te
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(61,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+oQ
+Gh
+Gh
+Gh
+Gh
+Gh
+Gh
+DQ
+EH
+qB
+ld
+zu
+qZ
+Bm
+xp
+UV
+Ge
+nf
+Lv
+YD
+OK
+Ri
+ob
+tC
+lB
+xp
+vi
+vi
+Ue
+gZ
+gZ
+Qk
+xC
+vi
+vi
+Ip
+xp
+Te
+Te
+xp
+OI
+HI
+HI
+xC
+qf
+qf
+qf
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(62,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+yw
+yw
+df
+Vn
+JF
+df
+yw
+yw
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+qf
+qf
+qf
+NV
+bq
+yH
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(63,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+df
+df
+df
+qf
+qf
+NV
+bq
+yH
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(64,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+df
+df
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(65,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+sW
+yt
+yt
+yt
+yt
+yt
+Dx
+BE
+sW
+yt
+mu
+mu
+mu
+yt
+Dx
+BE
+sW
+yt
+yt
+hG
+Wx
+yt
+yt
+Dx
+BE
+sW
+yt
+mu
+mu
+mu
+yt
+Dx
+BE
+sW
+yt
+mu
+mu
+mu
+yt
+mu
+yt
+Dx
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(66,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+yt
+JS
+dT
+yt
+Eh
+Vh
+yt
+vl
+yt
+Tq
+Tq
+IQ
+jx
+jx
+yt
+vl
+yt
+ya
+hj
+hG
+hG
+tY
+ya
+yt
+vl
+yt
+Tq
+Tq
+IQ
+jx
+jx
+yt
+vl
+yt
+fX
+wc
+GK
+Yu
+IQ
+IQ
+eb
+yt
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(67,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+mu
+EZ
+EZ
+Ve
+hG
+hG
+Fo
+Jb
+Fo
+hG
+hG
+hG
+hG
+hG
+Fo
+Jb
+Fo
+hG
+hG
+hG
+hG
+hG
+hG
+Fo
+Jb
+Fo
+hG
+hG
+hG
+hG
+hG
+Fo
+Jb
+Fo
+hG
+hG
+hG
+hG
+hG
+hG
+VJ
+mu
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(68,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+yt
+iY
+EZ
+yt
+xH
+Rt
+yt
+vl
+yt
+Tq
+Tq
+IQ
+jx
+jx
+yt
+vl
+yt
+TK
+wc
+IP
+IP
+Yu
+eb
+yt
+vl
+yt
+Tq
+Tq
+IQ
+jx
+jx
+yt
+vl
+yt
+dU
+wc
+Oz
+Yu
+IQ
+fj
+Bh
+yt
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+lG
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(69,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+UK
+yt
+yt
+yt
+yt
+yt
+qq
+BE
+UK
+yt
+mu
+mu
+mu
+yt
+qq
+BE
+UK
+yt
+mu
+mu
+mu
+mu
+yt
+qq
+BE
+UK
+yt
+mu
+mu
+mu
+yt
+qq
+BE
+UK
+yt
+mu
+mu
+mu
+yt
+mu
+yt
+qq
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(70,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+df
+df
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(71,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+df
+df
+df
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+BE
+df
+df
+df
+Nf
+eG
+Nf
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(72,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Zj
+lU
+Nf
+Nf
+eP
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+eP
+df
+Nf
+Nf
+AO
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(73,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+eP
+eP
+vc
+Ru
+nW
+xC
+Qe
+Hi
+xI
+Ea
+Ea
+SY
+df
+aL
+aL
+df
+xp
+IO
+qf
+xC
+yk
+df
+pd
+Vn
+cv
+df
+Hi
+oG
+xC
+Qe
+aY
+zO
+zC
+xp
+Xq
+Xq
+Lm
+aV
+Gx
+Gx
+aV
+Xq
+Lm
+Zw
+df
+ZD
+cq
+cq
+Hi
+Hi
+eP
+Nf
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(74,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+jo
+Nf
+Nf
+eP
+GY
+nW
+nW
+nW
+xC
+RE
+na
+rZ
+Xc
+lj
+Ea
+df
+MW
+MW
+df
+xp
+Gu
+WE
+xC
+yk
+df
+df
+df
+df
+df
+Hi
+zN
+xC
+Qe
+ia
+ia
+Hi
+xp
+dE
+qf
+qf
+qT
+ky
+ky
+qT
+Gw
+qf
+lP
+df
+ZD
+cq
+cq
+Hi
+Hi
+eP
+eP
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(75,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+eP
+aP
+gY
+hI
+Ph
+xp
+xp
+cj
+xp
+xp
+Ea
+Bl
+xp
+Hi
+Hi
+Hi
+qf
+LP
+ST
+xp
+df
+df
+fD
+Ct
+Hi
+Hi
+Hi
+yB
+xp
+Eo
+qf
+yM
+Hi
+xp
+MF
+Pf
+xp
+xp
+xp
+xp
+xp
+xp
+mm
+hk
+df
+df
+df
+df
+Ng
+qf
+Ez
+eP
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(76,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+uS
+Nf
+eP
+qL
+NT
+nW
+pe
+xp
+QV
+Wl
+tj
+xp
+Ix
+Ix
+xp
+GR
+xc
+Ix
+JX
+oz
+rX
+xp
+Te
+xp
+RB
+Yy
+Nr
+Ix
+dZ
+yf
+xp
+AK
+JB
+JZ
+gp
+xp
+nq
+Hi
+xp
+sU
+PJ
+sw
+CB
+xp
+AD
+Hi
+xp
+UR
+Hp
+PP
+nE
+qU
+cU
+eP
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(77,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+VZ
+Nf
+Nf
+eP
+Or
+sN
+YS
+NF
+xp
+xp
+xp
+xp
+xp
+MW
+MW
+Qi
+xp
+MW
+MW
+xp
+Ou
+Iu
+xp
+xp
+xp
+xp
+xp
+MW
+MW
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+xp
+Hi
+of
+xp
+HP
+sw
+oq
+qy
+xp
+de
+NC
+xp
+xp
+xp
+xp
+Ga
+Nh
+KG
+eP
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(78,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+eP
+py
+nW
+nW
+nS
+xp
+Ys
+Ys
+gn
+ry
+Jx
+Jx
+yE
+MX
+Jx
+Jx
+xp
+Hi
+Hi
+qf
+WK
+WK
+WK
+zW
+Jx
+EI
+Md
+Gg
+mc
+GA
+bn
+YY
+GW
+kO
+Hi
+UG
+gh
+AM
+Hi
+Lf
+tJ
+xp
+eq
+zN
+xC
+Qe
+Hi
+Hi
+Hi
+Hi
+eP
+eP
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(79,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+zp
+rl
+Nf
+eP
+eP
+hp
+UE
+IV
+xp
+Gj
+CP
+CP
+hU
+Fr
+hU
+Fp
+QP
+Hi
+WH
+xp
+Oi
+Hi
+Cg
+gj
+To
+gj
+TQ
+Hi
+Hi
+ik
+lm
+Ib
+dg
+zY
+Dn
+dy
+SV
+fJ
+cx
+gh
+ho
+pZ
+gV
+px
+xp
+xf
+zN
+mX
+Qe
+Hi
+VS
+Hi
+Hi
+eP
+Nf
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(80,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+Nf
+Nf
+Nf
+Nf
+Nf
+eP
+df
+df
+xp
+xp
+MW
+MW
+xp
+xp
+xp
+xp
+xp
+xp
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+eP
+df
+Nf
+Nf
+Nf
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(81,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+WU
+Nf
+Nf
+Nf
+Nf
+df
+df
+df
+fP
+fP
+fP
+fP
+vt
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+df
+df
+df
+Nf
+eG
+Nf
+Nf
+kD
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(82,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+df
+df
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(83,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(84,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(85,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(86,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(87,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+hF
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+JJ
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+hF
+lJ
+lJ
+lJ
+lJ
+"}
+(88,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+df
+df
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+"}
+(89,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+fP
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(90,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+df
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}
+(91,1,1) = {"
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+lJ
+"}

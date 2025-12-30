@@ -1,0 +1,8179 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ac" = (
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "red4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ai" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"an" = (
+/turf/closed/wall/strata_ice/jungle,
+/area/lv759/oob)
+"at" = (
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"aB" = (
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"aE" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 4
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"aG" = (
+/obj/effect/hybrisa/decal/dirt,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_15";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"aH" = (
+/obj/structure/bed/chair/dropship/passenger,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"aM" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy22"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"aN" = (
+/obj/structure/largecrate/random/case/small{
+	pixel_y = 13
+	},
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"bi" = (
+/turf/closed/shuttle/dropship2/transparent{
+	icon = 'icons/turf/ert_shuttle.dmi';
+	icon_state = "wy27";
+	name = "wall"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"bo" = (
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"bB" = (
+/obj/structure/catwalk/bigred,
+/obj/structure/barricade/handrail{
+	dir = 8;
+	layer = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"bE" = (
+/turf/closed/shuttle/ert{
+	icon_state = "leftengine_2";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"bG" = (
+/obj/effect/decal/cleanable/blood,
+/obj/item/ammo_casing/bullet,
+/obj/item/storage/backpack/marine/satchel/rto/small{
+	layer = 4;
+	pixel_x = 7;
+	pixel_y = 19
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"bH" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/hybrisa/metal/grated,
+/area/lv759/indoors/caves/south_west_caves)
+"bM" = (
+/obj/structure/machinery/defenses/bell_tower{
+	pixel_y = 23;
+	density = 0
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata,
+/area/lv671/sewers/maint)
+"bP" = (
+/obj/structure/closet/emcloset,
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"bQ" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"bU" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ca" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cb" = (
+/obj/structure/platform/hybrisa/metalplatform6{
+	dir = 1
+	},
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"cn" = (
+/turf/closed/shuttle/ert{
+	icon_state = "leftengine_1";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ct" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy18"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cy" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/box/m94,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cK" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cL" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	layer = 3.4;
+	pixel_y = 13
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"cM" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	layer = 3.4;
+	pixel_y = 13
+	},
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"cP" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cS" = (
+/obj/structure/ore_box,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"cU" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "cyan4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"dd" = (
+/obj/structure/platform/hybrisa/metalplatform6{
+	dir = 1
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"de" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"df" = (
+/obj/item/card/id/pmc,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"dh" = (
+/obj/structure/barricade/handrail,
+/obj/structure/machinery/light/small,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"dk" = (
+/obj/structure/machinery/door/airlock/multi_tile/hybrisa/personal/autoname{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"dt" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy8"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"dv" = (
+/obj/structure/barricade/handrail,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_17";
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"dx" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy20"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"dD" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"dF" = (
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"dL" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 10;
+	pixel_y = -12
+	},
+/obj/effect/decal/cleanable/blood/splatter,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 10;
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"dO" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"dU" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"dY" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_9";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"dZ" = (
+/obj/structure/machinery/door/airlock/almayer/generic,
+/turf/open/floor/strata{
+	icon_state = "green1"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"eg" = (
+/obj/structure/prop/hybrisa/boulders/smallboulderdark/boulder_dark2,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"er" = (
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"eC" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite5,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"eM" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy16"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"eT" = (
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"eU" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy_rightengine"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"fn" = (
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/splatter,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"fo" = (
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"fv" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/closet/walllocker,
+/obj/item/device/encryptionkey/commando,
+/obj/item/clothing/head/helmet/marine/veteran/pmc/gunner,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"fI" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow3"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"fO" = (
+/turf/open/auto_turf/sand_white/layer0{
+	icon = 'icons/turf/floors/hybrisa_dirt.dmi'
+	},
+/area/lv759/indoors/caves/west_caves)
+"fP" = (
+/obj/structure/machinery/colony_floodlight,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/caves/west_caves)
+"fS" = (
+/obj/effect/decal/siding/wood_siding{
+	icon_state = "wood_siding4"
+	},
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"fT" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"fV" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_8";
+	pixel_y = 12
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"ge" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/palebush{
+	pixel_y = 7
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"gg" = (
+/obj/structure/platform/strata/metal{
+	dir = 1
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"gj" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 9;
+	pixel_x = 5;
+	pixel_y = 15
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"gm" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "red4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"gq" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"gs" = (
+/obj/structure/surface/rack,
+/obj/item/stack/sheet/metal/med_large_stack,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"gu" = (
+/obj/structure/catwalk/bigred,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"gC" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/computer/emails{
+	dir = 4;
+	pixel_y = 2;
+	pixel_x = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "red2"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"gD" = (
+/obj/structure/surface/rack,
+/obj/item/storage/firstaid/regular,
+/obj/item/storage/belt/medical/lifesaver/full,
+/obj/item/device/healthanalyzer,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"gO" = (
+/obj/item/toy/plush/runner,
+/turf/open/auto_turf/strata_grass/layer0,
+/area/lv759/oob)
+"gP" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"gU" = (
+/obj/structure/platform/strata/metal{
+	dir = 1
+	},
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"hb" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"he" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/grassybush,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"hs" = (
+/turf/closed/wall/hybrisa/rock,
+/area/lv759/oob)
+"hx" = (
+/turf/open/floor/strata{
+	icon_state = "green1"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"hM" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 10
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"hN" = (
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_x = -2;
+	pixel_y = 20
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"hQ" = (
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"hR" = (
+/obj/structure/platform_decoration/hybrisa/metalplatformdeco6,
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent2,
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/oob)
+"ie" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"if" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ii" = (
+/obj/structure/prop/structure_lattice{
+	dir = 4
+	},
+/obj/structure/prop/structure_lattice{
+	dir = 4;
+	layer = 3.1;
+	level = 3;
+	pixel_y = 10
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"ij" = (
+/obj/structure/prop/hybrisa/boulders/smallboulderdark/boulder_dark1,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"io" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "brflowers_1"
+	},
+/obj/item/toy/plush/bee,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"iw" = (
+/obj/structure/bed/chair/comfy{
+	dir = 1;
+	icon_state = "chair_alt"
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"iy" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"iB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"iP" = (
+/obj/effect/acid_hole,
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"iR" = (
+/obj/structure/blocker/forcefield/vehicles,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/west_caves)
+"iW" = (
+/obj/structure/ladder{
+	id = "podzemka"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow2"
+	},
+/area/lv671/sewers/maint)
+"jk" = (
+/obj/structure/machinery/autolathe/full{
+	pixel_y = 5
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"jl" = (
+/obj/structure/barricade/handrail,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_6";
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"jn" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"jo" = (
+/obj/effect/decal/remains/human,
+/turf/open/auto_turf/strata_grass/layer0_mud,
+/area/lv759/oob)
+"jp" = (
+/obj/structure/barricade/handrail/strata,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"jA" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"jC" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/prison{
+	dir = 9;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"jE" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer,
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"jK" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/obj/structure/largecrate/random/case/small,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"jM" = (
+/obj/structure/barricade/wooden{
+	dir = 2
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"jU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"kb" = (
+/obj/structure/pipes/standard/simple/hidden/cyan{
+	color = "#a6aeab"
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/sewers/maint)
+"kw" = (
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"kz" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	layer = 3.4;
+	pixel_y = 13
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"kD" = (
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"kF" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/strata,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"kK" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/west_caves)
+"kN" = (
+/obj/structure/catwalk/bigred,
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"kP" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 5
+	},
+/obj/structure/flora/bush/snow{
+	pixel_y = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"kQ" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"la" = (
+/obj/structure/platform_decoration/strata/metal{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"lm" = (
+/obj/item/ammo_magazine/rifle/nsg23{
+	current_rounds = 2
+	},
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"lz" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 5
+	},
+/obj/structure/flora/bush/snow{
+	pixel_y = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"lD" = (
+/obj/effect/hybrisa/decal/dirt,
+/obj/effect/hybrisa/decal/trash,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"lW" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"me" = (
+/obj/item/lightstick/red/spoke/planted{
+	layer = 3.1;
+	pixel_y = 13
+	},
+/obj/structure/prop/ice_colony/ground_wire,
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 1
+	},
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 8
+	},
+/obj/structure/prop/ice_colony/ground_wire{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp2"
+	},
+/area/lv759/oob)
+"mu" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy23"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"mx" = (
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"my" = (
+/turf/open/floor/strata{
+	dir = 6;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"mC" = (
+/obj/structure/largecrate/random/mini/wooden{
+	pixel_y = 14;
+	layer = 3.4
+	},
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"mQ" = (
+/obj/structure/barricade/wooden{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"mS" = (
+/obj/structure/bed/chair/dropship/passenger,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"mZ" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ni" = (
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"nn" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	layer = 3.33
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/sewers/maint)
+"nw" = (
+/obj/structure/bookcase/manuals/engineering,
+/turf/open/floor/strata{
+	icon_state = "red2"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ny" = (
+/obj/item/device/flashlight/flare,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin8"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"nP" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/var3/sunnybush{
+	pixel_y = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ow" = (
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"ox" = (
+/obj/structure/blocker/forcefield/vehicles,
+/turf/open/floor/plating{
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/west_caves)
+"oF" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "pointybush_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"oU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"oV" = (
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"oW" = (
+/obj/item/ammo_magazine/rifle/nsg23{
+	current_rounds = 2
+	},
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ph" = (
+/obj/structure/bed/bedroll{
+	dir = 10;
+	pixel_y = 19
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"pj" = (
+/obj/structure/surface/table/woodentable/fancy,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"pm" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy9"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"pr" = (
+/obj/structure/platform/hybrisa/metalplatform6{
+	dir = 4
+	},
+/obj/structure/barricade/handrail/strata,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"py" = (
+/obj/structure/barricade/handrail{
+	dir = 1;
+	layer = 3.4;
+	pixel_y = 13
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	layer = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"pI" = (
+/obj/effect/hybrisa/decal/dirt,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_9";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"pL" = (
+/obj/effect/decal{
+	icon = 'icons/mob/xenos/effects.dmi';
+	icon_state = "acid_weak";
+	layer = 2;
+	name = "weak acid"
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"pQ" = (
+/turf/open/floor/strata{
+	icon_state = "red2"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"pR" = (
+/obj/effect/decal/cleanable/blood/drip{
+	pixel_x = 10;
+	pixel_y = 21
+	},
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"pS" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite2,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"qh" = (
+/obj/structure/platform{
+	dir = 1;
+	layer = 2.1
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"qv" = (
+/obj/structure/largecrate/random,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"qF" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"qJ" = (
+/turf/open/floor/prison{
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"qQ" = (
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"qT" = (
+/obj/structure/platform_decoration/strata/metal{
+	dir = 1
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"re" = (
+/obj/item/toy/plush/runner{
+	dir = 8
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"rh" = (
+/obj/structure/largecrate/random/secure,
+/obj/structure/largecrate/random/mini{
+	layer = 4;
+	pixel_x = -1;
+	pixel_y = 13
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"rj" = (
+/obj/structure/platform_decoration/strata/metal{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"ry" = (
+/obj/item/ammo_casing/bullet,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"rA" = (
+/obj/structure/flora/bush/ausbushes/grassybush,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"rF" = (
+/obj/structure/largecrate/random/barrel/white,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"rI" = (
+/turf/open/floor/almayer/empty/golden_arrow,
+/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
+"rN" = (
+/obj/structure/machinery/door/poddoor/hybrisa/secure_red_door{
+	id = "hybrisaresearchlockdown";
+	name = "\improper Lockdown";
+	needs_power = 0;
+	dir = 4
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"rQ" = (
+/obj/structure/largecrate/random/barrel/red{
+	pixel_x = -11
+	},
+/obj/structure/surface/rack,
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"rS" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite0,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"rT" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 9;
+	pixel_x = 5;
+	pixel_y = 15
+	},
+/turf/open/floor/strata{
+	dir = 6;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"rY" = (
+/obj/structure/catwalk/bigred,
+/obj/structure/catwalk/bigred,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"sg" = (
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/obj/structure/machinery/light/small,
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"sj" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	dir = 1
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"sE" = (
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"sG" = (
+/obj/structure/blocker/forcefield/vehicles,
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/oob)
+"sQ" = (
+/obj/structure/catwalk/bigred,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"sR" = (
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin7"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"sS" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"sW" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"sZ" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy12"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tb" = (
+/obj/structure/platform{
+	dir = 1;
+	layer = 2.1
+	},
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"td" = (
+/turf/open/shuttle/dropship{
+	icon_state = "floor8"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"te" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_15";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"th" = (
+/obj/structure/platform/strata/metal{
+	dir = 1
+	},
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"tn" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/microwave{
+	pixel_x = -2;
+	pixel_y = 7
+	},
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"tt" = (
+/obj/structure/flora/pottedplant,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tu" = (
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tx" = (
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/floor/strata{
+	dir = 9;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tA" = (
+/turf/open/floor/strata{
+	dir = 9;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tB" = (
+/obj/docking_port/stationary/emergency_response/port2{
+	id = "ert10hangar";
+	name = "underground landing pad"
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"tP" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ud" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/prison{
+	dir = 1;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"uf" = (
+/turf/open/floor/prison{
+	dir = 1;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"ug" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "red4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uh" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"uj" = (
+/obj/structure/platform/strata/metal{
+	dir = 1
+	},
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"um" = (
+/turf/open/floor/strata{
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uq" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	start_charge = 10
+	},
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ux" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uy" = (
+/obj/structure/prop/hybrisa/boulders/smallboulderdark/boulder_dark3,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"uC" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/item/paper_bin/uscm{
+	pixel_x = -5;
+	pixel_y = 8
+	},
+/obj/item/tool/pen,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uD" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 5
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "red4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uE" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/var3/sunnybush{
+	icon_state = "fernybush_2";
+	pixel_y = 10
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uF" = (
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uH" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"uK" = (
+/turf/open/floor/strata{
+	icon_state = "red4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uS" = (
+/turf/open/auto_turf/hybrisashale/layer0_plate,
+/area/lv759/indoors/caves/south_west_caves)
+"uT" = (
+/turf/open/floor/strata{
+	icon_state = "cyan1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"uU" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"vb" = (
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"vc" = (
+/turf/closed/wall/kutjevo/colony/reinforced/hull,
+/area/lv759/oob)
+"vl" = (
+/turf/open/auto_turf/strata_grass/layer0_mud,
+/area/lv759/oob)
+"vx" = (
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"vJ" = (
+/obj/structure/platform/strata/metal,
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"vP" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_1"
+	},
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"vR" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite4,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"wk" = (
+/obj/structure/prop/broken_ladder,
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/strata{
+	icon_state = "yellow2"
+	},
+/area/lv671/sewers/maint)
+"wm" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "yellow3"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"wp" = (
+/obj/structure/window/framed/strata,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/lv671/sewers/maint)
+"wF" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"wL" = (
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"wM" = (
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"xh" = (
+/obj/structure/platform/strata/metal,
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"xi" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "gibarm_flesh"
+	},
+/obj/structure/bed/chair/dropship/pilot{
+	dir = 1
+	},
+/obj/item/ammo_casing/bullet,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"xn" = (
+/obj/structure/machinery/door/poddoor/hybrisa/secure_red_door{
+	id = "hybrisaresearchlockdown";
+	name = "\improper Lockdown";
+	needs_power = 0
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/oob)
+"xq" = (
+/obj/structure/bookcase/manuals/medical,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"xy" = (
+/obj/structure/machinery/power/port_gen/pacman,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "yellow4"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"xM" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "fernybush_3"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"xS" = (
+/obj/structure/girder,
+/turf/open/floor/strata{
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"xZ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ya" = (
+/turf/closed/shuttle/ert{
+	icon_state = "leftengine_3";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"yt" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 5
+	},
+/obj/structure/flora/bush/snow{
+	pixel_y = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"yy" = (
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/oob)
+"yO" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"yQ" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/oob)
+"yR" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "green3"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"yS" = (
+/turf/open/floor/hybrisa/metal/grated{
+	dir = 4
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"zb" = (
+/obj/structure/machinery/door/poddoor/hybrisa/secure_red_door{
+	id = "hybrisaresearchlockdown";
+	name = "\improper Lockdown";
+	needs_power = 0
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"zj" = (
+/obj/structure/window/framed/strata,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "multi_tiles"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"zn" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 10;
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/turf/open/floor/strata{
+	dir = 10;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"zu" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"zv" = (
+/obj/structure/surface/rack,
+/obj/effect/spawner/random/sentry/highchance,
+/obj/structure/machinery/light/double/blue{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"zz" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/spawner/random/toolbox,
+/obj/item/tool/weldingtool{
+	pixel_x = -4
+	},
+/obj/item/device/radio/off{
+	pixel_x = -5;
+	pixel_y = 4
+	},
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "yellow4"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"zP" = (
+/obj/structure/catwalk/bigred,
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"zQ" = (
+/obj/structure/platform/strata/metal,
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"zR" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_3";
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"zX" = (
+/turf/open/floor/strata,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"Ad" = (
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_2";
+	pixel_x = -11
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"Al" = (
+/obj/structure/barricade/handrail,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"AF" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"AN" = (
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"AO" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ba" = (
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Bm" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"BF" = (
+/obj/structure/machinery/bot/mulebot{
+	auto_pickup = 0;
+	auto_return = 0;
+	health = 1;
+	on = 0
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"BJ" = (
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/syndicate,
+/obj/structure/extinguisher_cabinet/lifeboat{
+	pixel_y = 30
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"BQ" = (
+/obj/structure/largecrate/random/barrel/medical,
+/obj/structure/machinery/light/double/blue{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"BW" = (
+/obj/structure/flora/grass/tallgrass/jungle,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"Ca" = (
+/obj/structure/machinery/colony_floodlight,
+/obj/structure/platform_decoration/hybrisa/metalplatformdeco6{
+	dir = 4
+	},
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/caves/south_west_caves)
+"Ce" = (
+/obj/structure/machinery/door/airlock/almayer/generic,
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"Cf" = (
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
+"Ck" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#6b675e"
+	},
+/obj/item/device/motiondetector/m717,
+/obj/item/device/gripper{
+	pixel_x = -15
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Co" = (
+/obj/structure/window/framed/strata/hull,
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Cp" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy19"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Cs" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"Ct" = (
+/obj/structure/closet/cabinet,
+/turf/open/floor/strata,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"CB" = (
+/obj/structure/machinery/light,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"CC" = (
+/obj/structure/machinery/light/small/blue{
+	dir = 8;
+	layer = 6
+	},
+/obj/structure/prop/hybrisa/misc/buildinggreeblies/greeble3{
+	pixel_x = 20;
+	pixel_y = 12
+	},
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_x = -2;
+	pixel_y = 20
+	},
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"CE" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"CO" = (
+/obj/structure/girder/displaced{
+	anchored = 1
+	},
+/obj/structure/largecrate/random/case/double{
+	pixel_y = 15
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"CQ" = (
+/obj/structure/machinery/door/airlock/almayer/generic,
+/turf/open/floor/corsat{
+	icon_state = "marked"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"CY" = (
+/obj/effect/decal/siding/wood_siding{
+	icon_state = "wood_siding4"
+	},
+/obj/structure/bed/chair/comfy{
+	dir = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"CZ" = (
+/obj/effect/hybrisa/decal/WY/WYworn{
+	pixel_y = 16
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/prison{
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Dt" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "green3"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"DC" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"DF" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	locked = 1
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/white{
+	dir = 4;
+	name = "\improper Lockdown"
+	},
+/turf/open/floor/corsat{
+	icon_state = "marked"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"DI" = (
+/obj/effect/decal/cleanable/blood,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"DJ" = (
+/obj/structure/machinery/door/airlock/hybrisa/generic/autoname{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"DU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"DX" = (
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"DY" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ef" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 10;
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/turf/open/floor/strata,
+/area/lv671/sewers/maint)
+"Ei" = (
+/turf/closed/void,
+/area/lv759/oob)
+"Ej" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"Eo" = (
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"Er" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/obj/structure/machinery/light/double/blue{
+	dir = 8
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ED" = (
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"EJ" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "brflowers_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"EO" = (
+/obj/structure/barricade/handrail,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_7";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"EW" = (
+/obj/structure/machinery/power/apc{
+	dir = 4;
+	start_charge = 10
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "yellow3"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"Fb" = (
+/obj/structure/platform/hybrisa/metalplatform6{
+	dir = 4
+	},
+/obj/item/device/flashlight/lamp/tripod/grey,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"Fl" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/structure/machinery/light/double/blue{
+	dir = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Fn" = (
+/obj/structure/machinery/vending/snack,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"FC" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy14"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"FD" = (
+/obj/effect/decal/cleanable/blood/xeno{
+	icon_state = "xgib3"
+	},
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"FS" = (
+/obj/structure/platform_decoration/hybrisa/metalplatformdeco6,
+/turf/open/floor/prison{
+	dir = 6;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Gb" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy25"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Gc" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/hybrisa/metal/grated{
+	dir = 4
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Gn" = (
+/obj/structure/platform_decoration/strata/metal{
+	dir = 8
+	},
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"Gq" = (
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay{
+	name = "Elevator"
+	})
+"Gt" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "green1"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"GA" = (
+/obj/structure/pipes/standard/simple/hidden/cyan{
+	color = "#a6aeab";
+	dir = 4
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"GE" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#6b675e"
+	},
+/obj/item/clothing/head/helmet/augment,
+/obj/item/stack/sheet/plasteel/large_stack,
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"GG" = (
+/obj/effect/landmark/corpsespawner/pmc,
+/obj/effect/decal/cleanable/blood{
+	pixel_y = 20
+	},
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin6"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"GU" = (
+/obj/item/toy/plush/runner{
+	dir = 4
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"GZ" = (
+/obj/structure/girder/reinforced,
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Hk" = (
+/obj/structure/largecrate/random/secure{
+	pixel_x = -5
+	},
+/turf/open/floor/strata{
+	dir = 6;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ho" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy13"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ht" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"Hy" = (
+/obj/structure/platform_decoration/strata/metal,
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"HA" = (
+/turf/open/floor/strata{
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"HE" = (
+/obj/structure/stairs/perspective,
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 30;
+	vector_y = -59
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"HT" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"HU" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"HY" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ii" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	id = "lift1";
+	name = "\improper Cargo Elevator Blast Door";
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Il" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/structure/stairs{
+	color = "#a6aeab"
+	},
+/turf/open/auto_turf/sand_white/layer0{
+	icon = 'icons/turf/floors/hybrisa_dirt.dmi'
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Is" = (
+/turf/open/auto_turf/hybrisashale/layer2,
+/area/lv759/indoors/caves/west_caves)
+"IB" = (
+/obj/structure/machinery/big_computers/computerwhite/computer4,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"IF" = (
+/obj/structure/catwalk/bigred,
+/obj/structure/catwalk/bigred,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"IG" = (
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"IJ" = (
+/obj/effect/decal/cleanable/blood{
+	layer = 3;
+	pixel_x = 24
+	},
+/obj/effect/decal/cleanable/blood/drip,
+/obj/effect/decal/cleanable/blood/drip,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"IL" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"IM" = (
+/obj/structure/machinery/door/poddoor/hybrisa/secure_red_door{
+	id = "hybrisaresearchlockdown";
+	name = "\improper Lockdown";
+	needs_power = 0
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"IR" = (
+/obj/structure/prop/hybrisa/fakeplatforms/platform4,
+/obj/effect/hybrisa/decal/dirt,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating{
+	dir = 8;
+	icon_state = "platingdmg3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"IT" = (
+/turf/open/floor/strata{
+	dir = 9;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Jb" = (
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Jh" = (
+/turf/closed/wall/hybrisa/rock,
+/area/lv759/indoors/caves/south_west_caves)
+"Jj" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/sewers/maint)
+"Jq" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"JA" = (
+/obj/structure/machinery/vending/cola,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"JG" = (
+/obj/structure/machinery/door/poddoor/hybrisa/secure_red_door{
+	id = "hybrisaresearchlockdown";
+	name = "\improper Lockdown";
+	needs_power = 0
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"JR" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"JW" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"JX" = (
+/obj/structure/barricade/plasteel/wired{
+	dir = 4;
+	icon_state = "plasteel_closed_3"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 6;
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"Kc" = (
+/obj/structure/bed/chair/dropship/passenger,
+/obj/item/explosive/plastic/breaching_charge,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Kg" = (
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/blood/drip{
+	pixel_x = 10;
+	pixel_y = 21
+	},
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "floor8"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Kk" = (
+/obj/structure/machinery/power/smes{
+	pixel_y = -5
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"Km" = (
+/turf/open/floor/strata{
+	icon_state = "cyan4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"KN" = (
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
+	pixel_x = 8;
+	pixel_y = 20
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"KO" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 6
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"KR" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"KT" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"KY" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	pixel_x = -2;
+	pixel_y = 4
+	},
+/obj/structure/bed{
+	can_buckle = 0
+	},
+/obj/structure/bed{
+	buckling_y = 13;
+	layer = 3.5;
+	pixel_y = 13
+	},
+/obj/structure/window/reinforced{
+	dir = 8;
+	layer = 3.3;
+	pixel_y = 4
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate";
+	tag = "icon-sterile"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"Lk" = (
+/obj/structure/barricade/handrail{
+	dir = 8;
+	layer = 4
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"Lo" = (
+/obj/structure/surface/table/reinforced/prison{
+	color = "#6b675e"
+	},
+/obj/item/clothing/glasses/welding/superior,
+/obj/item/tool/wirecutters/tactical{
+	pixel_y = 11
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Lp" = (
+/obj/item/ammo_magazine/rifle/nsg23{
+	current_rounds = 2
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Lx" = (
+/obj/structure/surface/rack,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"LA" = (
+/obj/item/prop/colony/folded_bedroll{
+	pixel_y = 13
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 9;
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"LB" = (
+/obj/structure/surface/rack,
+/obj/item/storage/firstaid/adv{
+	pixel_x = 2;
+	pixel_y = -5
+	},
+/obj/structure/machinery/light/small/blue{
+	dir = 1
+	},
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"LC" = (
+/obj/item/toy/plush/runner,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"LD" = (
+/obj/structure/machinery/power/apc{
+	dir = 4;
+	start_charge = 10
+	},
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "green3"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"LF" = (
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/west_caves)
+"LO" = (
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"LT" = (
+/turf/closed/shuttle/ert{
+	icon_state = "rightengine_1";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"LV" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"Mb" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "lift1";
+	name = "enterance"
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Ms" = (
+/obj/structure/barricade/handrail,
+/obj/structure/barricade/handrail{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"MH" = (
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"MI" = (
+/obj/structure/machinery/light,
+/turf/open/floor/strata{
+	icon_state = "cyan3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ML" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"MM" = (
+/obj/structure/machinery/door/poddoor/hybrisa/white{
+	name = "\improper Lockdown"
+	},
+/turf/open/floor/corsat{
+	icon_state = "marked"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"MO" = (
+/obj/effect/decal/remains/human,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"MQ" = (
+/obj/structure/platform_decoration/hybrisa/metalplatformdeco6{
+	dir = 8
+	},
+/obj/structure/platform{
+	dir = 1;
+	layer = 2.1
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"MS" = (
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Nk" = (
+/obj/docking_port/stationary/trijent_elevator/shipmap_elevator/cargo{
+	id = "cargo_elevator";
+	name = "Cargo";
+	elevator_network = "ArrowCargo";
+	airlock_exit = "north";
+	airlock_area = /area/golden_arrow/cargo_shuttle/upper
+	},
+/turf/open/floor/almayer/empty/golden_arrow,
+/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
+"Nr" = (
+/obj/structure/prop/hybrisa/fakeplatforms/platform4,
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/oob)
+"Nz" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "brflowers_1"
+	},
+/turf/open/auto_turf/strata_grass/layer0,
+/area/lv759/oob)
+"NB" = (
+/obj/effect/decal/siding/wood_siding{
+	icon_state = "wood_siding6"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"NK" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/decal/cleanable/liquid_fuel,
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"NS" = (
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"NT" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N"
+	},
+/obj/effect/spawner/gibspawner/xeno,
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Oa" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/tool/hand_labeler{
+	pixel_x = 7
+	},
+/obj/item/storage/pill_bottle/packet/tramadol,
+/turf/open/floor/strata{
+	icon_state = "red2"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Og" = (
+/obj/item/toy/plush/runner{
+	dir = 8
+	},
+/turf/open/auto_turf/strata_grass/layer0,
+/area/lv759/oob)
+"Ok" = (
+/obj/structure/largecrate/random/barrel/black,
+/turf/open/floor/almayer{
+	icon_state = "test_floor5"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Or" = (
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"Ou" = (
+/obj/item/weapon/gun/rifle/nsg23/no_lock,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"OE" = (
+/turf/open/floor/strata{
+	dir = 2;
+	icon_state = "cyan4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"OF" = (
+/obj/structure/platform_decoration/hybrisa/metalplatformdeco6{
+	dir = 8
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/prison{
+	dir = 5;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"OJ" = (
+/obj/structure/barricade/handrail,
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_16";
+	pixel_y = 35
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"OX" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/var3/leafybush,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Pa" = (
+/obj/structure/machinery/door/poddoor/almayer{
+	id = "lift";
+	name = "\improper Cargo Elevator Blast Door"
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
+"Pe" = (
+/obj/effect/landmark/xeno_spawn,
+/turf/open/auto_turf/sand_white/layer0{
+	icon = 'icons/turf/floors/hybrisa_dirt.dmi'
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Pp" = (
+/obj/structure/barricade/metal/wired{
+	dir = 4;
+	icon_state = "metal_2"
+	},
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"Px" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "sunnybush_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"PI" = (
+/turf/closed/shuttle/ert{
+	icon_state = "rightengine_2";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"PV" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 9
+	},
+/obj/structure/flora/bush/ausbushes/var3/sunnybush{
+	icon_state = "fernybush_2";
+	pixel_y = 10
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"PZ" = (
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_17";
+	pixel_y = 12
+	},
+/turf/open/floor/strata,
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"Qm" = (
+/turf/open/auto_turf/strata_grass/layer0,
+/area/lv759/oob)
+"Qq" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = -1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Qw" = (
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Qz" = (
+/obj/structure/machinery/power/geothermal,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "yellow3"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"QA" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 8
+	},
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	start_charge = 10
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"QE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E"
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"QP" = (
+/obj/item/lightstick/planted,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/west_caves)
+"Ra" = (
+/obj/structure/machinery/light,
+/obj/structure/bed/chair/comfy{
+	dir = 1;
+	icon_state = "chair_alt"
+	},
+/turf/open/floor/strata{
+	icon_state = "red1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Rx" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy15"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"RA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 1
+	},
+/obj/structure/stairs{
+	color = "#a6aeab";
+	dir = 1
+	},
+/turf/closed/wall/hybrisa/research/reinforced/hull,
+/area/lv759/oob)
+"RD" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_7";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"RE" = (
+/obj/structure/barricade/plasteel/wired{
+	dir = 4;
+	icon_state = "plasteel_closed_2"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 5;
+	icon_state = "yellow3"
+	},
+/area/lv671/sewers/maint)
+"RF" = (
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/oob)
+"RZ" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door_control/brbutton/alt{
+	id = "lift";
+	name = "elevator"
+	},
+/turf/open/floor/strata{
+	icon_state = "red2"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Sf" = (
+/obj/structure/reagent_dispensers/fueltank{
+	pixel_y = 9
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Sh" = (
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/prison{
+	dir = 10;
+	icon_state = "darkbrown3"
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"Sm" = (
+/obj/structure/prop/ice_colony/dense/planter_box{
+	dir = 5
+	},
+/obj/structure/flora/bush/snow{
+	pixel_y = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Sq" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Sz" = (
+/obj/structure/barricade/handrail/strata,
+/obj/structure/machinery/light/small/blue{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/lv759/indoors/caves/south_west_caves)
+"SD" = (
+/turf/closed/shuttle/ert{
+	icon_state = "rightengine_3";
+	opacity = 0
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SF" = (
+/obj/effect/decal/cleanable/blood/xeno{
+	icon_state = "xgib3"
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SI" = (
+/obj/structure/machinery/big_computers/computerwhite/computer3,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SL" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "cyan4"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SO" = (
+/turf/open/floor/strata{
+	dir = 5;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SP" = (
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"SY" = (
+/obj/docking_port/stationary/trijent_elevator/shipmap_elevator/cargo{
+	id = "cargo_elevator2";
+	name = "Cargo2";
+	elevator_network = "ArrowCargo";
+	airlock_exit = "north";
+	airlock_area = /area/golden_arrow/cargo_shuttle/upper
+	},
+/turf/open/floor/almayer/empty/golden_arrow,
+/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
+"Tm" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_6";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Tp" = (
+/obj/structure/machinery/power/terminal{
+	dir = 1
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata,
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"Ty" = (
+/obj/structure/machinery/light/small,
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"TB" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/engidoor/autoname,
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"TD" = (
+/turf/open/floor/strata{
+	dir = 1;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"TP" = (
+/obj/structure/bed/chair/dropship/passenger,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/obj/item/ammo_casing/bullet,
+/turf/open/floor/almayer{
+	icon_state = "plate"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"TQ" = (
+/obj/structure/machinery/power/geothermal,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "yellow3"
+	},
+/area/lv671/maintenance/under/substation{
+	name = "Maintenance Substation"
+	})
+"TY" = (
+/obj/structure/largecrate/random/barrel/red{
+	pixel_y = 12
+	},
+/obj/structure/largecrate/random/barrel/black{
+	pixel_x = -6
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Uj" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite3,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"Um" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer{
+	autoname = 1;
+	dir = 4
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow1"
+	},
+/area/lv671/sewers/maint)
+"Up" = (
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Uq" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -30;
+	vector_y = 63
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"UK" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "fullgrass_1"
+	},
+/turf/open/auto_turf/strata_grass/layer0_mud,
+/area/lv759/oob)
+"UL" = (
+/turf/open/auto_turf/sand_white/layer0{
+	icon = 'icons/turf/floors/hybrisa_dirt.dmi'
+	},
+/area/lv759/indoors/caves/south_west_caves)
+"UM" = (
+/obj/structure/bed/chair/comfy{
+	dir = 1
+	},
+/obj/effect/decal/siding/wood_siding{
+	icon_state = "wood_siding2"
+	},
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"Vc" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_7";
+	pixel_x = -8;
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"Vd" = (
+/obj/structure/prop/hybrisa/cavedecor/stalagmite1,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/south_west_caves)
+"Vh" = (
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Vi" = (
+/obj/structure/bed/chair/office/light{
+	dir = 1;
+	tag = "icon-officechair_white (EAST)"
+	},
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "red3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Vr" = (
+/obj/item/ammo_casing/bullet,
+/turf/open/shuttle/dropship{
+	icon_state = "rasputin3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Vz" = (
+/obj/structure/foamed_metal,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"VA" = (
+/obj/structure/barricade/handrail{
+	dir = 8;
+	layer = 4
+	},
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_17";
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"VG" = (
+/obj/structure/prop/hybrisa/boulders/smallboulderdark/boulder_dark2,
+/turf/open/auto_turf/hybrisashale/layer1,
+/area/lv759/indoors/caves/west_caves)
+"VL" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_3"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"VM" = (
+/obj/structure/barricade/wooden{
+	dir = 8
+	},
+/obj/structure/largecrate/random/barrel/green{
+	pixel_x = 1;
+	pixel_y = 18
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Wf" = (
+/obj/structure/barricade/handrail,
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/sewers/maint)
+"Wi" = (
+/obj/effect/decal/strata_decals/catwalk/prison,
+/turf/open/floor/shiva{
+	icon_state = "radiator_tile2"
+	},
+/area/lv671/sewers/maint)
+"Wn" = (
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"WC" = (
+/obj/item/prop/colony/usedbandage{
+	dir = 10;
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"WD" = (
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"WP" = (
+/obj/structure/barricade/metal/wired{
+	dir = 8;
+	icon_state = "metal_2"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/strata{
+	dir = 4;
+	icon_state = "yellow4"
+	},
+/area/lv671/sewers/maint)
+"WW" = (
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Xk" = (
+/obj/structure/machinery/colony_floodlight,
+/turf/open/floor/mech_bay_recharge_floor,
+/area/lv759/indoors/caves/south_west_caves)
+"Xl" = (
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/obj/structure/machinery/light/small,
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"Xn" = (
+/obj/structure/bed/chair/comfy{
+	dir = 8
+	},
+/obj/effect/decal/siding/wood_siding{
+	icon_state = "wood_siding4"
+	},
+/obj/effect/hybrisa/decal/dirt,
+/turf/open/floor/wood{
+	color = "#A39898"
+	},
+/area/lv671/sewers/maint)
+"XF" = (
+/obj/effect/decal/remains/human,
+/turf/open/auto_turf/strata_grass/layer0,
+/area/lv759/oob)
+"XO" = (
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/strata,
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Yo" = (
+/obj/structure/flora/grass/tallgrass/jungle/corner{
+	dir = 8
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"Yv" = (
+/obj/structure/platform/strata/metal{
+	dir = 8
+	},
+/obj/structure/platform/strata/metal,
+/obj/structure/machinery/light/small{
+	dir = 4
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"YA" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_4";
+	pixel_y = 14
+	},
+/turf/open/floor/strata{
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"YC" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"YJ" = (
+/obj/effect/hybrisa/decal/trash{
+	icon_state = "trash_9";
+	pixel_y = 12
+	},
+/turf/open/floor/strata{
+	icon_state = "floor3"
+	},
+/area/lv671/residential/under/bunker{
+	name = "Bunker"
+	})
+"YK" = (
+/obj/structure/largecrate/supply,
+/turf/open/floor/strata{
+	dir = 8;
+	icon_state = "purp3"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"YO" = (
+/obj/structure/platform/strata/metal{
+	dir = 4
+	},
+/obj/structure/machinery/light/small{
+	dir = 8
+	},
+/turf/open/gm/river{
+	color = "#7D9988";
+	name = "sewer water"
+	},
+/area/lv671/sewers/maint)
+"YY" = (
+/obj/structure/stairs/perspective{
+	dir = 1
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Zh" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy_leftengine"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"Zi" = (
+/obj/structure/machinery/power/apc{
+	dir = 1;
+	start_charge = 10
+	},
+/turf/open/floor/strata{
+	icon_state = "purp4"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Zk" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "genericbush_4"
+	},
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+"Zo" = (
+/turf/open/auto_turf/hybrisashale/layer2,
+/area/lv759/indoors/caves/south_west_caves)
+"Zv" = (
+/obj/structure/largecrate/random,
+/obj/structure/largecrate/random/mini{
+	layer = 5;
+	pixel_x = 6;
+	pixel_y = 18
+	},
+/turf/open/floor/strata{
+	icon_state = "purp1"
+	},
+/area/lv759/indoors/wy_research_complex/researchanddevelopment{
+	name = "Technology Research & Development Lab"
+	})
+"Zx" = (
+/turf/closed/shuttle/ert{
+	icon_state = "wy17"
+	},
+/area/lv759/indoors/wy_research_complex/hangarbay)
+"ZK" = (
+/obj/structure/flora/bush/ausbushes/var3/fullgrass,
+/turf/open/auto_turf/strata_grass/layer1,
+/area/lv759/oob)
+
+(1,1,1) = {"
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+Ei
+"}
+(2,1,1) = {"
+Ei
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+Ei
+"}
+(3,1,1) = {"
+Ei
+yy
+gP
+gP
+gP
+gP
+gP
+gP
+gP
+gP
+gP
+gP
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+Ei
+"}
+(4,1,1) = {"
+Ei
+yy
+IM
+CE
+CE
+CE
+MH
+IL
+IL
+HE
+gP
+gP
+yy
+KO
+aE
+aE
+an
+an
+Or
+Or
+Or
+ZK
+Or
+Or
+Or
+Or
+an
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+Qm
+Or
+Or
+Or
+Or
+yy
+HU
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+HU
+HU
+HU
+HU
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+RF
+yy
+Ei
+"}
+(5,1,1) = {"
+Ei
+yy
+IM
+DC
+DC
+DC
+Vh
+IL
+IL
+HE
+gP
+gP
+yy
+iy
+BW
+BW
+an
+an
+an
+an
+Or
+Or
+Or
+Or
+GU
+Or
+an
+an
+Or
+ZK
+Or
+Or
+Or
+Px
+Qm
+Or
+Or
+Or
+an
+an
+yy
+HU
+ni
+dD
+ai
+wF
+wF
+wF
+wF
+wF
+ie
+wF
+wF
+wF
+wF
+wF
+wF
+HY
+ni
+ni
+HU
+HU
+HU
+Cf
+rI
+rI
+rI
+rI
+rI
+SY
+Cf
+RF
+yy
+Ei
+"}
+(6,1,1) = {"
+Ei
+yy
+gP
+Zi
+CE
+Up
+gP
+gP
+gP
+gP
+gP
+gP
+yy
+hM
+Yo
+Yo
+an
+an
+an
+an
+an
+Or
+Or
+Px
+Or
+Or
+an
+an
+an
+an
+Or
+Or
+Or
+MO
+Qm
+Or
+ZK
+an
+an
+an
+yy
+iP
+tu
+xZ
+sE
+dx
+ct
+CQ
+eM
+FC
+sZ
+DF
+kQ
+Zh
+ya
+bE
+cn
+iB
+ni
+CB
+HU
+HU
+Cf
+Cf
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(7,1,1) = {"
+Ei
+yy
+gP
+jk
+Qw
+Tm
+DJ
+at
+Jb
+Sf
+TY
+gP
+yy
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+Or
+Og
+Or
+an
+an
+an
+an
+yy
+HU
+ni
+DY
+dx
+aM
+BJ
+pR
+mZ
+Er
+mZ
+fo
+gD
+dt
+kQ
+kQ
+cK
+iB
+OE
+ux
+ux
+cU
+uT
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(8,1,1) = {"
+Ei
+yy
+gP
+GE
+Qw
+Ty
+gP
+wL
+YA
+rh
+Sq
+gP
+yy
+Or
+xM
+Or
+an
+an
+an
+an
+an
+an
+rA
+Or
+vl
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+Or
+Or
+an
+an
+an
+Or
+yy
+HU
+vb
+DY
+bi
+IB
+bG
+GG
+DI
+IJ
+Vr
+oW
+AN
+qF
+BQ
+rF
+MM
+jU
+aB
+WW
+WW
+WW
+uT
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(9,1,1) = {"
+Ei
+yy
+gP
+Lo
+fV
+Jb
+DJ
+at
+Jb
+Zv
+bP
+gP
+yy
+Qm
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+Or
+vl
+rA
+Or
+an
+an
+an
+an
+an
+Or
+Qm
+Or
+Or
+an
+an
+Or
+Or
+yy
+HU
+ni
+DY
+bi
+SI
+xi
+Kg
+aH
+mS
+TP
+Kc
+td
+DX
+DX
+DX
+MM
+jU
+aB
+WW
+WW
+WW
+uT
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(10,1,1) = {"
+Ei
+yy
+gP
+Ck
+dO
+Jb
+gP
+at
+Jb
+gP
+gP
+gP
+yy
+Qm
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+vl
+Or
+Or
+Or
+Or
+ZK
+Or
+Or
+Or
+Qm
+rA
+Or
+an
+Or
+Or
+Or
+yy
+HU
+ni
+oU
+bi
+fv
+Lp
+sR
+Ou
+lm
+SP
+df
+ny
+Ok
+zv
+Lx
+MM
+iB
+aB
+WW
+my
+SL
+uT
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(11,1,1) = {"
+Ei
+yy
+gP
+zj
+gP
+zj
+gP
+ED
+dk
+gP
+gP
+gP
+yy
+Qm
+Qm
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+jo
+Or
+Qm
+Qm
+Or
+LC
+Or
+Qm
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+yy
+yy
+iP
+tu
+NK
+Gb
+mu
+LB
+ry
+jA
+Fl
+jA
+fo
+gD
+pm
+Bm
+Bm
+YC
+jK
+aB
+WW
+um
+HU
+Cf
+Cf
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(12,1,1) = {"
+Ei
+yy
+Hy
+hQ
+hQ
+hQ
+YO
+sQ
+sQ
+Gn
+vx
+RF
+yy
+Qm
+Qm
+Or
+Or
+an
+an
+an
+an
+an
+an
+Or
+vl
+UK
+Or
+Or
+Qm
+Qm
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+yy
+yy
+yy
+HU
+HU
+pL
+NT
+sE
+Gb
+Cp
+DF
+Zx
+Rx
+Ho
+DF
+Bm
+eU
+SD
+PI
+LT
+DU
+aB
+WW
+MI
+HU
+HU
+Cf
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+RF
+yy
+Ei
+"}
+(13,1,1) = {"
+Ei
+yy
+zQ
+Ej
+IG
+Ej
+Ej
+IG
+Ej
+gg
+vx
+RF
+yy
+Or
+Qm
+Or
+Or
+Or
+an
+an
+an
+an
+an
+Or
+vl
+vl
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+HU
+HU
+HU
+SF
+ni
+HT
+QE
+QE
+QE
+QE
+QE
+QE
+zu
+QE
+QE
+QE
+QE
+QE
+QE
+Qq
+aB
+WW
+um
+ni
+HU
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+RF
+yy
+Ei
+"}
+(14,1,1) = {"
+Ei
+yy
+zQ
+IG
+Ej
+Ej
+Ej
+Ej
+IG
+gg
+vx
+RF
+yy
+Or
+Or
+GU
+Or
+Or
+an
+an
+an
+an
+an
+Or
+Or
+vl
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+tu
+vb
+ni
+Km
+FD
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+ux
+tA
+WW
+um
+ni
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(15,1,1) = {"
+Ei
+yy
+zQ
+Ej
+Ej
+uj
+NS
+NS
+NS
+la
+vx
+RF
+yy
+rA
+Or
+Or
+MO
+Or
+Zk
+an
+an
+an
+an
+Or
+Or
+vl
+yy
+HU
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+iP
+pL
+Km
+ux
+tx
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+um
+ni
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(16,1,1) = {"
+Ei
+yy
+zQ
+Ej
+IG
+gg
+Jj
+Jj
+wp
+wp
+Jj
+RF
+yy
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+an
+an
+Or
+Or
+Or
+Or
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+bU
+kD
+LO
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+WW
+um
+ni
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(17,1,1) = {"
+Ei
+yy
+zQ
+Ej
+Ej
+gg
+kb
+Hy
+hQ
+hQ
+rj
+RF
+yy
+an
+Or
+Or
+Or
+Or
+Or
+Or
+an
+me
+Or
+Or
+Or
+Zk
+yy
+HU
+HU
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+aB
+WW
+my
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+hb
+SL
+ni
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(18,1,1) = {"
+Ei
+yy
+zQ
+Ej
+Ej
+gg
+dU
+zQ
+IG
+IG
+gg
+RF
+yy
+an
+Or
+Or
+oF
+rA
+GU
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+yy
+HU
+HU
+ni
+dD
+wF
+wF
+wF
+wF
+wF
+wF
+ie
+wF
+wF
+wF
+wF
+wF
+wF
+HY
+ni
+AO
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(19,1,1) = {"
+Ei
+yy
+zQ
+Ej
+Ej
+sQ
+IF
+sQ
+Ej
+Ej
+gg
+RF
+yy
+an
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+rA
+Or
+Or
+vl
+an
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+tB
+iB
+ni
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(20,1,1) = {"
+Ei
+yy
+zQ
+IG
+Ej
+gu
+rY
+gu
+Ej
+Ej
+gg
+RF
+yy
+an
+Or
+Or
+Or
+Or
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+an
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(21,1,1) = {"
+Ei
+yy
+zQ
+IG
+Ej
+gg
+er
+zQ
+Ej
+Ej
+gg
+RF
+yy
+an
+Or
+Or
+Qm
+Qm
+Qm
+XF
+Qm
+Or
+Or
+xM
+an
+an
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(22,1,1) = {"
+Ei
+yy
+qT
+NS
+NS
+la
+Jj
+zQ
+Ej
+Ej
+gg
+RF
+yy
+an
+Or
+Or
+gO
+Qm
+Qm
+Qm
+Qm
+Or
+Or
+Or
+an
+an
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+RF
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(23,1,1) = {"
+Ei
+yy
+Ht
+Ht
+Ht
+Ht
+Ht
+Jj
+uH
+sj
+Jj
+RF
+yy
+an
+xM
+Or
+Qm
+Qm
+Qm
+Qm
+Qm
+re
+Or
+an
+an
+an
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(24,1,1) = {"
+Ei
+yy
+Ht
+TQ
+wm
+zz
+Ht
+zQ
+IG
+Ej
+gg
+RF
+yy
+an
+an
+me
+Nz
+Qm
+Qm
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(25,1,1) = {"
+Ei
+yy
+Ht
+Kk
+Tp
+fI
+TB
+zP
+Ej
+Ej
+gg
+RF
+yy
+an
+an
+Or
+Or
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+yy
+HU
+HU
+ni
+DY
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+sE
+iB
+ni
+HU
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(26,1,1) = {"
+Ei
+yy
+Ht
+Kk
+Tp
+fI
+dF
+zP
+Ej
+Ej
+gg
+RF
+yy
+an
+an
+Or
+Or
+MO
+Or
+rA
+Or
+oF
+Or
+Or
+Or
+vl
+yy
+HU
+HU
+ni
+HT
+QE
+QE
+QE
+QE
+QE
+QE
+zu
+QE
+QE
+QE
+QE
+QE
+QE
+Qq
+ni
+HU
+yy
+an
+an
+an
+an
+an
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(27,1,1) = {"
+Ei
+yy
+Ht
+Qz
+EW
+xy
+Ht
+xh
+IG
+Ej
+gg
+RF
+yy
+an
+an
+Or
+Or
+Or
+Or
+Or
+Or
+me
+an
+an
+vl
+vl
+yy
+HU
+HU
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+ni
+HU
+yy
+yy
+yy
+yy
+yy
+yy
+Cf
+rI
+rI
+rI
+rI
+rI
+Nk
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(28,1,1) = {"
+Ei
+yy
+GA
+Ht
+Ht
+Ht
+Ht
+Jj
+Eo
+Jq
+Jj
+RF
+yy
+an
+an
+Or
+Or
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+yy
+HU
+HU
+rN
+HU
+MS
+Cf
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(29,1,1) = {"
+Ei
+yy
+de
+KY
+kF
+KY
+de
+zQ
+cL
+Al
+gg
+RF
+yy
+EJ
+an
+Or
+Qm
+Or
+re
+Or
+Or
+an
+an
+an
+an
+an
+yy
+HU
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+Vz
+HU
+yy
+HU
+WW
+WW
+bQ
+HA
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(30,1,1) = {"
+Ei
+yy
+de
+Ct
+YJ
+Ct
+de
+zQ
+kz
+jl
+gg
+RF
+yy
+Or
+an
+Or
+Qm
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+yy
+zb
+WW
+WW
+WW
+HA
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(31,1,1) = {"
+Ei
+yy
+de
+KY
+zX
+KY
+de
+zQ
+kz
+Al
+gg
+RF
+yy
+Or
+an
+Or
+XF
+Or
+Or
+Or
+vl
+an
+an
+an
+an
+an
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+HU
+XO
+WW
+WW
+HA
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+Ei
+"}
+(32,1,1) = {"
+Ei
+yy
+de
+de
+dZ
+de
+de
+xh
+kz
+Al
+gg
+RF
+yy
+Qm
+Or
+Or
+Qm
+Or
+Or
+Or
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+yy
+HU
+if
+if
+if
+ug
+Pa
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+Ei
+"}
+(33,1,1) = {"
+Ei
+yy
+JG
+yR
+yR
+yR
+Gt
+bB
+IG
+Al
+gg
+RF
+yy
+Qm
+Or
+Qm
+Qm
+Or
+an
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+HU
+Ii
+Ii
+Ii
+MS
+MS
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+yy
+Ei
+"}
+(34,1,1) = {"
+Ei
+yy
+JG
+LD
+Dt
+Dt
+hx
+kN
+Ej
+dv
+gg
+RF
+yy
+Or
+Qm
+Qm
+Qm
+Or
+an
+Or
+Or
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+tt
+uK
+sS
+gm
+iw
+MS
+rI
+rI
+rI
+rI
+rI
+rI
+Cf
+HU
+jM
+xS
+YK
+KT
+jE
+KT
+yO
+YY
+Uq
+HU
+yy
+hs
+"}
+(35,1,1) = {"
+Ei
+yy
+de
+de
+dZ
+de
+de
+xh
+kz
+Al
+gg
+RF
+yy
+Or
+Qm
+Og
+Qm
+Or
+an
+Or
+MO
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+cS
+TD
+WW
+HA
+Ra
+MS
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+Cf
+HU
+jM
+fT
+Hk
+mC
+WD
+cP
+YY
+YY
+Uq
+HU
+yy
+hs
+"}
+(36,1,1) = {"
+Ei
+yy
+de
+KY
+zX
+KY
+de
+zQ
+kz
+Wf
+gg
+RF
+yy
+Or
+Qm
+Qm
+Qm
+Or
+an
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+qv
+TD
+WW
+HA
+iw
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+Wn
+CO
+rQ
+GZ
+HU
+HU
+HU
+HU
+HU
+HU
+yy
+hs
+"}
+(37,1,1) = {"
+Ei
+yy
+de
+Ct
+eT
+Ct
+de
+zQ
+kz
+Wf
+gg
+RF
+yy
+Or
+Qm
+Qm
+MO
+Or
+io
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+ca
+TD
+WC
+HA
+Gq
+kw
+HU
+he
+PV
+yt
+kP
+he
+OX
+HU
+WD
+mQ
+aN
+VM
+HU
+HU
+yy
+yy
+yy
+yy
+yy
+Xk
+"}
+(38,1,1) = {"
+Ei
+yy
+de
+KY
+PZ
+KY
+de
+zQ
+kz
+Wf
+gg
+RF
+yy
+Or
+Qm
+Qm
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+BF
+TD
+WW
+zn
+sS
+sS
+uU
+KT
+KT
+KT
+KT
+jn
+KT
+uU
+KT
+IT
+uF
+WD
+HU
+HU
+yy
+CC
+Gc
+yS
+Sz
+qh
+"}
+(39,1,1) = {"
+Ei
+yy
+de
+de
+de
+de
+de
+zQ
+cL
+EO
+gg
+RF
+yy
+Qm
+Or
+Or
+Or
+Or
+Or
+Or
+Or
+re
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+tt
+uD
+SO
+ph
+rT
+if
+kw
+cP
+gq
+cP
+cP
+cP
+cP
+kw
+gq
+cP
+sW
+WD
+HU
+HU
+yy
+AF
+jC
+Sh
+jp
+tb
+"}
+(40,1,1) = {"
+Ei
+yy
+de
+zX
+zX
+zX
+de
+zQ
+cL
+Al
+gg
+RF
+yy
+Qm
+Or
+Or
+an
+an
+an
+Or
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+HU
+kw
+ac
+if
+ug
+kw
+HU
+uE
+ge
+lz
+Sm
+nP
+uE
+HU
+WD
+WD
+Ba
+WD
+HU
+HU
+yQ
+KN
+uf
+CZ
+bH
+Il
+"}
+(41,1,1) = {"
+Ei
+yy
+de
+de
+de
+de
+de
+zQ
+cL
+Al
+gg
+RF
+yy
+Qm
+EJ
+me
+an
+an
+an
+Or
+Or
+Or
+Or
+Or
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+yy
+HU
+HU
+Co
+Co
+Co
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+RA
+hN
+ud
+qJ
+bH
+Il
+"}
+(42,1,1) = {"
+Ei
+yy
+Hy
+hQ
+hQ
+hQ
+hQ
+vJ
+cL
+OJ
+gg
+RF
+yy
+Qm
+Or
+an
+an
+an
+an
+an
+an
+Or
+Or
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+yy
+HU
+Mb
+gC
+RZ
+nw
+xq
+HU
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+hR
+Fb
+OF
+FS
+pr
+MQ
+"}
+(43,1,1) = {"
+Ei
+yy
+zQ
+py
+VA
+Lk
+Lk
+Lk
+Ej
+Wf
+gg
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+vl
+vl
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+uq
+tP
+sS
+sS
+sS
+zb
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+Nr
+ii
+dd
+IR
+ii
+cb
+"}
+(44,1,1) = {"
+Ei
+yy
+zQ
+kz
+Ej
+ow
+bo
+bo
+bo
+Ms
+gg
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+vl
+vl
+vl
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+lW
+WW
+WW
+WW
+WW
+zb
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+hs
+hs
+hs
+hs
+Ca
+"}
+(45,1,1) = {"
+Ei
+yy
+zQ
+kz
+Wf
+uj
+NS
+NS
+NS
+NS
+la
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+uC
+Vi
+if
+HU
+HU
+HU
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+hs
+hs
+hs
+hs
+oV
+"}
+(46,1,1) = {"
+Ei
+yy
+zQ
+kz
+Wf
+gg
+RF
+RF
+RF
+RF
+vx
+RF
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+cy
+Oa
+pQ
+HU
+HU
+HU
+HU
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+hs
+hs
+hs
+hs
+oV
+"}
+(47,1,1) = {"
+Ei
+yy
+zQ
+cL
+dh
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+yy
+HU
+HU
+HU
+HU
+HU
+HU
+HU
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+pS
+oV
+"}
+(48,1,1) = {"
+Ei
+yy
+zQ
+cL
+Al
+th
+Jj
+hQ
+hQ
+hQ
+hQ
+hQ
+hQ
+hQ
+Jj
+qQ
+hQ
+hQ
+hQ
+hQ
+hQ
+hQ
+hQ
+hQ
+nn
+hQ
+Xl
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+RF
+RF
+RF
+RF
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+vR
+oV
+uS
+"}
+(49,1,1) = {"
+Ei
+yy
+zQ
+cL
+IG
+Lk
+Um
+Ej
+IG
+Ej
+Ej
+Ej
+IG
+IG
+KR
+Ej
+Ej
+Ej
+Ej
+pI
+IG
+IG
+Ej
+Ej
+Ej
+lD
+IG
+xn
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+Zo
+hs
+eg
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+uS
+uS
+uS
+uS
+"}
+(50,1,1) = {"
+Ei
+yy
+zQ
+cM
+Ad
+ow
+Eo
+Ej
+te
+Ej
+zR
+dY
+Ej
+RD
+Eo
+IG
+IG
+aG
+Ej
+Ej
+Ej
+IG
+Vc
+IG
+Ej
+Ej
+IG
+xn
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+vc
+vc
+vc
+vc
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+oV
+oV
+uS
+oV
+Zo
+hs
+hs
+hs
+Uj
+vR
+uS
+uS
+uS
+uS
+uS
+"}
+(51,1,1) = {"
+Ei
+yy
+qT
+NS
+NS
+NS
+Jj
+NS
+Yv
+zP
+zP
+gU
+NS
+NS
+Jj
+wM
+NS
+NS
+NS
+NS
+NS
+mx
+zP
+mx
+Jj
+NS
+sg
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+vc
+vc
+vc
+yy
+yy
+hs
+hs
+hs
+hs
+ij
+hs
+hs
+hs
+pS
+oV
+oV
+oV
+Zo
+oV
+oV
+uS
+Zo
+oV
+uS
+uS
+uS
+uS
+uS
+uS
+"}
+(52,1,1) = {"
+Ei
+yy
+RF
+RF
+RF
+RF
+RF
+Jj
+Jj
+Eo
+Jq
+Jj
+Jj
+RF
+RF
+vx
+vx
+vx
+vx
+vx
+Jj
+Jj
+Ce
+Jj
+Jj
+Jj
+RF
+RF
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+vc
+vc
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+Zo
+Zo
+hs
+eC
+uS
+oV
+oV
+oV
+oV
+uS
+oV
+oV
+oV
+uS
+oV
+uS
+uS
+uS
+oV
+uS
+"}
+(53,1,1) = {"
+Ei
+yy
+yy
+yy
+yy
+yy
+yy
+Jj
+Wi
+VL
+WP
+Wi
+Jj
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+Jj
+pj
+JR
+JW
+UM
+Jj
+RF
+yy
+yy
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+an
+RF
+yy
+vc
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+Zo
+oV
+UL
+oV
+uS
+uS
+oV
+oV
+oV
+uS
+oV
+uS
+uS
+oV
+uS
+uS
+oV
+uS
+Zo
+oV
+uS
+"}
+(54,1,1) = {"
+Ei
+yy
+vc
+vc
+vc
+vc
+yy
+Jj
+QA
+LA
+dL
+gs
+Jj
+yy
+vc
+vc
+vc
+vc
+vc
+yy
+Jj
+CY
+fS
+Xn
+NB
+Jj
+RF
+yy
+RF
+an
+an
+an
+an
+an
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+RF
+yy
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+vR
+UL
+oV
+oV
+oV
+oV
+uS
+oV
+Zo
+uS
+oV
+Cs
+uS
+uS
+uS
+uS
+oV
+Zo
+oV
+oV
+Zo
+"}
+(55,1,1) = {"
+Ei
+yy
+vc
+vc
+vc
+vc
+yy
+Jj
+fn
+Ef
+bM
+gj
+Jj
+yy
+vc
+vc
+vc
+vc
+vc
+yy
+Jj
+tn
+Fn
+JA
+uh
+Jj
+RF
+yy
+RF
+an
+an
+an
+an
+an
+RF
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+Zo
+oV
+oV
+oV
+uS
+oV
+oV
+oV
+oV
+uS
+oV
+uS
+oV
+oV
+uS
+uS
+oV
+vR
+pS
+hs
+hs
+hs
+"}
+(56,1,1) = {"
+Ei
+yy
+vc
+vc
+vc
+vc
+yy
+Jj
+Pp
+RE
+JX
+vP
+Jj
+yy
+vc
+vc
+vc
+vc
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+RF
+an
+an
+an
+an
+an
+RF
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+Zo
+oV
+UL
+oV
+UL
+oV
+oV
+oV
+oV
+uS
+oV
+uS
+Uj
+vR
+uS
+uS
+uS
+oV
+Zo
+rS
+hs
+hs
+hs
+hs
+"}
+(57,1,1) = {"
+hs
+yy
+yy
+vc
+vc
+vc
+yy
+Jj
+Wi
+LV
+ML
+Wi
+Jj
+yy
+vc
+vc
+vc
+yy
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+yy
+RF
+an
+an
+an
+an
+an
+RF
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+LF
+LF
+UL
+oV
+oV
+oV
+oV
+Pe
+oV
+UL
+oV
+Zo
+oV
+uS
+oV
+Vd
+Zo
+uS
+oV
+Jh
+hs
+hs
+hs
+hs
+hs
+hs
+"}
+(58,1,1) = {"
+hs
+hs
+yy
+yy
+vc
+vc
+yy
+Jj
+Wi
+iW
+wk
+Wi
+Jj
+yy
+vc
+vc
+yy
+yy
+hs
+hs
+hs
+Is
+hs
+hs
+VG
+hs
+hs
+yy
+RF
+an
+an
+an
+an
+an
+RF
+yy
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+VG
+hs
+Is
+LF
+LF
+LF
+fO
+Zo
+UL
+UL
+oV
+oV
+oV
+Zo
+oV
+oV
+oV
+oV
+Zo
+oV
+uS
+oV
+uS
+oV
+hs
+hs
+hs
+hs
+hs
+hs
+hs
+"}
+(59,1,1) = {"
+hs
+hs
+hs
+yy
+yy
+vc
+yy
+Jj
+Jj
+Jj
+Jj
+Jj
+Jj
+yy
+vc
+yy
+yy
+hs
+hs
+hs
+QP
+LF
+LF
+Is
+kK
+fO
+hs
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+Is
+LF
+LF
+LF
+LF
+LF
+fO
+LF
+LF
+fO
+LF
+oV
+UL
+oV
+UL
+Zo
+UL
+oV
+Zo
+oV
+oV
+oV
+hs
+oV
+uS
+uS
+uS
+uS
+Zo
+hs
+hs
+hs
+hs
+hs
+hs
+"}
+(60,1,1) = {"
+QP
+hs
+hs
+hs
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+yy
+hs
+hs
+hs
+LF
+fO
+fO
+LF
+fO
+LF
+Is
+QP
+fP
+sG
+iR
+iR
+iR
+ox
+iR
+sG
+fP
+Is
+hs
+LF
+fO
+fO
+fO
+Is
+LF
+fO
+fO
+fO
+fO
+LF
+fO
+oV
+oV
+UL
+Zo
+oV
+oV
+pS
+oV
+Zo
+uy
+hs
+hs
+Zo
+uS
+uS
+uS
+uS
+oV
+hs
+hs
+hs
+hs
+hs
+hs
+"}

@@ -1,0 +1,12908 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"am" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 2;
+	pixel_x = 1
+	},
+/obj/structure/barricade/handrail/wire,
+/turf/open/floor/almayer/plate,
+/area/space)
+"ao" = (
+/obj/effect/projector{
+	vector_x = 12
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"aH" = (
+/obj/structure/closet/crate,
+/obj/item/stack/sheet/mineral/phoron{
+	amount = 25
+	},
+/obj/item/stack/sheet/plasteel{
+	amount = 30;
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/stack/sheet/metal{
+	amount = 50
+	},
+/obj/item/storage/briefcase/inflatable,
+/turf/open/floor/plating,
+/area/space)
+"aR" = (
+/obj/structure/cryofeed/right,
+/turf/open/floor/almayer/tcomms,
+/area/space)
+"ba" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 2;
+	color = "#7a7a7a"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"bb" = (
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"bc" = (
+/turf/open/shuttle/escapepod,
+/area/space)
+"bk" = (
+/obj/structure/closet/secure_closet/pilot_officer,
+/turf/open/floor/almayer,
+/area/space)
+"br" = (
+/obj/structure/machinery/part_fabricator/dropship{
+	pixel_x = -15
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"bw" = (
+/turf/open/floor/almayer/edge/southeast,
+/area/space)
+"bx" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/plating,
+/area/space)
+"bC" = (
+/obj/item/storage/toolbox{
+	pixel_x = -11;
+	pixel_y = 10
+	},
+/obj/structure/sign/safety/electronics{
+	pixel_y = 32
+	},
+/obj/structure/sign/safety/high_voltage{
+	pixel_x = 13;
+	pixel_y = 32
+	},
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"bK" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 4
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"bQ" = (
+/obj/structure/surface/table/almayer,
+/obj/item/folder/red{
+	pixel_x = 6;
+	pixel_y = 6
+	},
+/obj/item/device/radio/marine{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer,
+/area/space)
+"bU" = (
+/obj/structure/closet/secure_closet/engineering_welding,
+/turf/open/floor/almayer,
+/area/space)
+"cc" = (
+/obj/structure/machinery/firealarm{
+	pixel_x = 6;
+	pixel_y = 28
+	},
+/obj/structure/phone_base{
+	name = "CE Office Telephone";
+	phone_category = "Offices";
+	phone_id = "CE Office";
+	pixel_x = -8;
+	pixel_y = 29
+	},
+/turf/open/floor/almayer,
+/area/space)
+"cj" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"cl" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/camera{
+	pixel_x = 8;
+	pixel_y = 2
+	},
+/obj/item/storage/fancy/cigar/tarbacktube{
+	pixel_x = -5;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer,
+/area/space)
+"cJ" = (
+/turf/open/floor/almayer/edge/smooth/southeast,
+/area/space)
+"cM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 2
+	},
+/obj/structure/barricade/handrail/wire,
+/turf/open/floor/almayer/plate,
+/area/space)
+"cP" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	pixel_x = -1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"da" = (
+/obj/item/stool{
+	pixel_y = 6;
+	pixel_x = 5
+	},
+/turf/open/floor/plating,
+/area/space)
+"dg" = (
+/obj/structure/machinery/power/reactor{
+	pixel_y = -2;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"dh" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = -12
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"dx" = (
+/obj/structure/machinery/conveyor{
+	dir = 8;
+	id = "gym_1";
+	name = "treadmill"
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"dI" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper_bin/uscm{
+	pixel_x = -5;
+	pixel_y = 5
+	},
+/obj/item/tool/pen{
+	pixel_x = -6;
+	pixel_y = 14
+	},
+/obj/item/storage/fancy/cigarettes/kpack{
+	pixel_x = 0;
+	pixel_y = 3
+	},
+/obj/item/folder/black{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/turf/open/floor/almayer,
+/area/space)
+"dK" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_27";
+	layer = 3.1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"dV" = (
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_x = -4;
+	pixel_y = 17
+	},
+/turf/open/floor/almayer,
+/area/space)
+"eh" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"ek" = (
+/obj/structure/machinery/fuelcell_recycler/full,
+/turf/open/floor/almayer/mono,
+/area/space)
+"el" = (
+/obj/structure/machinery/door/poddoor/railing{
+	dir = 8;
+	id = "vehicle_elevator_railing_aux"
+	},
+/turf/open/floor/almayer,
+/area/space)
+"es" = (
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"eu" = (
+/turf/open/floor/almayer/edge/west,
+/area/space)
+"ev" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clothing/glasses/welding{
+	layer = 3.6;
+	pixel_x = -7;
+	pixel_y = 6
+	},
+/obj/item/prop/helmetgarb/family_photo{
+	pixel_x = 10;
+	pixel_y = -1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"eL" = (
+/obj/structure/platform{
+	dir = 8;
+	layer = 2.7
+	},
+/obj/structure/machinery/telecomms/hub/preset{
+	pixel_x = 6
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"fa" = (
+/turf/open/floor/platebot,
+/area/space)
+"fe" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = 16
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"fg" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_x = 1;
+	pixel_y = 2;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"fm" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"fB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/wood,
+/area/space)
+"fS" = (
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"fU" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/prop/almayer/computer{
+	dir = 2;
+	pixel_y = 8
+	},
+/turf/open/floor/almayer,
+/area/space)
+"fX" = (
+/obj/structure/ladder,
+/turf/open/floor/plating,
+/area/space)
+"gm" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = -12
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = -12
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"gw" = (
+/obj/structure/surface/table/almayer{
+	color = "#848484"
+	},
+/turf/open/floor/plating,
+/area/space)
+"gy" = (
+/obj/structure/machinery/door/airlock/almayer/generic/glass{
+	name = "\improper Psychiatric Care Unit";
+	dir = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"gD" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/turf/open/floor/almayer/aicore/glowing{
+	icon_state = "ai_floor3"
+	},
+/area/space)
+"gL" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 10
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_y = 0;
+	pixel_x = 1;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"gP" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/engidoor/glass/colony{
+	dir = 2;
+	autoname = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"gQ" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = 16
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = 16
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"gW" = (
+/obj/structure/window/reinforced,
+/turf/open/floor/almayer/edge,
+/area/space)
+"hc" = (
+/turf/closed/wall/almayer/white,
+/area/space)
+"hg" = (
+/obj/structure/prop/invuln/joey/normal{
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_cargo";
+	color = "#7a7a7a"
+	},
+/area/space)
+"ho" = (
+/obj/structure/window/reinforced{
+	dir = 1;
+	health = 80
+	},
+/turf/open/floor/almayer,
+/area/space)
+"hp" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_20";
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/space)
+"hJ" = (
+/turf/open/floor/almayer/sterile_green_corner/west,
+/area/space)
+"hM" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 1;
+	id = "squadarmory";
+	name = "\improper Gear Lockers"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"hU" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"hW" = (
+/obj/structure/stairs/perspective{
+	dir = 4;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"ib" = (
+/obj/structure/ship_ammo/minirocket,
+/obj/structure/ship_ammo/minirocket{
+	pixel_y = 9;
+	layer = 3.1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"ig" = (
+/turf/open/floor/almayer/edge/northeast,
+/area/space)
+"ik" = (
+/obj/structure/surface/table/almayer,
+/obj/item/paper_bin/uscm{
+	pixel_x = 7;
+	pixel_y = 8
+	},
+/obj/item/tool/pen{
+	pixel_x = 3;
+	pixel_y = 4
+	},
+/obj/item/storage/box/cups{
+	pixel_x = -7;
+	pixel_y = 9
+	},
+/obj/item/storage/firstaid/regular{
+	pixel_x = -4;
+	pixel_y = -9
+	},
+/turf/open/floor/almayer,
+/area/space)
+"it" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/snacks/candy{
+	pixel_x = 7;
+	pixel_y = 2
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer,
+/area/space)
+"iv" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"iA" = (
+/obj/structure/machinery/cm_vending/sorted/attachments/squad,
+/turf/open/floor/plating,
+/area/space)
+"iP" = (
+/turf/open/floor/almayer,
+/area/space)
+"iS" = (
+/obj/structure/platform_decoration/metal/almayer/north,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"jf" = (
+/obj/structure/machinery/floodlight/landing/floor,
+/turf/open/floor/plating,
+/area/space)
+"jk" = (
+/obj/structure/machinery/chem_dispenser/canteen,
+/turf/open/floor/almayer,
+/area/space)
+"jl" = (
+/obj/structure/prop/invuln/joey/normal{
+	pixel_y = 6
+	},
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_cargo"
+	},
+/area/space)
+"jr" = (
+/turf/open/floor/almayer/empty/vehicle_bay,
+/area/space)
+"jA" = (
+/turf/open/floor/almayer/edge,
+/area/space)
+"jK" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 8
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"jN" = (
+/turf/open/floor/almayer/sterile_green_side,
+/area/space)
+"ki" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"kj" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"ky" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/juicer{
+	pixel_y = 9
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"kB" = (
+/obj/effect/projector{
+	vector_x = 12
+	},
+/obj/effect/step_trigger/teleporter_vector/damage{
+	vector_x = 12
+	},
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"kM" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/kitchen/rollingpin{
+	pixel_y = 4;
+	pixel_x = -6
+	},
+/obj/item/tool/kitchen/knife{
+	pixel_x = 9
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"kN" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = -2;
+	pixel_y = 11
+	},
+/turf/open/floor/almayer,
+/area/space)
+"kT" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/window/reinforced{
+	dir = 4;
+	health = 80
+	},
+/obj/structure/machinery/computer/communications/simple{
+	dir = 8;
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/structure/noticeboard{
+	pixel_y = 33;
+	icon_state = "notices_5";
+	desc = null;
+	name = "sticky notes"
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"lb" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"lr" = (
+/turf/closed/wall/almayer/outer,
+/area/space)
+"lx" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"lT" = (
+/turf/open/floor/almayer/edge/smooth/east,
+/area/space)
+"mi" = (
+/obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/alpha,
+/turf/open/floor/plating,
+/area/space)
+"mk" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 2;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"my" = (
+/obj/structure/machinery/floodlight{
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"mP" = (
+/turf/closed/wall/almayer/aicore/hull,
+/area/space)
+"mQ" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 8
+	},
+/turf/open/floor/almayer/edge/smooth/endcap_right/east,
+/area/space)
+"mW" = (
+/obj/structure/platform/metal/almayer/east,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"mY" = (
+/obj/structure/machinery/cm_vending/gear/smartgun,
+/turf/open/floor/plating,
+/area/space)
+"nc" = (
+/obj/structure/machinery/door/window/brigdoor/northright,
+/turf/open/floor/almayer,
+/area/space)
+"nj" = (
+/obj/structure/stairs/perspective,
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"nx" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge/east,
+/area/space)
+"nz" = (
+/obj/structure/machinery/power/smes/buildable,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"nC" = (
+/turf/open/floor/almayer/edge/smooth/corner/north,
+/area/space)
+"nL" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 8;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"or" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/fancy/cigarettes/wypacket{
+	pixel_x = 4;
+	pixel_y = 9
+	},
+/obj/item/reagent_container/food/drinks/plasticcup{
+	pixel_x = -7;
+	pixel_y = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"ow" = (
+/obj/structure/machinery/cryopod/big{
+	pixel_x = 7;
+	pixel_y = 5
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/space)
+"oH" = (
+/obj/structure/prop/invuln/minecart_tracks{
+	layer = 2.8
+	},
+/obj/structure/prop/vehicles/tank/twe{
+	pixel_y = -12
+	},
+/turf/open/floor/plating,
+/area/space)
+"oM" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	pixel_y = 0
+	},
+/turf/open/floor/wood,
+/area/space)
+"oO" = (
+/turf/open/floor/almayer/mono,
+/area/space)
+"oZ" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 8;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer,
+/area/space)
+"pr" = (
+/obj/structure/stairs{
+	color = "#b7b8b2";
+	dir = 4
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 9;
+	vector_y = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"pv" = (
+/obj/structure/window/reinforced{
+	dir = 8;
+	health = 80
+	},
+/turf/open/floor/almayer/edge/west,
+/area/space)
+"pA" = (
+/obj/structure/machinery/vending/snack{
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"pQ" = (
+/obj/structure/surface/table/almayer,
+/obj/item/storage/box/pdt_kit/advanced{
+	pixel_x = 7;
+	pixel_y = 2
+	},
+/obj/item/facepaint/green{
+	pixel_y = 16;
+	pixel_x = 7
+	},
+/obj/item/facepaint/skull{
+	pixel_x = -7;
+	pixel_y = 7
+	},
+/turf/open/floor/plating,
+/area/space)
+"qc" = (
+/obj/structure/holohoop{
+	dir = 1;
+	id = "basketball";
+	side = "left";
+	pixel_y = 4
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = -12
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal6";
+	pixel_x = 16;
+	pixel_y = 4
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal5";
+	pixel_x = -16;
+	pixel_y = 4
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"qk" = (
+/obj/structure/machinery/scoreboard{
+	id = "basketball";
+	pixel_y = 0;
+	pixel_x = -32
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"qm" = (
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/mechanical{
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/obj/item/storage/toolbox/emergency,
+/turf/open/floor/almayer,
+/area/space)
+"qn" = (
+/obj/structure/gun_rack/mk221{
+	pixel_x = 7
+	},
+/turf/open/floor/almayer,
+/area/space)
+"qr" = (
+/obj/structure/platform/metal/almayer/east,
+/turf/open/floor/plating,
+/area/space)
+"qF" = (
+/obj/structure/machinery/door/poddoor/railing{
+	id = "vehicle_elevator_railing_aux"
+	},
+/turf/open/floor/almayer,
+/area/space)
+"qG" = (
+/obj/structure/platform_decoration/metal/almayer/east,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"qH" = (
+/obj/structure/bed{
+	icon_state = "psychbed"
+	},
+/obj/item/bedsheet/orange,
+/turf/open/floor/wood/ship,
+/area/space)
+"qM" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = 4;
+	pixel_y = 9
+	},
+/obj/item/toy/blink{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"qO" = (
+/obj/structure/machinery/cryopod/big{
+	dir = 4;
+	layer = 3.1;
+	pixel_x = -5
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/space)
+"rj" = (
+/obj/structure/prop/almayer/computers/sensor_computer2,
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"rA" = (
+/turf/open/floor/almayer/sterile_green_side/north,
+/area/space)
+"rG" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = -12
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = 16
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"rI" = (
+/obj/structure/sign/banners/twe_flag{
+	layer = 3.4;
+	pixel_y = 32
+	},
+/obj/structure/surface/table/almayer{
+	color = "#848484"
+	},
+/turf/open/floor/plating,
+/area/space)
+"rO" = (
+/obj/structure/toilet{
+	dir = 2;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"rP" = (
+/turf/open/floor/almayer/edge/smooth/endcap_left/west,
+/area/space)
+"rV" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/plating,
+/area/space)
+"se" = (
+/obj/structure/surface/table/reinforced/almayer_B{
+	color = "#7a7a7a"
+	},
+/obj/structure/machinery/computer/crew/alt{
+	dir = 8;
+	pixel_x = -2;
+	pixel_y = 2;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"sC" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_y = 10
+	},
+/obj/structure/platform/metal/almayer/north{
+	color = "#7a7a7a"
+	},
+/obj/structure/platform/metal/almayer/west{
+	color = "#7a7a7a"
+	},
+/obj/structure/platform_decoration/metal/almayer/northeast{
+	color = "#7a7a7a"
+	},
+/turf/open/floor/corsat{
+	color = "#707070"
+	},
+/area/space)
+"sE" = (
+/turf/open/floor/almayer/cargo_arrow/east,
+/area/space)
+"sI" = (
+/obj/structure/prop/almayer/ai_wallmonitor/east,
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"sJ" = (
+/obj/structure/platform/metal/almayer{
+	color = "#7a7a7a"
+	},
+/turf/open/floor/corsat{
+	color = "#707070"
+	},
+/area/space)
+"sM" = (
+/turf/closed/shuttle{
+	dir = 1;
+	icon_state = "pwall"
+	},
+/area/space)
+"sN" = (
+/obj/vehicle/powerloader{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo"
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"tb" = (
+/turf/open/floor/carpet/edge/north,
+/area/space)
+"te" = (
+/obj/structure/prop/almayer/ai_wallmonitor,
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"tg" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/overwatch/twe{
+	dir = 8;
+	pixel_y = -5
+	},
+/obj/structure/machinery/prop/almayer/CICmap/computer{
+	dir = 4;
+	pixel_y = 9;
+	layer = 2.97
+	},
+/turf/open/floor/plating,
+/area/space)
+"tl" = (
+/obj/item/frame/table,
+/obj/structure/sign/safety/hazard{
+	pixel_x = -18;
+	pixel_y = 0
+	},
+/obj/item/frame/fire_alarm{
+	pixel_x = 8;
+	pixel_y = 3
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/plate,
+/area/space)
+"tu" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1;
+	pixel_y = 0
+	},
+/turf/open/floor/plating,
+/area/space)
+"tz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	pixel_x = -1;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"tP" = (
+/obj/structure/machinery/shower{
+	dir = 2;
+	pixel_y = 16
+	},
+/obj/structure/machinery/door/window/southright,
+/turf/open/floor/plating/plating_catwalk,
+/area/space)
+"ui" = (
+/obj/structure/prop/invuln{
+	desc = "This machine has a dish-like shape and green lights. It is designed to detect and process subspace radio activity.";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "broadcast receiver";
+	name = "Subspace Receiver"
+	},
+/turf/open/floor/almayer/no_build/test_floor4,
+/area/space)
+"uj" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = 2
+	},
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = -12
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"ul" = (
+/obj/structure/machinery/scoreboard_button{
+	id = "basketball";
+	name = "Scoreboard Reset Button";
+	pixel_x = -23
+	},
+/turf/open/floor/almayer,
+/area/space)
+"uy" = (
+/turf/open/floor/almayer/edge/smooth/southwest,
+/area/space)
+"uz" = (
+/obj/structure/stairs/perspective{
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"uZ" = (
+/obj/structure/machinery/recharge_station{
+	pixel_y = 6
+	},
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_cargo"
+	},
+/area/space)
+"va" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"vg" = (
+/obj/structure/machinery/door/window/southright,
+/turf/open/floor/almayer/edge,
+/area/space)
+"vj" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	pixel_x = 1;
+	pixel_y = 4
+	},
+/turf/open/floor/almayer,
+/area/space)
+"vm" = (
+/turf/open/floor/wood,
+/area/space)
+"vp" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/reagent_container/food/drinks/coffeecup/uscm{
+	name = "TWE coffee mug";
+	desc = "A red, white and blue coffee mug depicting the flag of the TWE. Patriotic and bold, and commonly seen among veterans as a novelty.";
+	pixel_y = 9;
+	pixel_x = 3
+	},
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"vt" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 2
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"vu" = (
+/obj/structure/machinery/power/apc/almayer/north,
+/obj/item/toy/prize/apc,
+/turf/open/floor/almayer/aicore,
+/area/space)
+"vH" = (
+/obj/structure/machinery/cm_vending/sorted/tech/comp_storage,
+/turf/open/floor/almayer,
+/area/space)
+"vI" = (
+/obj/structure/surface/table/reinforced/almayer_B{
+	color = "#7a7a7a"
+	},
+/obj/structure/machinery/computer/cameras/almayer{
+	dir = 8;
+	color = "#7a7a7a";
+	pixel_x = -2;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"vU" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_21";
+	pixel_y = 13;
+	pixel_x = -1
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer,
+/area/space)
+"wc" = (
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"wl" = (
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"wm" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 4;
+	name = "\improper Hangar Lockdown Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"wp" = (
+/obj/structure/window/framed/almayer/aicore/hull,
+/turf/open/floor/plating,
+/area/space)
+"wq" = (
+/obj/structure/prop/almayer/ai_wallmonitor/west,
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"ww" = (
+/turf/open/shuttle/escapepod{
+	dir = 1
+	},
+/area/space)
+"wX" = (
+/turf/open/floor/almayer/sterile_green_side/east,
+/area/space)
+"xb" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	dir = 2;
+	name = "\improper Hangar Lockdown Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"xv" = (
+/turf/open/floor/almayer/edge/smooth/corner/west,
+/area/space)
+"xx" = (
+/obj/structure/stairs{
+	color = "#b7b8b2";
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"xB" = (
+/obj/item/device/radio{
+	pixel_y = 9;
+	pixel_x = 3
+	},
+/obj/item/tank/emergency_oxygen/engi{
+	pixel_x = -10;
+	pixel_y = 6
+	},
+/obj/structure/machinery/light,
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/plate,
+/area/space)
+"xC" = (
+/obj/structure/machinery/cm_vending/gear/medic_chemical,
+/turf/open/floor/plating,
+/area/space)
+"xE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"xJ" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/edge/east,
+/area/space)
+"xM" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	dir = 1;
+	name = "\improper Hangar Lockdown Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"xP" = (
+/obj/structure/machinery/autolathe,
+/turf/open/floor/almayer/plate,
+/area/space)
+"yc" = (
+/obj/structure/bed/chair/comfy{
+	dir = 4
+	},
+/turf/open/floor/carpet,
+/area/space)
+"yy" = (
+/turf/closed/wall/r_wall/prison,
+/area/space)
+"yA" = (
+/obj/structure/platform/metal/almayer,
+/obj/structure/platform/metal/almayer/west,
+/obj/structure/platform_decoration/metal/almayer/southwest,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"yH" = (
+/turf/open/floor/almayer/sterile_green_corner/north,
+/area/space)
+"zd" = (
+/obj/structure/machinery/door/poddoor/railing{
+	dir = 2;
+	id = "vehicle_elevator_railing"
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"zD" = (
+/turf/open/floor/almayer/sterile_green_corner,
+/area/space)
+"zE" = (
+/obj/structure/machinery/conveyor_switch{
+	id = "gym_1";
+	name = "treadmill switch"
+	},
+/turf/open/floor/almayer,
+/area/space)
+"zG" = (
+/obj/structure/stairs/perspective{
+	dir = 4;
+	color = "#7a7a7a"
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice5";
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"zO" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/almayer,
+/area/space)
+"zR" = (
+/turf/open/floor/almayer/sterile_green_corner/east,
+/area/space)
+"zS" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/barricade/handrail/strata{
+	dir = 8
+	},
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"Aa" = (
+/turf/open/gm/grass/grass1,
+/area/space)
+"Ae" = (
+/turf/open/floor/plating/plating_catwalk,
+/area/space)
+"Aj" = (
+/turf/open/floor/almayer/cargo_arrow/north,
+/area/space)
+"Ao" = (
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = 16
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = -12
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"AD" = (
+/obj/structure/filingcabinet/security,
+/turf/open/floor/almayer,
+/area/space)
+"AG" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/space)
+"AH" = (
+/obj/structure/prop/invuln/minecart_tracks{
+	layer = 2.8
+	},
+/obj/structure/prop/invuln/minecart_tracks/bumper{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/space)
+"AJ" = (
+/obj/structure/sink/kitchen{
+	pixel_y = 22
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"AL" = (
+/obj/structure/machinery/cm_vending/clothing/medic,
+/turf/open/floor/plating,
+/area/space)
+"AN" = (
+/obj/structure/platform_decoration/metal/almayer,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"AQ" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"AT" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/prop/almayer/computer{
+	dir = 4;
+	pixel_x = 1;
+	pixel_y = 3
+	},
+/turf/open/floor/plating,
+/area/space)
+"AY" = (
+/obj/structure/platform{
+	dir = 4;
+	layer = 2.7
+	},
+/obj/structure/machinery/telecomms/hub/preset{
+	pixel_x = -6
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Bk" = (
+/obj/structure/surface/table/almayer,
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = 9;
+	pixel_y = -5
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_x = 5;
+	pixel_y = 13
+	},
+/obj/item/tool/hand_labeler{
+	pixel_y = 5;
+	pixel_x = -4
+	},
+/turf/open/floor/plating,
+/area/space)
+"Bq" = (
+/obj/structure/gun_rack/flamer{
+	pixel_x = -7
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Bs" = (
+/turf/open/floor/almayer/edge/smooth,
+/area/space)
+"By" = (
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/machinery/computer/ares_console/large{
+	pixel_x = -16;
+	pixel_y = -8
+	},
+/obj/structure/bed/chair/comfy/ai_interface{
+	buckling_y = 2
+	},
+/turf/open/floor/plating/plating_catwalk/aicore,
+/area/space)
+"BB" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 10
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	color = "#7a7a7a"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1;
+	color = "#7a7a7a"
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"BC" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/machinery/door/poddoor{
+	explo_proof = 1;
+	needs_power = 0;
+	unacidable = 1;
+	name = "\improper Lockdown";
+	emp_proof = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"BT" = (
+/obj/structure/platform{
+	dir = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Cc" = (
+/obj/structure/window/framed/almayer,
+/turf/open/floor/plating,
+/area/space)
+"Ce" = (
+/obj/structure/machinery/power/monitor{
+	name = "Main Power Grid Monitoring"
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"Cx" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/door/window/brigdoor/eastleft,
+/obj/item/device/radio/headset{
+	pixel_x = 5;
+	pixel_y = 15
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -8;
+	pixel_y = 2
+	},
+/obj/item/paper_bin{
+	pixel_x = 5;
+	pixel_y = 18
+	},
+/obj/item/tool/pen{
+	pixel_x = -10;
+	pixel_y = 18
+	},
+/obj/item/paper/crumpled{
+	pixel_x = 5;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"CB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	layer = 2.5;
+	pixel_y = 0
+	},
+/turf/open/floor/wood,
+/area/space)
+"CK" = (
+/obj/structure/stairs{
+	color = "#b7b8b2";
+	dir = 4
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = 9;
+	vector_y = -4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"CN" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/machinery/chem_dispenser/soda/beer{
+	pixel_y = 16
+	},
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"Dd" = (
+/obj/structure/machinery/door/poddoor/railing{
+	dir = 2;
+	id = "vehicle_elevator_railing"
+	},
+/turf/open/floor/almayer/cargo_arrow/north,
+/area/space)
+"Dr" = (
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Dw" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"DC" = (
+/obj/structure/machinery/power/smes,
+/turf/open/floor/almayer/mono,
+/area/space)
+"DJ" = (
+/obj/structure/platform/metal/almayer,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"DZ" = (
+/obj/structure/platform/metal/almayer,
+/obj/structure/platform/metal/almayer/east,
+/obj/structure/platform_decoration/metal/almayer/southeast,
+/turf/open/floor/plating,
+/area/space)
+"Em" = (
+/obj/structure/bed/chair/office/dark,
+/turf/open/floor/almayer,
+/area/space)
+"Ey" = (
+/obj/structure/surface/table/almayer,
+/obj/item/tool/kitchen/tray{
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/obj/item/trash/plate{
+	pixel_x = -5;
+	pixel_y = 3
+	},
+/obj/item/trash/plate{
+	pixel_x = -3;
+	pixel_y = 5
+	},
+/obj/item/trash/plate{
+	pixel_x = -4;
+	pixel_y = 7
+	},
+/obj/item/reagent_container/food/condiment/hotsauce/cholula{
+	pixel_x = 7;
+	pixel_y = 20
+	},
+/obj/item/reagent_container/food/condiment/coldsauce{
+	pixel_x = -4;
+	pixel_y = 21
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"EX" = (
+/obj/structure/sign/poster/safety{
+	pixel_y = 32
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Fa" = (
+/turf/open/floor/carpet/edge/northwest,
+/area/space)
+"Fl" = (
+/obj/structure/gun_rack,
+/turf/open/floor/almayer,
+/area/space)
+"Fm" = (
+/obj/item/stool{
+	pixel_y = 18;
+	pixel_x = -4
+	},
+/turf/open/floor/plating,
+/area/space)
+"Fo" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = 1;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Fz" = (
+/obj/structure/machinery/door/airlock/almayer/engineering/colony{
+	autoname = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"FA" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge/southeast,
+/area/space)
+"FR" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/working_joe{
+	dir = 4;
+	pixel_y = 3
+	},
+/turf/open/floor/almayer,
+/area/space)
+"FV" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 4;
+	layer = 3.25;
+	pixel_x = 4;
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Gf" = (
+/turf/open/floor/almayer/edge/smooth/corner/east,
+/area/space)
+"Gm" = (
+/obj/structure/machinery/door/poddoor/railing{
+	dir = 4;
+	id = "vehicle_elevator_railing_aux"
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Gv" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge/smooth/endcap_left/west,
+/area/space)
+"GM" = (
+/obj/structure/stairs/perspective{
+	dir = 4
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -9;
+	vector_y = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"GW" = (
+/obj/structure/bed,
+/obj/item/bedsheet/brown,
+/turf/open/floor/almayer,
+/area/space)
+"Hc" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/plating,
+/area/space)
+"Hx" = (
+/turf/open/floor/almayer/edge/smooth/corner,
+/area/space)
+"HV" = (
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer,
+/area/space)
+"Ie" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/fancy/cigarettes/kpack{
+	pixel_y = 9;
+	pixel_x = 7
+	},
+/obj/item/tool/lighter{
+	pixel_x = 7
+	},
+/obj/item/ashtray/bronze{
+	pixel_y = -3;
+	pixel_x = -9
+	},
+/obj/item/trash/cigbutt/cigarbutt{
+	pixel_x = -4;
+	pixel_y = 9
+	},
+/turf/open/floor/almayer,
+/area/space)
+"If" = (
+/obj/structure/machinery/door/window/southleft,
+/turf/open/floor/almayer/edge,
+/area/space)
+"Ih" = (
+/obj/structure/blocker/invisible_wall/directional{
+	layer = 2
+	},
+/turf/open/floor/almayer/aicore,
+/area/space)
+"Iy" = (
+/obj/structure/window/framed/almayer/hull,
+/turf/open/floor/plating,
+/area/space)
+"Iz" = (
+/turf/open/floor/almayer/edge/smooth/endcap_right/west,
+/area/space)
+"IO" = (
+/obj/structure/stairs/perspective{
+	icon_state = "p_stair_ew_solo_cap";
+	dir = 2
+	},
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"IU" = (
+/obj/structure/stairs/perspective{
+	dir = 4;
+	color = "#7a7a7a"
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice10";
+	layer = 2.9;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"IV" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	name = "\improper Weapons Locker";
+	id = "squadarmory";
+	pixel_y = -4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Jc" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/machinery/chem_dispenser/soda{
+	pixel_y = 16
+	},
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"Jd" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_x = 1;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Je" = (
+/obj/structure/machinery/cm_vending/sorted/cargo_guns/pilot_officer{
+	pixel_y = 5
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Js" = (
+/obj/structure/machinery/cm_vending/sorted/tech/tool_storage,
+/turf/open/floor/almayer/plate,
+/area/space)
+"JJ" = (
+/obj/structure/machinery/conveyor_switch{
+	id = "gym_2";
+	name = "treadmill switch"
+	},
+/turf/open/floor/almayer,
+/area/space)
+"JL" = (
+/obj/structure/machinery/constructable_frame{
+	icon_state = "box_1"
+	},
+/turf/open/floor/plating,
+/area/space)
+"JZ" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/open/floor/almayer/edge/smooth/west,
+/area/space)
+"Kc" = (
+/obj/structure/bed/chair{
+	pixel_x = -5;
+	pixel_y = 12
+	},
+/obj/item/newspaper{
+	pixel_x = 11;
+	pixel_y = 8
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Kg" = (
+/obj/structure/machinery/light,
+/obj/structure/barricade/handrail/strata{
+	dir = 8
+	},
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"Kh" = (
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_arrow";
+	dir = 8;
+	color = "#7a7a7a"
+	},
+/area/space)
+"Kk" = (
+/turf/open/space/basic,
+/area/space)
+"Kv" = (
+/obj/structure/holohoop{
+	dir = 2;
+	id = "basketball";
+	side = "right";
+	pixel_y = 23
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal8";
+	pixel_x = -16;
+	pixel_y = -4
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal7";
+	pixel_x = 16;
+	pixel_y = -4
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = 16
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"KF" = (
+/obj/item/stock_parts/subspace/analyzer{
+	pixel_x = -16;
+	pixel_y = -4
+	},
+/obj/item/tool/screwdriver{
+	pixel_x = 2;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer,
+/area/space)
+"KP" = (
+/obj/structure/sign/safety/terminal{
+	pixel_x = -17
+	},
+/obj/item/reagent_container/food/drinks/coffee{
+	pixel_x = -7;
+	pixel_y = 6
+	},
+/obj/item/folder/yellow{
+	pixel_x = 4;
+	pixel_y = 13
+	},
+/obj/item/clothing/glasses/welding{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/mono,
+/area/space)
+"KV" = (
+/obj/structure/blocker/invisible_wall,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Li" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_arrow";
+	dir = 8;
+	color = "#7a7a7a"
+	},
+/area/space)
+"Lm" = (
+/obj/structure/prop/almayer/computers/sensor_computer1,
+/turf/open/floor/almayer/aicore/glowing,
+/area/space)
+"Ln" = (
+/obj/structure/foamed_metal,
+/turf/open/floor/plating,
+/area/space)
+"Lq" = (
+/turf/open/floor/almayer/edge/north,
+/area/space)
+"Lt" = (
+/obj/structure/machinery/power/terminal{
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Lu" = (
+/turf/open/floor/carpet/edge/east,
+/area/space)
+"LF" = (
+/obj/structure/machinery/cm_vending/clothing/pilot_officer{
+	pixel_y = 5
+	},
+/turf/open/floor/almayer,
+/area/space)
+"LL" = (
+/obj/structure/platform/metal/almayer,
+/turf/open/floor/plating,
+/area/space)
+"LX" = (
+/obj/structure/stairs{
+	color = "#b7b8b2";
+	dir = 4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"LZ" = (
+/obj/structure/machinery/cm_vending/sorted/tech/electronics_storage,
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"Ml" = (
+/obj/structure/bed/chair/comfy{
+	buckling_y = 2;
+	dir = 8;
+	pixel_y = 2
+	},
+/turf/open/floor/carpet,
+/area/space)
+"Mx" = (
+/obj/structure/stairs/perspective,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"MG" = (
+/obj/structure/machinery/cm_vending/sorted/marine_food,
+/turf/open/floor/almayer,
+/area/space)
+"MJ" = (
+/turf/open/floor/almayer/plate,
+/area/space)
+"MO" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 1;
+	name = "\improper Hangar Lockdown Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"MY" = (
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Nf" = (
+/obj/structure/machinery/r_n_d/circuit_imprinter,
+/turf/open/floor/almayer,
+/area/space)
+"Ns" = (
+/obj/structure/prop/invuln{
+	desc = "A mighty piece of hardware used to send massive amounts of data quickly.";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "bus";
+	name = "Bus Mainframe"
+	},
+/turf/open/floor/almayer/no_build/test_floor4,
+/area/space)
+"NK" = (
+/obj/structure/prop/vehicles/tank/twe,
+/turf/open/floor/almayer/mono,
+/area/space)
+"NL" = (
+/obj/structure/sink{
+	dir = 8;
+	pixel_x = -12;
+	pixel_y = 2
+	},
+/obj/structure/mirror{
+	pixel_x = -28
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"NM" = (
+/obj/structure/surface/table/almayer,
+/obj/item/folder/black_random{
+	pixel_x = 5;
+	pixel_y = 7
+	},
+/obj/item/folder/blue{
+	pixel_x = -2;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"NW" = (
+/turf/open/floor/almayer/edge/southwest,
+/area/space)
+"Oj" = (
+/turf/open/floor/almayer/cargo_arrow,
+/area/space)
+"Op" = (
+/obj/structure/machinery/disposal,
+/turf/open/floor/almayer,
+/area/space)
+"Oq" = (
+/obj/structure/machinery/vending/cola{
+	pixel_y = 2
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Or" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal8";
+	pixel_x = -16;
+	pixel_y = -16
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal5";
+	pixel_x = -16;
+	pixel_y = 16
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal6";
+	pixel_x = 16;
+	pixel_y = 16
+	},
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal7";
+	pixel_x = 16;
+	pixel_y = -16
+	},
+/obj/item/toy/beach_ball/holoball,
+/turf/open/floor/wood/ship,
+/area/space)
+"Os" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 8
+	},
+/turf/open/floor/almayer/edge/smooth/east,
+/area/space)
+"OB" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	dir = 4;
+	name = "\improper Hangar Lockdown Blast Door"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"OQ" = (
+/obj/structure/stairs{
+	color = "#b7b8b2";
+	dir = 2
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"OU" = (
+/obj/item/reagent_container/food/condiment/sugar,
+/obj/item/reagent_container/food/condiment/enzyme,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/storage/box/powderedmilk,
+/obj/item/reagent_container/food/condiment/juice/egg,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/item/reagent_container/food/snacks/flour,
+/obj/structure/closet{
+	desc = "It's a fancy storage unit for long-life foodstuffs.";
+	name = "long-life foodstuff storage"
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"Ph" = (
+/obj/structure/platform_decoration/metal/almayer/west,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"Pu" = (
+/obj/structure/surface/table/woodentable/fancy,
+/turf/open/floor/carpet,
+/area/space)
+"PC" = (
+/obj/structure/bed/chair/comfy{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/space)
+"PI" = (
+/turf/open/floor/almayer/edge/northwest,
+/area/space)
+"PQ" = (
+/turf/open/floor/almayer/sterile_green_side/west,
+/area/space)
+"Qq" = (
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"Qu" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating/plating_catwalk/aicore,
+/area/space)
+"Qy" = (
+/turf/open/floor/carpet/edge/west,
+/area/space)
+"QL" = (
+/obj/structure/closet,
+/turf/open/floor/almayer,
+/area/space)
+"Rg" = (
+/obj/structure/window/framed/almayer/hull,
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Rl" = (
+/obj/structure/bed/chair{
+	dir = 2;
+	pixel_x = -3;
+	pixel_y = 2
+	},
+/obj/structure/sign/nosmoking_1{
+	pixel_y = 32;
+	layer = 2.8
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Rn" = (
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_arrow";
+	dir = 2
+	},
+/area/space)
+"Rx" = (
+/obj/structure/machinery/door/poddoor/almayer/open{
+	dir = 4;
+	name = "\improper Hangar Lockdown Blast Door";
+	icon_state = "aidoor1"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Ry" = (
+/turf/open/floor/almayer/aicore/glowing{
+	icon_state = "ai_floor3"
+	},
+/area/space)
+"RB" = (
+/obj/structure/machinery/cell_charger,
+/obj/item/cell{
+	pixel_x = 6;
+	pixel_y = 8
+	},
+/obj/item/cell{
+	pixel_x = -9;
+	pixel_y = 14
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/plate,
+/area/space)
+"RD" = (
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice3";
+	pixel_y = 10
+	},
+/obj/structure/platform/metal/almayer{
+	color = "#7a7a7a"
+	},
+/obj/structure/platform/metal/almayer/west{
+	color = "#7a7a7a"
+	},
+/obj/structure/platform_decoration/metal/almayer/southwest{
+	color = "#7a7a7a"
+	},
+/turf/open/floor/corsat{
+	color = "#707070"
+	},
+/area/space)
+"RX" = (
+/obj/structure/surface/table/almayer,
+/obj/item/ammo_box{
+	pixel_y = 9
+	},
+/obj/item/ammo_box/rounds{
+	pixel_y = -7
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Si" = (
+/obj/structure/machinery/power/smes/buildable,
+/obj/item/clothing/head/hardhat/dblue{
+	pixel_x = 1;
+	pixel_y = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Sk" = (
+/obj/structure/machinery/conveyor{
+	dir = 8;
+	id = "gym_2";
+	name = "treadmill"
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"St" = (
+/turf/open/floor/carpet/edge/northeast,
+/area/space)
+"Sw" = (
+/obj/structure/machinery/power/terminal{
+	dir = 8
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"SF" = (
+/obj/structure/prop/invuln/joey/normal{
+	color = "#7a7a7a"
+	},
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/aicore{
+	icon_state = "ai_cargo";
+	color = "#7a7a7a"
+	},
+/area/space)
+"SN" = (
+/obj/structure/surface/table/almayer,
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = 0;
+	pixel_y = 15
+	},
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = -9;
+	pixel_y = 6
+	},
+/obj/item/reagent_container/food/drinks/cans/waterbottle{
+	pixel_x = 5;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"SR" = (
+/obj/docking_port/stationary/vehicle_elevator/almayer,
+/turf/open/floor/almayer/empty/vehicle_bay,
+/area/space)
+"Ta" = (
+/obj/structure/prop/invuln{
+	desc = "A machine used to store data and network statistics.";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "comm_server";
+	name = "Telecommunication Server"
+	},
+/turf/open/floor/almayer/no_build/test_floor4,
+/area/space)
+"Tj" = (
+/turf/open/floor/almayer/aicore,
+/area/space)
+"Ts" = (
+/obj/item/stool{
+	pixel_y = 10;
+	pixel_x = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"TD" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/toy/deck{
+	pixel_x = -6;
+	pixel_y = 5
+	},
+/turf/open/floor/almayer,
+/area/space)
+"TF" = (
+/turf/open/floor/wood/ship,
+/area/space)
+"TL" = (
+/obj/structure/stairs/perspective{
+	dir = 1;
+	icon_state = "p_stair_full"
+	},
+/turf/open/floor/plating,
+/area/space)
+"TS" = (
+/obj/structure/pipes/standard/simple/visible/green{
+	dir = 8;
+	pixel_y = -13
+	},
+/obj/structure/pipes/standard/simple/visible/supply{
+	dir = 8;
+	pixel_y = -4
+	},
+/turf/open/floor/almayer/tcomms,
+/area/space)
+"Uh" = (
+/obj/item/paper{
+	name = "CARGO - ADD LATER"
+	},
+/turf/open/floor/plating,
+/area/space)
+"Un" = (
+/obj/structure/platform/metal/almayer/north,
+/obj/structure/platform/metal/almayer/west,
+/obj/structure/platform_decoration/metal/almayer/northeast,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"Uo" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	dir = 2;
+	name = "\improper Hangar Lockdown Blast Door";
+	icon_state = "aidoor1"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Ut" = (
+/obj/structure/bed/chair/comfy{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Ux" = (
+/obj/structure/machinery/cryopod/big{
+	dir = 4;
+	pixel_y = 11;
+	layer = 3.2;
+	pixel_x = -5
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/space)
+"UB" = (
+/obj/structure/platform/metal/almayer,
+/obj/structure/platform/metal/almayer/east,
+/obj/structure/platform_decoration/metal/almayer/southeast,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"UG" = (
+/obj/structure/surface/table/almayer,
+/obj/item/device/taperecorder,
+/turf/open/floor/almayer,
+/area/space)
+"UR" = (
+/obj/structure/desertdam/decals/road_edge{
+	icon_state = "road_edge_decal3";
+	pixel_y = 2
+	},
+/obj/structure/desertdam/decals/road_edge{
+	pixel_x = 16
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"UW" = (
+/obj/structure/bed/chair/office/light{
+	dir = 4;
+	pixel_x = 2;
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Vb" = (
+/obj/structure/closet/secure_closet/personal/cabinet{
+	req_access = null
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"Vc" = (
+/turf/open/floor/plating,
+/area/space)
+"Vo" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/microwave{
+	density = 0;
+	pixel_y = 9
+	},
+/obj/item/storage/box/donkpockets{
+	pixel_x = 4;
+	pixel_y = 22;
+	layer = 4.02
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"Vs" = (
+/obj/structure/platform/metal/almayer/north,
+/obj/structure/platform/metal/almayer/east,
+/obj/structure/platform_decoration/metal/almayer/northwest,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"Vx" = (
+/turf/open/floor/plating/bare_catwalk,
+/area/space)
+"VQ" = (
+/obj/structure/stairs/perspective{
+	dir = 8
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Wf" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 1
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Wh" = (
+/obj/structure/machinery/cm_vending/sorted/cargo_guns/squad{
+	req_one_access_txt = "8;12;39;40";
+	req_one_access = list()
+	},
+/turf/open/floor/plating,
+/area/space)
+"Wk" = (
+/obj/structure/prop/invuln{
+	desc = "A mighty piece of hardware used to send/receive massive amounts of data.";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "hub";
+	name = "Telecommunication Hub"
+	},
+/turf/open/floor/almayer/no_build/test_floor4,
+/area/space)
+"Wt" = (
+/obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep{
+	req_one_access_txt = "8;12;39;40";
+	req_access = list()
+	},
+/turf/open/floor/plating,
+/area/space)
+"Wu" = (
+/obj/structure/machinery/gear{
+	id = "vehicle_elevator_gears"
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"WR" = (
+/obj/structure/prop/invuln/minecart_tracks{
+	layer = 2.8
+	},
+/turf/open/floor/plating,
+/area/space)
+"WS" = (
+/obj/structure/machinery/mech_bay_recharge_port,
+/turf/open/floor/almayer/mono,
+/area/space)
+"WT" = (
+/obj/item/weapon/twohanded/folded_metal_chair,
+/obj/item/weapon/twohanded/folded_metal_chair{
+	pixel_y = 4
+	},
+/obj/item/weapon/twohanded/folded_metal_chair{
+	pixel_y = 8
+	},
+/obj/item/weapon/twohanded/folded_metal_chair{
+	pixel_y = 12
+	},
+/obj/structure/surface/rack,
+/turf/open/floor/almayer/cargo,
+/area/space)
+"WV" = (
+/obj/structure/platform/metal/almayer/east,
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"WW" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_x = -1;
+	pixel_y = 13
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Xc" = (
+/obj/effect/decal/cleanable/ash{
+	pixel_x = 2;
+	pixel_y = 16
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Xh" = (
+/obj/structure/machinery/vending/dinnerware,
+/turf/open/floor/almayer/dark_sterile,
+/area/space)
+"Xi" = (
+/turf/open/floor/almayer/edge/east,
+/area/space)
+"Xj" = (
+/obj/structure/machinery/power/port_gen/pacman,
+/turf/open/floor/plating,
+/area/space)
+"Xy" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/space)
+"XB" = (
+/obj/structure/surface/table/almayer{
+	color = "#EBD9B7"
+	},
+/obj/item/clothing/ears/earmuffs{
+	pixel_x = -3;
+	pixel_y = 5
+	},
+/obj/item/clothing/accessory/black{
+	pixel_x = 10;
+	pixel_y = 2
+	},
+/turf/open/floor/wood/ship,
+/area/space)
+"XR" = (
+/obj/structure/prop/invuln{
+	desc = "A dish-shaped machine used to broadcast processed subspace signals.";
+	icon = 'icons/obj/structures/props/stationobjs.dmi';
+	icon_state = "broadcaster";
+	name = "Broadcaster"
+	},
+/turf/open/floor/almayer/no_build/test_floor4,
+/area/space)
+"Ya" = (
+/obj/vehicle/powerloader{
+	dir = 4
+	},
+/turf/open/floor/almayer/plating/northeast,
+/area/space)
+"Yh" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 0;
+	pixel_x = 1
+	},
+/turf/open/floor/almayer,
+/area/space)
+"Yi" = (
+/obj/structure/machinery/photocopier{
+	anchored = 0
+	},
+/obj/item/device/toner{
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/turf/open/floor/almayer,
+/area/space)
+"YF" = (
+/obj/structure/sign/poster{
+	desc = "YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE.";
+	icon_state = "poster11";
+	name = "YOU ALWAYS KNOW A WORKING JOE.";
+	pixel_x = -28;
+	pixel_y = 3;
+	serial_number = 11
+	},
+/turf/open/floor/almayer,
+/area/space)
+"YN" = (
+/obj/structure/platform/metal/almayer/west,
+/turf/open/floor/almayer/aicore{
+	color = "#7a7a7a"
+	},
+/area/space)
+"YO" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_y = 1;
+	pixel_x = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+"YQ" = (
+/obj/structure/reagent_dispensers/water_cooler/walk_past{
+	pixel_x = -7;
+	pixel_y = 18
+	},
+/turf/open/floor/almayer,
+/area/space)
+"YV" = (
+/turf/open/floor/almayer/edge/smooth/west,
+/area/space)
+"Zg" = (
+/obj/effect/projector{
+	vector_x = 12
+	},
+/obj/structure/blocker/invisible_wall,
+/obj/structure/curtain/black{
+	alpha = 200;
+	icon = 'icons/turf/areas.dmi';
+	icon_state = "dark128";
+	indestructible = 1;
+	mouse_opacity = 0;
+	name = "darkness";
+	opacity = 0
+	},
+/turf/open/gm/empty,
+/area/space)
+"Zk" = (
+/obj/structure/machinery/door/airlock/almayer/generic{
+	damage_cap = 50000;
+	name = "\improper Chief Engineer's Bunk";
+	no_panel = 1
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"Zl" = (
+/turf/open/floor/almayer/edge/smooth/north,
+/area/space)
+"Zn" = (
+/obj/structure/barricade/handrail/strata{
+	dir = 4
+	},
+/turf/open/floor/almayer/mono,
+/area/space)
+"Zp" = (
+/obj/structure/machinery/cm_vending/gear/spec,
+/turf/open/floor/plating,
+/area/space)
+"Zv" = (
+/obj/structure/platform/metal/almayer/west,
+/turf/open/floor/kutjevo/fake_wood,
+/area/space)
+"ZH" = (
+/obj/structure/platform/metal/almayer/north{
+	color = "#7a7a7a"
+	},
+/turf/open/floor/corsat{
+	color = "#707070"
+	},
+/area/space)
+"ZR" = (
+/obj/structure/stairs/perspective{
+	dir = 4
+	},
+/obj/effect/step_trigger/teleporter_vector{
+	vector_x = -9;
+	vector_y = -4
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/space)
+"ZS" = (
+/obj/structure/window/reinforced{
+	dir = 4;
+	pixel_x = -2;
+	pixel_y = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8;
+	layer = 3.3;
+	pixel_y = 4
+	},
+/obj/structure/bed{
+	can_buckle = 0
+	},
+/obj/structure/bed{
+	buckling_y = 13;
+	layer = 3.5;
+	pixel_y = 13
+	},
+/obj/item/bedsheet/brown{
+	layer = 3.4
+	},
+/obj/item/bedsheet/brown{
+	pixel_y = 13
+	},
+/turf/open/floor/almayer/plate,
+/area/space)
+
+(1,1,1) = {"
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+"}
+(2,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(3,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+TS
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(4,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+aR
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+OB
+OB
+OB
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(5,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Iy
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Hx
+lT
+lT
+lT
+Gf
+lr
+Vc
+Vc
+Vc
+lr
+YO
+am
+BT
+Dr
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+TS
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+TS
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(6,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+ow
+vt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Dr
+Bs
+oO
+oO
+oO
+Zl
+xb
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+aR
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+aR
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(7,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+Ae
+vt
+lr
+lr
+lr
+lr
+lr
+Kk
+lr
+Dr
+Bs
+MY
+MY
+MY
+Zl
+xb
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Iy
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Iy
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(8,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+cP
+tz
+mk
+lr
+lr
+rO
+NL
+lr
+Kk
+lr
+Dr
+Bs
+oO
+oO
+oO
+Zl
+xb
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+ow
+vt
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+xE
+ow
+vt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(9,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+DC
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+iP
+sE
+iP
+lr
+tP
+Qq
+Qq
+lr
+Kk
+lr
+lr
+xv
+YV
+YV
+YV
+nC
+lr
+Vc
+Vc
+Vc
+lr
+lb
+cM
+BT
+Dr
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+Ae
+vt
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+xE
+Ae
+vt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(10,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+WS
+Sw
+WS
+lr
+LF
+iP
+iP
+lr
+lr
+lr
+MY
+lr
+lr
+lr
+lr
+MY
+lr
+lr
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+cP
+tz
+mk
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+cP
+tz
+mk
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(11,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+sN
+Dr
+ki
+lr
+fU
+iP
+iP
+qm
+lr
+pA
+iP
+iP
+lr
+vj
+kN
+iP
+cl
+lr
+lr
+lr
+Hx
+lT
+lT
+lT
+Gf
+lr
+Vc
+Vc
+Vc
+lr
+YO
+am
+BT
+Ya
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+iP
+sE
+iP
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+iP
+sE
+iP
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(12,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+bK
+Dr
+bK
+lr
+Je
+iP
+iP
+bk
+lr
+Oq
+iP
+iP
+MY
+iP
+iP
+iP
+ev
+lr
+lr
+Dr
+Bs
+oO
+oO
+oO
+Zl
+xb
+Vc
+Vc
+Vc
+MO
+Aj
+vt
+iv
+Dr
+Wf
+ib
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+MY
+lr
+lr
+lr
+wc
+wc
+lr
+lr
+lr
+MY
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(13,1,1) = {"
+sM
+Kk
+lr
+lr
+lr
+lr
+lr
+VQ
+WV
+VQ
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+iP
+iP
+lr
+lr
+GW
+QL
+lr
+lr
+lr
+Dr
+Bs
+MY
+MY
+MY
+Zl
+xb
+Vc
+Vc
+Vc
+MO
+Aj
+vt
+iv
+Dr
+Wf
+ib
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(14,1,1) = {"
+sM
+lr
+lr
+Dr
+Dr
+lr
+iP
+iP
+iP
+iP
+iP
+lr
+iP
+iP
+iP
+AD
+lr
+iP
+iP
+Ut
+lr
+lr
+lr
+lr
+Kk
+lr
+Dr
+Bs
+oO
+oO
+oO
+Zl
+xb
+Vc
+Vc
+Vc
+MO
+Aj
+vt
+iv
+Dr
+Wf
+ib
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(15,1,1) = {"
+sM
+lr
+KV
+Dr
+Dr
+es
+iP
+iP
+iP
+iP
+iP
+Cc
+iP
+iP
+iP
+Op
+lr
+iP
+iP
+TD
+lr
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+xv
+YV
+YV
+YV
+nC
+lr
+Vc
+Vc
+Vc
+lr
+lb
+cM
+BT
+Dr
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(16,1,1) = {"
+sM
+lr
+br
+Dr
+Dr
+DJ
+iP
+iP
+iP
+iP
+iP
+MY
+iP
+iP
+iP
+iP
+MY
+iP
+iP
+Ie
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+tu
+cj
+cj
+va
+Xy
+Xy
+Xy
+Xy
+Xy
+Xy
+Xy
+Xy
+tu
+cj
+cj
+va
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(17,1,1) = {"
+sM
+lr
+KV
+Dr
+Dr
+es
+iP
+iP
+iP
+iP
+iP
+Cc
+hp
+Em
+iP
+bQ
+lr
+iP
+iP
+PC
+lr
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Hx
+lT
+lT
+lT
+Gf
+lr
+Vc
+Vc
+Vc
+lr
+YO
+am
+BT
+Dr
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+LX
+LX
+lr
+kB
+kB
+kB
+kB
+kB
+kB
+kB
+kB
+lr
+LX
+LX
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(18,1,1) = {"
+sM
+lr
+lr
+Dr
+Dr
+lr
+Dw
+Yh
+Yh
+Yh
+Jd
+lr
+UG
+nL
+ik
+NM
+lr
+iP
+iP
+dK
+lr
+Kk
+Kk
+Kk
+Kk
+lr
+Dr
+Bs
+oO
+oO
+NK
+Zl
+MO
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+LX
+LX
+lr
+kB
+kB
+kB
+kB
+kB
+kB
+kB
+kB
+lr
+LX
+LX
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(19,1,1) = {"
+sM
+Kk
+lr
+lr
+lr
+lr
+lr
+MY
+MY
+MY
+lr
+lr
+lr
+Cc
+Cc
+lr
+lr
+lr
+MY
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Dr
+Bs
+MY
+MY
+MY
+Zl
+MO
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+pr
+pr
+lr
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+lr
+CK
+CK
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(20,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+vm
+oM
+fB
+fB
+fB
+CB
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+lr
+Dr
+Bs
+oO
+oO
+oO
+Zl
+MO
+Vc
+Vc
+Vc
+xb
+Aj
+vt
+iv
+Dr
+Wf
+ki
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+ao
+ao
+ao
+ao
+ao
+ao
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(21,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+lr
+lr
+xv
+YV
+YV
+YV
+nC
+lr
+Vc
+Vc
+Vc
+lr
+lb
+cM
+BT
+Dr
+Dr
+lr
+lr
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+TS
+lr
+lr
+ao
+ao
+ao
+ao
+ao
+ao
+lr
+lr
+TS
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(22,1,1) = {"
+sM
+Kk
+lr
+lr
+lr
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+aR
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+aR
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(23,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+Kk
+Kk
+lr
+wm
+wm
+wm
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Iy
+lr
+lr
+lr
+TS
+TS
+TS
+TS
+lr
+lr
+lr
+Iy
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(24,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+jf
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+jf
+Vc
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+ow
+vt
+lr
+lr
+aR
+aR
+aR
+aR
+lr
+lr
+xE
+ow
+vt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(25,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+xE
+Ae
+vt
+lr
+lr
+Iy
+Iy
+Iy
+Iy
+lr
+lr
+xE
+Ae
+vt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(26,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+lr
+lr
+MY
+MY
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+cP
+tz
+mk
+lr
+xE
+qO
+Ux
+qO
+Ux
+vt
+lr
+cP
+tz
+mk
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(27,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+Vc
+Vc
+Vc
+Vc
+Vc
+MO
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+ZR
+ZR
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+xE
+Ae
+Ae
+Ae
+Ae
+vt
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+GM
+GM
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(28,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+Vc
+Vc
+Vc
+Vc
+Vc
+MO
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+fX
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+uz
+uz
+lr
+Vc
+Vc
+iP
+lr
+lr
+cP
+tz
+tz
+tz
+tz
+mk
+lr
+lr
+iP
+Vc
+Vc
+lr
+uz
+uz
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(29,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+Vc
+Vc
+Vc
+Vc
+Vc
+MO
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+fX
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+uz
+uz
+lr
+Vc
+Vc
+Oj
+MY
+Vc
+rP
+YV
+YV
+YV
+YV
+Iz
+Vc
+MY
+Aj
+Vc
+Vc
+lr
+uz
+uz
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(30,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+Vc
+Vc
+Vc
+Vc
+Vc
+MO
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+rV
+rV
+lr
+lr
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Vc
+lr
+lr
+rV
+rV
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(31,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+fa
+Vc
+Vc
+vm
+vm
+vm
+lr
+lr
+MY
+MY
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+sM
+sM
+"}
+(32,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+jf
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+jf
+Vc
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+lr
+Mx
+Mx
+Vc
+OQ
+OQ
+lr
+sM
+sM
+"}
+(33,1,1) = {"
+sM
+Kk
+BC
+Vc
+BC
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+lr
+lr
+Mx
+Mx
+Vc
+OQ
+OQ
+lr
+sM
+sM
+"}
+(34,1,1) = {"
+sM
+Kk
+lr
+lr
+lr
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+fa
+Vc
+Vc
+fa
+lr
+Kk
+Kk
+lr
+OB
+OB
+OB
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+MY
+MY
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+wc
+lr
+lr
+lr
+sM
+sM
+"}
+(35,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Vc
+Vc
+Vc
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+ul
+gW
+MJ
+MJ
+MJ
+qk
+MJ
+MJ
+lr
+Vc
+Vc
+Vc
+lr
+Qq
+Qq
+Qq
+Qq
+lr
+Vc
+Vc
+Vc
+lr
+ig
+Xi
+Xi
+bw
+lr
+lr
+iP
+jA
+oO
+lr
+lr
+sM
+sM
+"}
+(36,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+vm
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Vc
+Vc
+Vc
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+MY
+iP
+If
+MJ
+rG
+dh
+uj
+dh
+gm
+Cc
+Vc
+Vc
+Vc
+lr
+Qq
+Qq
+Qq
+Qq
+MY
+Vc
+Vc
+Vc
+Cc
+Gv
+JZ
+JZ
+uy
+oO
+lr
+iP
+jA
+Fa
+Qy
+lr
+lr
+sM
+"}
+(37,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+lr
+MY
+lr
+Iy
+Iy
+Iy
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+MY
+MY
+MY
+MY
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Vc
+Uh
+Vc
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+MY
+iP
+gW
+MJ
+Kv
+TF
+Or
+TF
+qc
+Cc
+Vc
+Vc
+Vc
+lr
+Qq
+Qq
+Qq
+Qq
+lr
+Vc
+Vc
+Vc
+Cc
+HV
+HV
+HV
+Bs
+PI
+Cc
+iP
+jA
+tb
+yc
+yc
+lr
+sM
+"}
+(38,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+LL
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Vc
+Vc
+Vc
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+iP
+vg
+MJ
+gQ
+fe
+UR
+fe
+Ao
+Cc
+Vc
+Vc
+Vc
+lr
+lr
+MY
+MY
+lr
+lr
+Vc
+Vc
+Vc
+Cc
+HV
+HV
+HV
+Bs
+Lq
+Cc
+iP
+jA
+tb
+Pu
+Pu
+lr
+sM
+"}
+(39,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+AH
+WR
+oH
+TL
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Vc
+Vc
+Vc
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+HV
+iP
+gW
+MJ
+MJ
+MJ
+MJ
+MJ
+MJ
+lr
+Vc
+Vc
+Vc
+lr
+Qq
+Qq
+Qq
+Qq
+lr
+Vc
+Vc
+Vc
+Cc
+mQ
+Os
+Os
+cJ
+ig
+Cc
+iP
+jA
+tb
+Ml
+Ml
+lr
+sM
+"}
+(40,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+TL
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+HV
+iP
+iP
+pv
+pv
+pv
+pv
+pv
+pv
+MY
+Vc
+Vc
+Vc
+lr
+Qq
+Qq
+Qq
+Qq
+lr
+Vc
+Vc
+Vc
+lr
+eu
+eu
+eu
+NW
+oO
+lr
+iP
+jA
+St
+Lu
+lr
+lr
+sM
+"}
+(41,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+AH
+WR
+WR
+TL
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+HV
+iP
+iP
+iP
+iP
+iP
+iP
+iP
+iP
+MY
+Vc
+Vc
+Vc
+lr
+MY
+lr
+lr
+MY
+lr
+Vc
+Vc
+Vc
+MY
+iP
+iP
+iP
+jA
+oO
+MY
+nx
+FA
+oO
+lr
+lr
+sM
+sM
+"}
+(42,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+qr
+qr
+qr
+DZ
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+zE
+dx
+iP
+Sk
+JJ
+WT
+lr
+Vc
+Vc
+Vc
+lr
+Qq
+lr
+lr
+Qq
+lr
+Vc
+Vc
+Vc
+lr
+lr
+iP
+iP
+jA
+PI
+lr
+Zv
+Zv
+IO
+lr
+Kk
+sM
+sM
+"}
+(43,1,1) = {"
+sM
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+Iy
+MY
+Iy
+lr
+bx
+AT
+bx
+JL
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+lr
+lr
+dx
+SN
+Sk
+lr
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+lr
+lr
+lr
+lr
+Cc
+MY
+Cc
+lr
+MG
+iP
+iP
+jA
+Lq
+lr
+CN
+wl
+wl
+lr
+Kk
+sM
+sM
+"}
+(44,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+lr
+bx
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+MG
+iP
+iP
+jA
+lr
+lr
+Jc
+vp
+wl
+lr
+Kk
+sM
+sM
+"}
+(45,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+ZS
+Vc
+Vc
+ZS
+lr
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+jk
+iP
+iP
+jA
+MJ
+lr
+lr
+lr
+wc
+lr
+Kk
+sM
+sM
+"}
+(46,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Vc
+Vc
+Vc
+MY
+Vc
+lr
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+lr
+MY
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+ZS
+Vc
+Vc
+ZS
+lr
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+xJ
+Xi
+Xi
+bw
+MJ
+OU
+Xh
+lr
+LX
+lr
+Kk
+sM
+sM
+"}
+(47,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+MY
+Vc
+Vc
+Vc
+lr
+lr
+lr
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+lr
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+lr
+lr
+MY
+MY
+lr
+lr
+lr
+lr
+lr
+lr
+MJ
+MJ
+MJ
+Qq
+Qq
+lr
+LX
+lr
+Kk
+sM
+sM
+"}
+(48,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Wu
+Gm
+Gm
+Gm
+Gm
+Gm
+Wu
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+lr
+MJ
+MJ
+MJ
+lr
+Vc
+Vc
+Vc
+lr
+Mx
+Mx
+nj
+Vc
+Vc
+OQ
+OQ
+OQ
+lr
+Ln
+lr
+lr
+AJ
+Qq
+Qq
+kM
+lr
+lr
+lr
+Kk
+sM
+sM
+"}
+(49,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+MY
+lr
+lr
+Kk
+Kk
+Kk
+xM
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Dd
+jr
+jr
+jr
+jr
+jr
+qF
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Mx
+Mx
+nj
+Vc
+Vc
+OQ
+OQ
+OQ
+lr
+Ln
+Ln
+lr
+Ey
+Vo
+kj
+ky
+lr
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(50,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+xM
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+zd
+jr
+jr
+jr
+jr
+jr
+qF
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+rI
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(51,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+xM
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Dd
+jr
+jr
+SR
+jr
+jr
+qF
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+mP
+mP
+mP
+fS
+wq
+fS
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+gw
+Vc
+Vc
+Vc
+lr
+MJ
+MJ
+MJ
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(52,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+xM
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+zd
+jr
+jr
+jr
+jr
+jr
+qF
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+mP
+mP
+mP
+mP
+fS
+Tj
+Tj
+Tj
+fS
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+Cc
+MY
+Cc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(53,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+xM
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Dd
+jr
+jr
+jr
+jr
+jr
+qF
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+mP
+vu
+mP
+mP
+te
+Ih
+By
+Qu
+Qu
+Qu
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+lr
+lr
+lr
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(54,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Wu
+el
+el
+el
+el
+el
+Wu
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+mP
+mP
+mP
+mP
+fS
+Tj
+Tj
+Tj
+fS
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(55,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+mP
+mP
+mP
+fS
+sI
+fS
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(56,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+OB
+OB
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+MJ
+MJ
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(57,1,1) = {"
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+Kk
+Kk
+Kk
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(58,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+"}
+(59,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+KP
+Ce
+ek
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(60,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Lt
+Kc
+Xc
+iP
+Lt
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Mx
+Mx
+Mx
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+Ln
+Ln
+Ln
+Ln
+Ln
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(61,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Si
+iP
+iP
+KF
+nz
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Mx
+Mx
+Mx
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Ln
+Ln
+Ln
+Ln
+Ln
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(62,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+bC
+iP
+Zn
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Ta
+Ry
+Wk
+Ry
+Ta
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+Vc
+Vc
+lr
+OB
+OB
+lr
+lr
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(63,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+ww
+Rg
+dg
+eh
+iP
+fm
+dg
+Rg
+ww
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+ui
+Ry
+Ns
+Ry
+ui
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Vc
+Vc
+xb
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+xx
+xx
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(64,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+bc
+Rg
+dg
+lx
+iP
+fm
+dg
+Rg
+bc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Tj
+Ry
+Ns
+Ry
+Tj
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Vc
+Vc
+xb
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+xx
+xx
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(65,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+zS
+iP
+Kg
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+mP
+mP
+mP
+XR
+Tj
+Tj
+Tj
+XR
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+MY
+MY
+lr
+Cc
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+xx
+xx
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(66,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+ww
+Rg
+dg
+eh
+iP
+fm
+dg
+Rg
+ww
+lr
+Kk
+Kk
+Kk
+mP
+Ry
+Uo
+Tj
+Ry
+Ry
+Ry
+Tj
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Wt
+hM
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Bq
+lr
+lr
+Cc
+MY
+MY
+Cc
+lr
+lr
+lr
+lr
+lr
+MY
+MY
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(67,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+bc
+Rg
+dg
+eh
+iP
+fm
+dg
+Rg
+bc
+lr
+Kk
+Kk
+Kk
+mP
+Tj
+mP
+wp
+wp
+wp
+wp
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Wh
+hM
+Vc
+da
+Vc
+Ts
+Vc
+IV
+iP
+Fl
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(68,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+jK
+iP
+jK
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+mP
+Ry
+mP
+gD
+Tj
+Tj
+gD
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+iA
+hM
+Vc
+Bk
+or
+pQ
+Vc
+IV
+iP
+RX
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(69,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+yy
+iP
+YF
+FV
+vU
+lr
+Js
+iP
+iP
+iP
+tl
+lr
+Hc
+aH
+my
+lr
+Kk
+mP
+Tj
+mP
+gD
+Tj
+Tj
+gD
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Wh
+hM
+Vc
+Vc
+Fm
+Vc
+Vc
+IV
+iP
+Fl
+lr
+lr
+MY
+lr
+lr
+lr
+Cc
+Cc
+lr
+lr
+Vc
+Vc
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(70,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+cc
+iP
+oZ
+dI
+lr
+LZ
+iP
+iP
+iP
+xB
+lr
+vH
+Vc
+Xj
+lr
+Kk
+mP
+Ry
+Uo
+Ry
+Tj
+Tj
+Ry
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Wt
+hM
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+qn
+lr
+lr
+Vc
+Vc
+AL
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(71,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+iP
+iP
+iP
+dV
+lr
+RB
+iP
+iP
+iP
+xP
+lr
+bU
+iP
+my
+lr
+Kk
+mP
+mP
+mP
+mP
+Rx
+Rx
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+lr
+MY
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+xC
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+lr
+lr
+hc
+hc
+hc
+hc
+hc
+lr
+lr
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(72,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+iP
+lr
+MY
+lr
+lr
+lr
+oO
+iP
+oO
+lr
+lr
+lr
+Fz
+lr
+lr
+lr
+lr
+lr
+lr
+mP
+Tj
+Tj
+mP
+AN
+mW
+mW
+mW
+Ph
+mP
+Kk
+Kk
+Kk
+Kk
+sM
+lr
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+lr
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+lr
+hc
+hc
+Aa
+Aa
+Aa
+hc
+hc
+lr
+lr
+Kk
+Kk
+sM
+sM
+"}
+(73,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+Zk
+lr
+iP
+iP
+iP
+lr
+lr
+Fz
+lr
+lr
+zO
+iP
+iP
+FR
+lr
+AY
+AY
+AY
+lr
+mP
+Ry
+Ry
+mP
+UB
+fS
+fS
+jl
+Vs
+mP
+mP
+mP
+Kk
+Kk
+sM
+lr
+mY
+Vc
+lr
+Vc
+Vc
+Vc
+lr
+Vc
+Zp
+lr
+Vc
+Vc
+Vc
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+hc
+hc
+oO
+oO
+Ae
+Aa
+Aa
+hc
+hc
+lr
+Kk
+Kk
+sM
+sM
+"}
+(74,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vb
+TF
+TF
+lr
+EX
+iP
+iP
+iP
+nc
+iP
+iP
+iP
+iP
+iP
+iP
+iP
+xb
+Vx
+Vx
+Vx
+xb
+Uo
+Tj
+Tj
+wp
+rj
+Tj
+Tj
+fS
+Rn
+Uo
+Vc
+mP
+Kk
+Kk
+sM
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+hc
+yH
+PQ
+hJ
+oO
+Ae
+Aa
+Aa
+hc
+lr
+Kk
+Kk
+sM
+sM
+"}
+(75,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+qH
+TF
+XB
+lr
+Yi
+Nf
+iP
+UW
+ho
+iP
+iP
+iP
+iP
+iP
+iP
+iP
+xb
+Vx
+Vx
+Vx
+xb
+Uo
+Tj
+Tj
+wp
+Lm
+Tj
+Tj
+fS
+Rn
+Uo
+Vc
+mP
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+lr
+Cc
+MY
+Cc
+lr
+lr
+Ln
+lr
+Vc
+Vc
+Vc
+MY
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Vc
+Vc
+gy
+rA
+Qq
+jN
+oO
+Ae
+Aa
+Aa
+hc
+lr
+Kk
+Kk
+sM
+sM
+"}
+(76,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+kT
+Cx
+lr
+lr
+MY
+gP
+lr
+YQ
+iP
+iP
+lr
+eL
+eL
+eL
+lr
+mP
+Ry
+Ry
+mP
+yA
+fS
+fS
+uZ
+Un
+mP
+mP
+mP
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+Ln
+lr
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Vc
+Vc
+hc
+zD
+wX
+zR
+oO
+Ae
+Aa
+Aa
+hc
+lr
+Kk
+Kk
+sM
+sM
+"}
+(77,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Rl
+it
+Fo
+lr
+lr
+lr
+lr
+lr
+mP
+Tj
+Tj
+mP
+iS
+YN
+YN
+YN
+qG
+mP
+Kk
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+Vc
+bx
+tg
+bx
+Vc
+lr
+Ln
+lr
+Vc
+Vc
+Vc
+lr
+Ln
+Ln
+Ln
+Ln
+Ln
+lr
+Vc
+Vc
+hc
+hc
+oO
+oO
+Ae
+Aa
+Aa
+hc
+hc
+lr
+Kk
+Kk
+sM
+sM
+"}
+(78,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+AG
+qM
+WW
+lr
+Kk
+Kk
+Kk
+Kk
+mP
+Rx
+Rx
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Ln
+Ln
+Ln
+Ln
+Ln
+lr
+Vc
+Vc
+lr
+hc
+hc
+Aa
+Aa
+Aa
+hc
+hc
+lr
+lr
+Kk
+Kk
+sM
+sM
+"}
+(79,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+mP
+Tj
+Tj
+mP
+bb
+AQ
+bb
+bb
+bb
+bb
+mP
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+lr
+lr
+mi
+Vc
+bx
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+MY
+MY
+lr
+lr
+hc
+hc
+hc
+hc
+hc
+lr
+lr
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(80,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Ry
+Ry
+wp
+bb
+gL
+hU
+hU
+fg
+bb
+mP
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+Vc
+Vc
+Vc
+lr
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(81,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+MY
+Tj
+Tj
+wp
+hU
+BB
+vI
+se
+ba
+hU
+mP
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+Vc
+fX
+fX
+Vc
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(82,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+MY
+Tj
+Tj
+wp
+hW
+IU
+sC
+RD
+zG
+hW
+mP
+Kk
+Kk
+Kk
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+lr
+lr
+lr
+lr
+lr
+lr
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+sM
+"}
+(83,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Ry
+Ry
+mP
+Kh
+Kh
+ZH
+sJ
+Li
+Kh
+mP
+Kk
+Kk
+Kk
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+"}
+(84,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Tj
+Tj
+mP
+hg
+hg
+ZH
+sJ
+SF
+hg
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(85,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+mP
+Rx
+Rx
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+mP
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(86,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(87,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(88,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(89,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(90,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(91,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(92,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(93,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(94,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(95,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(96,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(97,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(98,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(99,1,1) = {"
+sM
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+Kk
+sM
+"}
+(100,1,1) = {"
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+sM
+"}
